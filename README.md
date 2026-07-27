@@ -1,5 +1,5 @@
 # NTU Timetable Planner
-
+https://ntu-timetable-generator.vercel.app/
 # Features:
 - Automated Data Scraping (Scrap from NTU Official Websites everyday at 3am SGT
 - Exporting to Calender/Text
