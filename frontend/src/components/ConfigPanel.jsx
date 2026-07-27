@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Card, Title, Group, Button, Select, MultiSelect, ActionIcon, Text, Accordion, Stack, Badge, useMantineColorScheme, Combobox, useCombobox, TextInput, Modal } from '@mantine/core';
-import { IconSearch, IconTrash, IconCertificate, IconCalendarEvent, IconCheck, IconAlertCircle } from '@tabler/icons-react';
+import { IconSearch, IconTrash, IconCertificate, IconCalendarEvent, IconCheck, IconAlertCircle, IconCopy } from '@tabler/icons-react';
 import CreateItemModal from './CreateItemModal';
 import { getClashingCourses } from '../utils';
 
@@ -9,6 +9,7 @@ import { CustomDropdown } from './CustomDropdown';
 
 function ConfigPanel({ id, courseData, selectedIndexes, setSelectedIndexes, handleSelectIndex, handleRemoveCourse }) {
   const [planModalOpened, setPlanModalOpened] = useState(false);
+  const [duplicateModalOpened, setDuplicateModalOpened] = useState(false);
   const [generatorModalOpened, setGeneratorModalOpened] = useState(false);
   const [isGenerating, setIsGenerating] = useState(false);
   const [customAlert, setCustomAlert] = useState({ opened: false, title: '', message: '', type: 'info' });
@@ -136,6 +137,16 @@ function ConfigPanel({ id, courseData, selectedIndexes, setSelectedIndexes, hand
       setPlans(updated);
       localStorage.setItem(`${id}_plan_list`, JSON.stringify(updated));
       localStorage.setItem(`${id}_plan_${newName}`, JSON.stringify([]));
+      handleSelectPlan(newName);
+    }
+  };
+
+  const handleDuplicatePlan = (newName) => {
+    if (newName && !plans.includes(newName)) {
+      const updated = [...plans, newName];
+      setPlans(updated);
+      localStorage.setItem(`${id}_plan_list`, JSON.stringify(updated));
+      localStorage.setItem(`${id}_plan_${newName}`, JSON.stringify(selectedIndexes));
       handleSelectPlan(newName);
     }
   };
@@ -274,21 +285,35 @@ function ConfigPanel({ id, courseData, selectedIndexes, setSelectedIndexes, hand
           <div style={{ backgroundColor: '#fa5252', color: 'white', width: '24px', height: '24px', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '14px' }}>1</div>
           Active Plan
         </Title>
-        <CustomDropdown
-          store={combobox}
-          onOptionSubmit={(val) => {
-            if (val === '$create') setPlanModalOpened(true);
-            else handleSelectPlan(val);
-          }}
-          selectedValue={selectedPlan}
-          placeholder="Select plan"
-          searchQuery={searchQuery}
-          setSearchQuery={setSearchQuery}
-          searchPlaceholder="Search plan..."
-          options={planOptions}
-          createLabel="New Plan"
-          isDark={isDark}
-        />
+        <Group wrap="nowrap" align="flex-start" gap="sm">
+          <div style={{ flex: 1 }}>
+            <CustomDropdown
+              store={combobox}
+              onOptionSubmit={(val) => {
+                if (val === '$create') setPlanModalOpened(true);
+                else handleSelectPlan(val);
+              }}
+              selectedValue={selectedPlan}
+              placeholder="Select plan"
+              searchQuery={searchQuery}
+              setSearchQuery={setSearchQuery}
+              searchPlaceholder="Search plan..."
+              options={planOptions}
+              createLabel="New Plan"
+              isDark={isDark}
+            />
+          </div>
+          <ActionIcon 
+            variant="default" 
+            size="36px" 
+            onClick={() => setDuplicateModalOpened(true)}
+            title="Duplicate current plan"
+            disabled={!selectedPlan}
+            style={{ backgroundColor: isDark ? '#222' : '#fff', borderColor: isDark ? '#444' : '#e5e7eb', color: isDark ? '#fff' : '#000' }}
+          >
+            <IconCopy size={18} />
+          </ActionIcon>
+        </Group>
       </Card>
 
       <Card radius="md" style={{ backgroundColor: isDark ? '#111' : '#fff', border: isDark ? '1px solid #333' : '1px solid #e5e7eb' }}>
@@ -645,6 +670,15 @@ function ConfigPanel({ id, courseData, selectedIndexes, setSelectedIndexes, hand
         onSubmit={handleAddPlan}
         title="Create New Plan"
         placeholder="Enter name for new plan..."
+        existingItems={plans}
+      />
+
+      <CreateItemModal
+        opened={duplicateModalOpened}
+        onClose={() => setDuplicateModalOpened(false)}
+        onSubmit={handleDuplicatePlan}
+        title="Duplicate Plan"
+        placeholder="Enter name for duplicated plan..."
         existingItems={plans}
       />
 
