@@ -1,3 +1,8 @@
+import { parseWeeks } from './utils.js';
+
+// Teaching weeks 1..13 by 7 days; index = week * 7 + day (week 0 unused).
+const WEEK_DAY_SLOTS = 14 * 7;
+
 export const generateTimetables = (courseData, selectedCourseCodes, config) => {
   if (!selectedCourseCodes || selectedCourseCodes.length === 0) return { success: false, reason: "No courses selected." };
 
@@ -48,18 +53,28 @@ export const generateTimetables = (courseData, selectedCourseCodes, config) => {
     const groups = new Map();
     for (const index of orig.indexes) {
       if (!checkBounds(index.lessons)) continue;
-      const key = index.lessons.map(l => `${l.day}-${l.time}`).sort().join('|');
+      const key = index.lessons.map(l => `${l.day}-${l.time}-${l.remark || ''}`).sort().join('|');
       if (groups.has(key)) {
         groups.get(key).indexNumbers.push(index.index_number);
         continue;
       }
-      const masks = [0, 0, 0, 0, 0, 0, 0];
+      // One time-slot mask per (teaching week, day), so e.g. an odd-week lab and an
+      // even-week lab in the same slot don't count as a clash.
+      const masks = new Array(WEEK_DAY_SLOTS).fill(0);
       for (const lesson of index.lessons) {
         if (!lesson.time) continue;
         const d = dayMap[lesson.day];
-        if (d !== undefined) masks[d] |= parseToBitmask(lesson.time);
+        if (d === undefined) continue;
+        const slotMask = parseToBitmask(lesson.time);
+        const weeks = parseWeeks(lesson.remark);
+        for (let w = 1; w <= 13; w++) {
+          if (weeks & (1 << w)) masks[w * 7 + d] |= slotMask;
+        }
       }
-      groups.set(key, { index, masks, indexNumbers: [index.index_number] });
+      // Only the non-empty (week, day) entries are needed for the clash check.
+      const slots = [];
+      masks.forEach((m, k) => { if (m) slots.push([k, m]); });
+      groups.set(key, { index, slots, indexNumbers: [index.index_number] });
     }
     return { courseCode: orig.courseCode || orig.course_code, groups: Array.from(groups.values()) };
   }).filter(Boolean);
@@ -97,22 +112,17 @@ export const generateTimetables = (courseData, selectedCourseCodes, config) => {
     for (const group of course.groups) {
       if (aborted) break;
 
-      const masks = group.masks;
       let clash = false;
-      for (let d = 0; d < 7; d++) {
-        if ((currentMasks[d] & masks[d]) !== 0) {
+      for (const [k, m] of group.slots) {
+        if ((currentMasks[k] & m) !== 0) {
           clash = true;
           break;
         }
       }
       if (clash) continue;
 
-      const newMasks = [
-        currentMasks[0] | masks[0], currentMasks[1] | masks[1],
-        currentMasks[2] | masks[2], currentMasks[3] | masks[3],
-        currentMasks[4] | masks[4], currentMasks[5] | masks[5],
-        currentMasks[6] | masks[6],
-      ];
+      const newMasks = currentMasks.slice();
+      for (const [k, m] of group.slots) newMasks[k] |= m;
 
       currentSchedule.push({ courseCode: course.courseCode, index: group.index, alternatives: group.indexNumbers });
       dfs(courseIdx + 1, newMasks, currentSchedule);
@@ -120,7 +130,7 @@ export const generateTimetables = (courseData, selectedCourseCodes, config) => {
     }
   };
 
-  dfs(0, [0, 0, 0, 0, 0, 0, 0], []);
+  dfs(0, new Array(WEEK_DAY_SLOTS).fill(0), []);
 
   if (aborted && validSchedules.length === 0) {
     return { success: false, reason: "The generator timed out while searching because there are too many complex combinations. Please try removing a course or restricting your time bounds further." };
@@ -179,62 +189,56 @@ export const generateTimetables = (courseData, selectedCourseCodes, config) => {
       }
     }
 
-    let totalGaps = 0, gapCount = 0, maxDayDuration = 0, maxConsecutive = 0;
+    // Every individual gap, day length and back-to-back block is collected so each one
+    // is scored, instead of only looking at the average gap or the single worst day.
+    const gaps = [], dayDurations = [], blocks = [];
+    let freeDays = 0;
 
     Object.keys(days).forEach(day => {
       const lessons = days[day].sort((a, b) => a.start - b.start);
-      if (lessons.length === 0) return;
-
-      maxDayDuration = Math.max(maxDayDuration, lessons[lessons.length - 1].end - lessons[0].start);
-      let consecutiveBlock = lessons[0].end - lessons[0].start;
-      maxConsecutive = Math.max(maxConsecutive, consecutiveBlock);
-
-      for (let i = 1; i < lessons.length; i++) {
-        const gap = lessons[i].start - lessons[i - 1].end;
-        if (gap > 0) {
-          totalGaps += gap;
-          gapCount++;
-          consecutiveBlock = lessons[i].end - lessons[i].start;
-        } else {
-          consecutiveBlock += (lessons[i].end - lessons[i].start);
-        }
-        maxConsecutive = Math.max(maxConsecutive, consecutiveBlock);
+      if (lessons.length === 0) {
+        freeDays++;
+        return;
       }
+
+      dayDurations.push(Math.max(...lessons.map(l => l.end)) - lessons[0].start);
+
+      // Lessons in the same slot on different weeks overlap here, so merge by the
+      // furthest end time seen so far rather than adding their durations.
+      let blockStart = lessons[0].start, blockEnd = lessons[0].end;
+      for (let i = 1; i < lessons.length; i++) {
+        const gap = lessons[i].start - blockEnd;
+        if (gap > 0) {
+          gaps.push(gap);
+          blocks.push(blockEnd - blockStart);
+          blockStart = lessons[i].start;
+        }
+        blockEnd = Math.max(blockEnd, lessons[i].end);
+      }
+      blocks.push(blockEnd - blockStart);
     });
 
-    return { avgGap: gapCount > 0 ? totalGaps / gapCount : 0, maxDayDuration, maxConsecutive };
+    return { gaps, dayDurations, blocks, freeDays };
   };
 
-  const scoreGaps = (avgGap) => {
-    if (!config.gaps || typeof config.gaps !== 'object') return 0;
-    if (avgGap < 1) return getWeightScore(config.gaps, '<1h');
-    if (avgGap <= 2) return getWeightScore(config.gaps, '1-2h');
-    if (avgGap <= 3) return getWeightScore(config.gaps, '2-3h');
-    if (avgGap <= 4) return getWeightScore(config.gaps, '3-4h');
-    return getWeightScore(config.gaps, '>4h');
-  };
+  const gapBucket = (h) => h < 1 ? '<1h' : h <= 2 ? '1-2h' : h <= 3 ? '2-3h' : h <= 4 ? '3-4h' : '>4h';
+  const durationBucket = (h) => h < 2 ? '<2h' : h <= 4 ? '2-4h' : h <= 6 ? '4-6h' : h <= 8 ? '6-8h' : '>8h';
+  const freeDaysBucket = (n) => n >= 3 ? '3+' : String(n);
 
-  const scoreDayDuration = (maxDayDuration) => {
-    if (!config.dayDuration || typeof config.dayDuration !== 'object') return 0;
-    if (maxDayDuration < 2) return getWeightScore(config.dayDuration, '<2h');
-    if (maxDayDuration <= 4) return getWeightScore(config.dayDuration, '2-4h');
-    if (maxDayDuration <= 6) return getWeightScore(config.dayDuration, '4-6h');
-    if (maxDayDuration <= 8) return getWeightScore(config.dayDuration, '6-8h');
-    return getWeightScore(config.dayDuration, '>8h');
-  };
-
-  const scoreConsecutive = (maxConsecutive) => {
-    if (!config.consecutiveClasses || typeof config.consecutiveClasses !== 'object') return 0;
-    if (maxConsecutive < 2) return getWeightScore(config.consecutiveClasses, '<2h');
-    if (maxConsecutive <= 4) return getWeightScore(config.consecutiveClasses, '2-4h');
-    if (maxConsecutive <= 6) return getWeightScore(config.consecutiveClasses, '4-6h');
-    if (maxConsecutive <= 8) return getWeightScore(config.consecutiveClasses, '6-8h');
-    return getWeightScore(config.consecutiveClasses, '>8h');
+  // Average of each item's preference score, so one bad gap or day still pulls the score down.
+  const averageScore = (configObj, values, toBucket) => {
+    if (!configObj || typeof configObj !== 'object' || values.length === 0) return 0;
+    return values.reduce((sum, v) => sum + getWeightScore(configObj, toBucket(v)), 0) / values.length;
   };
 
   const scoreSchedule = (scheduleObj) => {
     const metrics = calculateMetrics(scheduleObj.representative);
-    const score = scoreGaps(metrics.avgGap) + scoreDayDuration(metrics.maxDayDuration) + scoreConsecutive(metrics.maxConsecutive);
+    // No gaps at all scores like the shortest gap bucket, as before.
+    const score =
+      averageScore(config.gaps, metrics.gaps.length ? metrics.gaps : [0], gapBucket) +
+      averageScore(config.dayDuration, metrics.dayDurations, durationBucket) +
+      averageScore(config.consecutiveClasses, metrics.blocks, durationBucket) +
+      getWeightScore(config.freeDays, freeDaysBucket(metrics.freeDays));
     scheduleObj.score = score;
     return score;
   };

@@ -618,6 +618,24 @@ function ConfigPanel({ id, courseData, selectedIndexes, setSelectedIndexes, hand
             </Accordion.Panel>
           </Accordion.Item>
 
+          <Accordion.Item value="free-days">
+            <Accordion.Control>Free Days (Mon-Fri)</Accordion.Control>
+            <Accordion.Panel>
+              <Stack gap="xs">
+                {['0', '1', '2', '3+'].map(bucket => (
+                  <Group key={bucket} justify="space-between" align="center">
+                    <Text size="sm">{bucket === '1' ? '1 day' : `${bucket} days`}</Text>
+                    <PreferenceSelect
+                      value={generatorConfig.freeDays?.[bucket]}
+                      onChange={(val) => handleConfigMatrixChange('freeDays', bucket, val)}
+                      disabledValues={Object.values(generatorConfig.freeDays || {})}
+                    />
+                  </Group>
+                ))}
+              </Stack>
+            </Accordion.Panel>
+          </Accordion.Item>
+
           <Accordion.Item value="times">
             <Accordion.Control>Day Start and End Time</Accordion.Control>
             <Accordion.Panel>
