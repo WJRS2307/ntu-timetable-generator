@@ -11,13 +11,11 @@ export const generateTimetables = (courseData, selectedCourseCodes, config) => {
   const parseToBitmask = (timeStr) => {
     if (!timeStr) return 0;
     const [start, end] = timeStr.split('-');
-    const getSlot = (t) => {
-      const hrs = parseInt(t.substring(0, 2), 10);
-      const mins = parseInt(t.substring(2, 4), 10);
-      return (hrs - 8) * 2 + (mins === 30 ? 1 : 0);
-    };
-    const startSlot = getSlot(start);
-    const endSlot = getSlot(end);
+    // Minutes since 08:00. Round the start down and the end up so every slot a
+    // lesson touches is marked (e.g. 1030-1150 covers 10:30, 11:00 and 11:30).
+    const getMinutes = (t) => parseInt(t.substring(0, 2), 10) * 60 + parseInt(t.substring(2, 4), 10) - 8 * 60;
+    const startSlot = Math.floor(getMinutes(start) / 30);
+    const endSlot = Math.ceil(getMinutes(end) / 30);
     let mask = 0;
     for (let i = startSlot; i < endSlot; i++) {
       if (i >= 0 && i < 32) mask |= (1 << i);
@@ -44,29 +42,37 @@ export const generateTimetables = (courseData, selectedCourseCodes, config) => {
   const coursesToGenerate = selectedCourseCodes.map(code => {
     const orig = courseData.find(c => (c.courseCode || c.course_code) === code);
     if (!orig) return null;
-    const c = JSON.parse(JSON.stringify(orig));
-    c.indexes = c.indexes.filter(idx => checkBounds(idx.lessons));
 
-    for (const index of c.indexes) {
-      index.masks = [0, 0, 0, 0, 0, 0, 0];
+    // Indexes with identical lesson times are interchangeable for clash checks and scoring,
+    // so search over one group per distinct time pattern instead of every index.
+    const groups = new Map();
+    for (const index of orig.indexes) {
+      if (!checkBounds(index.lessons)) continue;
+      const key = index.lessons.map(l => `${l.day}-${l.time}`).sort().join('|');
+      if (groups.has(key)) {
+        groups.get(key).indexNumbers.push(index.index_number);
+        continue;
+      }
+      const masks = [0, 0, 0, 0, 0, 0, 0];
       for (const lesson of index.lessons) {
         if (!lesson.time) continue;
         const d = dayMap[lesson.day];
-        if (d !== undefined) index.masks[d] |= parseToBitmask(lesson.time);
+        if (d !== undefined) masks[d] |= parseToBitmask(lesson.time);
       }
+      groups.set(key, { index, masks, indexNumbers: [index.index_number] });
     }
-    return c;
+    return { courseCode: orig.courseCode || orig.course_code, groups: Array.from(groups.values()) };
   }).filter(Boolean);
 
   if (coursesToGenerate.length === 0) return { success: false, reason: "Course data not found." };
 
   for (const course of coursesToGenerate) {
-    if (course.indexes.length === 0) {
-      return { success: false, reason: `Could not generate timetable. The course ${course.courseCode || course.course_code} has no valid classes that fit within your specified Day Start/End time bounds.` };
+    if (course.groups.length === 0) {
+      return { success: false, reason: `Could not generate timetable. The course ${course.courseCode} has no valid classes that fit within your specified Day Start/End time bounds.` };
     }
   }
 
-  coursesToGenerate.sort((a, b) => a.indexes.length - b.indexes.length);
+  coursesToGenerate.sort((a, b) => a.groups.length - b.groups.length);
 
   let validSchedules = [];
   let iterations = 0;
@@ -88,12 +94,13 @@ export const generateTimetables = (courseData, selectedCourseCodes, config) => {
     }
 
     const course = coursesToGenerate[courseIdx];
-    for (const index of course.indexes) {
+    for (const group of course.groups) {
       if (aborted) break;
 
+      const masks = group.masks;
       let clash = false;
       for (let d = 0; d < 7; d++) {
-        if ((currentMasks[d] & index.masks[d]) !== 0) {
+        if ((currentMasks[d] & masks[d]) !== 0) {
           clash = true;
           break;
         }
@@ -101,13 +108,13 @@ export const generateTimetables = (courseData, selectedCourseCodes, config) => {
       if (clash) continue;
 
       const newMasks = [
-        currentMasks[0] | index.masks[0], currentMasks[1] | index.masks[1],
-        currentMasks[2] | index.masks[2], currentMasks[3] | index.masks[3],
-        currentMasks[4] | index.masks[4], currentMasks[5] | index.masks[5],
-        currentMasks[6] | index.masks[6],
+        currentMasks[0] | masks[0], currentMasks[1] | masks[1],
+        currentMasks[2] | masks[2], currentMasks[3] | masks[3],
+        currentMasks[4] | masks[4], currentMasks[5] | masks[5],
+        currentMasks[6] | masks[6],
       ];
 
-      currentSchedule.push({ courseCode: course.courseCode || course.course_code, index });
+      currentSchedule.push({ courseCode: course.courseCode, index: group.index, alternatives: group.indexNumbers });
       dfs(courseIdx + 1, newMasks, currentSchedule);
       currentSchedule.pop();
     }
@@ -243,7 +250,8 @@ export const generateTimetables = (courseData, selectedCourseCodes, config) => {
   }
 
   const maxScore = finalSchedules[0].score;
-  const topTier = finalSchedules.filter(s => s.score >= maxScore * 0.8);
+  // Within 20% of the best score; using abs() keeps this correct when the best score is negative.
+  const topTier = finalSchedules.filter(s => s.score >= maxScore - Math.abs(maxScore) * 0.2);
 
   for (let i = topTier.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -254,12 +262,15 @@ export const generateTimetables = (courseData, selectedCourseCodes, config) => {
 
   const plans = finalSchedules.slice(0, 1).map(s => {
     const mapped = {};
+    const alternatives = {};
     for (const item of s.representative) {
       mapped[item.courseCode] = item.index.index_number;
+      alternatives[item.courseCode] = item.alternatives;
     }
     return {
       combinations: s.combinations,
       selectedIndexes: mapped,
+      alternatives,
       score: s.score
     };
   });
