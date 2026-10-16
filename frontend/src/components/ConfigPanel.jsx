@@ -16,8 +16,8 @@ function ConfigPanel({ id, courseData, selectedIndexes, setSelectedIndexes, hand
   const { colorScheme } = useMantineColorScheme();
   const isDark = colorScheme === 'dark';
 
-  const showAlert = (title, message, type = 'info') => {
-    setCustomAlert({ opened: true, title, message, type });
+  const showAlert = (title, message, type = 'info', suggestions = []) => {
+    setCustomAlert({ opened: true, title, message, type, suggestions });
   };
 
   const initialPlans = (() => {
@@ -193,9 +193,12 @@ function ConfigPanel({ id, courseData, selectedIndexes, setSelectedIndexes, hand
     }
   };
 
-  const handleGenerate = () => {
+  // configOverride / removeCourse let a failure suggestion re-run the generator straight away,
+  // without waiting for the state update to land.
+  const handleGenerate = (configOverride, removeCourse) => {
     if (isGenerating) return;
-    const selectedCourseCodes = [...new Set(selectedIndexes.map(s => s.courseCode))];
+    const configToUse = configOverride || generatorConfig;
+    const selectedCourseCodes = [...new Set(selectedIndexes.map(s => s.courseCode))].filter(code => code !== removeCourse);
     if (selectedCourseCodes.length === 0) {
       showAlert("Missing Requirements", "Please select at least one course.", "error");
       return;
@@ -210,7 +213,7 @@ function ConfigPanel({ id, courseData, selectedIndexes, setSelectedIndexes, hand
       const result = event.data;
 
       if (!result || !result.success) {
-        showAlert("Generation Failed", result?.reason || "No valid timetables could be generated with the current constraints.", "error");
+        showAlert("Generation Failed", result?.reason || "No valid timetables could be generated with the current constraints.", "error", result?.suggestions || []);
         worker.terminate();
         return;
       }
@@ -246,7 +249,20 @@ function ConfigPanel({ id, courseData, selectedIndexes, setSelectedIndexes, hand
       worker.terminate();
     };
 
-    worker.postMessage({ courseData, selectedCourseCodes, generatorConfig });
+    worker.postMessage({ courseData, selectedCourseCodes, generatorConfig: configToUse });
+  };
+
+  const applySuggestion = (suggestion) => {
+    setCustomAlert(prev => ({ ...prev, opened: false }));
+    let config = generatorConfig;
+    if (suggestion.config) {
+      config = { ...generatorConfig, ...suggestion.config };
+      setGeneratorConfig(config);
+      if (selectedGenerator) {
+        localStorage.setItem(`${id}_generator_${selectedGenerator}`, JSON.stringify(config));
+      }
+    }
+    handleGenerate(config, suggestion.removeCourse);
   };
 
   const planOptions = plans
@@ -672,7 +688,7 @@ function ConfigPanel({ id, courseData, selectedIndexes, setSelectedIndexes, hand
           fullWidth
           size="md"
           mb="xl"
-          onClick={handleGenerate}
+          onClick={() => handleGenerate()}
           disabled={selectedIndexes.length === 0 || isGenerating}
           loading={isGenerating}
           variant="filled"
@@ -726,6 +742,25 @@ function ConfigPanel({ id, courseData, selectedIndexes, setSelectedIndexes, hand
         overlayProps={{ backgroundOpacity: 0.5, blur: 4 }}
       >
         <Text style={{ whiteSpace: 'pre-wrap' }}>{customAlert.message}</Text>
+        {customAlert.suggestions?.length > 0 && (
+          <Stack gap="xs" mt="md">
+            {customAlert.suggestions.map(s => (
+              <Button
+                key={s.label}
+                variant="light"
+                fullWidth
+                h="auto"
+                py="xs"
+                justify="space-between"
+                onClick={() => applySuggestion(s)}
+                styles={{ label: { display: 'block', whiteSpace: 'normal', textAlign: 'left' } }}
+              >
+                <Text fw={700} size="sm">{s.label}</Text>
+                <Text size="xs" c="dimmed" style={{ whiteSpace: 'pre-wrap' }}>{s.description}</Text>
+              </Button>
+            ))}
+          </Stack>
+        )}
         <Group justify="flex-end" mt="md">
           <Button onClick={() => setCustomAlert({ ...customAlert, opened: false })}>
             OK
