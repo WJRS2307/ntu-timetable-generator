@@ -1,0 +1,3271 @@
+[
+    {
+        "course_code": "HW0288",
+        "title": "ENGINEERING COMMUNICATION",
+        "academic_units": "2.0 AU",
+        "school_category": "Mechanical Engineering (ME) (RMS) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23012",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "MON",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "MON",
+                        "time": "0830-1020",
+                        "venue": "TR+32",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23013",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MA2",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA2",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "TR+33",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23014",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MA3",
+                        "day": "MON",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA3",
+                        "day": "MON",
+                        "time": "1630-1820",
+                        "venue": "LHN-TR+17",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23015",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MA4",
+                        "day": "TUE",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA4",
+                        "day": "TUE",
+                        "time": "1630-1820",
+                        "venue": "TR+5",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23016",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MA5",
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA5",
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "TR+2",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23017",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MA6",
+                        "day": "WED",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA6",
+                        "day": "WED",
+                        "time": "0930-1120",
+                        "venue": "TR+2",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23018",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MA7",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA7",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "TR+37",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23019",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MA8",
+                        "day": "FRI",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA0218",
+        "title": "INTRODUCTION TO DATA SCIENCE & ARTIFICIAL INTELLIGENCE*",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME) (RMS) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23020",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "CAE2 LAB",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23021",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA2",
+                        "day": "MON",
+                        "time": "1530-1720",
+                        "venue": "CAE2 LAB",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23022",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA3",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "CAE2 LAB",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23023",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA4",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "CAE2 LAB",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23024",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA5",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "CAE2 LAB",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23025",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA6",
+                        "day": "WED",
+                        "time": "1530-1720",
+                        "venue": "CAE2 LAB",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23026",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA7",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "CAE2 LAB",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23027",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA8",
+                        "day": "THU",
+                        "time": "1530-1720",
+                        "venue": "CAE2 LAB",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23028",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA9",
+                        "day": "FRI",
+                        "time": "0830-1020",
+                        "venue": "CAE2 LAB",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23029",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA10",
+                        "day": "FRI",
+                        "time": "0830-1020",
+                        "venue": "CAE2 LAB",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA3001",
+        "title": "MACHINE ELEMENT DESIGN~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME) (RMS) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23228",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "LHN-TR+17",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23229",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA2",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "LHN-TR+16",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA2",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23230",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA3",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "LHN-TR+17",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA3",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23231",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA4",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "LHN-TR+16",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA4",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23232",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA5",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "LHN-TR+17",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA5",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23233",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA6",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "LHN-TR+18",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA6",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23234",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA7",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "LHN-TR+19",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA7",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23235",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA8",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "LHN-TR+18",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA8",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23236",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA9",
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "LHN-TR+19",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA9",
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23237",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA10",
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "LHN-TR+18",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA10",
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA3002",
+        "title": "SOLID MECHANICS & VIBRATION",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME) (RMS) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23238",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "MON",
+                        "time": "0930-1020",
+                        "venue": "LHN-TR+02",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "MON",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23239",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA2",
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "LHN-TR+02",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA2",
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23240",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA3",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "LHN-TR+02",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA3",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23241",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA4",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "LHN-TR+02",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA4",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23242",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA5",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "LHN-TR+02",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA5",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23243",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA6",
+                        "day": "WED",
+                        "time": "0930-1020",
+                        "venue": "LHN-TR+16",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA6",
+                        "day": "WED",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23244",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA7",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "LHN-TR+16",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA7",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23245",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA8",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "LHN-TR+16",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA8",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA3003",
+        "title": "HEAT TRANSFER",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME) (RMS) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23246",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "MON",
+                        "time": "0930-1050",
+                        "venue": "LHN-TR+03",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "MON",
+                        "time": "0930-1050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23247",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA2",
+                        "day": "MON",
+                        "time": "1130-1250",
+                        "venue": "LHN-TR+03",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA2",
+                        "day": "MON",
+                        "time": "1130-1250",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23248",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA3",
+                        "day": "TUE",
+                        "time": "0930-1050",
+                        "venue": "LHN-TR+03",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA3",
+                        "day": "TUE",
+                        "time": "0930-1050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23249",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA4",
+                        "day": "TUE",
+                        "time": "1130-1250",
+                        "venue": "LHN-TR+03",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA4",
+                        "day": "TUE",
+                        "time": "1130-1250",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23250",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA5",
+                        "day": "WED",
+                        "time": "0930-1050",
+                        "venue": "LHN-TR+07",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA5",
+                        "day": "WED",
+                        "time": "0930-1050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23251",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA6",
+                        "day": "WED",
+                        "time": "1130-1250",
+                        "venue": "LHN-TR+07",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA6",
+                        "day": "WED",
+                        "time": "1130-1250",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23252",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA7",
+                        "day": "THU",
+                        "time": "0930-1050",
+                        "venue": "TR+1",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA7",
+                        "day": "THU",
+                        "time": "0930-1050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23253",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA8",
+                        "day": "THU",
+                        "time": "0930-1050",
+                        "venue": "TR+34",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA8",
+                        "day": "THU",
+                        "time": "0930-1050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23254",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA9",
+                        "day": "THU",
+                        "time": "1130-1250",
+                        "venue": "TR+1",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA9",
+                        "day": "THU",
+                        "time": "1130-1250",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23255",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA10",
+                        "day": "THU",
+                        "time": "1130-1250",
+                        "venue": "LHN-TR+03",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA10",
+                        "day": "THU",
+                        "time": "1130-1250",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23256",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA11",
+                        "day": "FRI",
+                        "time": "0930-1050",
+                        "venue": "TR+1",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA11",
+                        "day": "FRI",
+                        "time": "0930-1050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23257",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA12",
+                        "day": "FRI",
+                        "time": "0930-1050",
+                        "venue": "TR+21",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA12",
+                        "day": "FRI",
+                        "time": "0930-1050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23258",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA13",
+                        "day": "FRI",
+                        "time": "1130-1250",
+                        "venue": "TR+1",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA13",
+                        "day": "FRI",
+                        "time": "1130-1250",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA3004",
+        "title": "MATHEMATICAL METHODS IN ENGINEERING",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME) (RMS) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23259",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "LHN-TR+01",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23260",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA2",
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA2",
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "LHN-TR+53",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23261",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA3",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "LHN-TR+03",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA3",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23262",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA4",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "LHN-TR+02",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA4",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23263",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA5",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "LHN-TR+02",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA5",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23264",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA6",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "LHN-TR+02",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA6",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23265",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA7",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "LHN-TR+01",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA7",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA3005",
+        "title": "CONTROL THEORY",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME) (RMS) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23266",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "MON",
+                        "time": "0930-1020",
+                        "venue": "TR+2",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "MON",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23267",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA2",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "TR+2",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA2",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23268",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA3",
+                        "day": "TUE",
+                        "time": "0930-1020",
+                        "venue": "TR+36",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA3",
+                        "day": "TUE",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23269",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA4",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "TR+36",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA4",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23270",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA5",
+                        "day": "WED",
+                        "time": "0930-1020",
+                        "venue": "TR+32",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA5",
+                        "day": "WED",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23271",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA6",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "TR+32",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA6",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23272",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA7",
+                        "day": "THU",
+                        "time": "0930-1020",
+                        "venue": "TR+3",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA7",
+                        "day": "THU",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23273",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA8",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "TR+3",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA8",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23274",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA9",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "TR+3",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA9",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA3006",
+        "title": "FLUID MECHANICS",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME) (RMS) Year 3",
+        "exam": {
+            "date": "26 November 2026",
+            "day": "Thursday",
+            "time": "5.00 pm",
+            "duration": "2 hr 30 min"
+        },
+        "indexes": [
+            {
+                "index_number": "23275",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "LHN-TR+40",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23276",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA2",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "TR+5",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA2",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23277",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA3",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA3",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "LHN-TR+40",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23278",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA4",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "TR+4",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA4",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23279",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA5",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA5",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "LHN-TR+20",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23280",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA6",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "LHN-TR+20",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA6",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23281",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA7",
+                        "day": "THU",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA7",
+                        "day": "THU",
+                        "time": "0930-1020",
+                        "venue": "LHN-TR+40",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23282",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA8",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA8",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "LHN-TR+40",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23283",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA9",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA9",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LHN-TR+24",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23284",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA10",
+                        "day": "FRI",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA10",
+                        "day": "FRI",
+                        "time": "1030-1120",
+                        "venue": "LHN-LT",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA3071",
+        "title": "ENGINEERING EXPERIMENTS (ME)",
+        "academic_units": "1.0 AU",
+        "school_category": "Mechanical Engineering (ME) (RMS) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23285",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME01",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.4",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23286",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME02",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.9",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23287",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME03",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.10",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23288",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME04",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.36",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23289",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME05",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.14",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23290",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME06",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.18",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23291",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME07",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.23",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23292",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME08",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.25",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23293",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME09",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.26",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23294",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME10",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.27",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23295",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME11",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.33",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23296",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME12",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.34",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23297",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME13",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.4",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23298",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME14",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.9",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23299",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME15",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.10",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23300",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME16",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.36",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23301",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME17",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.14",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23302",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME18",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.18",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23303",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME19",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.23",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23304",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME20",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.25",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23305",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME21",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.26",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23306",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME22",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.27",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23307",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME23",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.33",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23308",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME24",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.34",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23309",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME25",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.4",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23310",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME26",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.5",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23311",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME27",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.10",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23312",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME28",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.14",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23313",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME29",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.15",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23314",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME30",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.18",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23315",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME31",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.23",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23316",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME32",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.25",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23317",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME33",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.26",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23318",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME34",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.13",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23319",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME35",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.32",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23320",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME36",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.35",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23321",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME37",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.4",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23322",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME38",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.5",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23323",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME39",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.10",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23324",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME40",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.14",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23325",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME41",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.15",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23326",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME42",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.18",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23327",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME43",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.23",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23328",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME44",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.25",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23329",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME45",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.26",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23330",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME46",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.13",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23331",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME47",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.32",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23332",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "ME48",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "6EXP&P3.35",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            }
+        ]
+    }
+]

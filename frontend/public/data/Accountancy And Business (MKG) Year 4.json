@@ -7,124 +7,116 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00889",
+                "index_number": "00710",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "MON",
+                        "day": "WED",
                         "time": "0930-1220",
-                        "venue": "S3-SR5",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "S3-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00890",
+                "index_number": "00711",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
-                        "day": "MON",
+                        "day": "WED",
                         "time": "1430-1720",
-                        "venue": "ABS-SR13",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "S4-SR13",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00891",
+                "index_number": "00712",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "3",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "S4-SR22",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00892",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "4",
-                        "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "S4-SR22",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00893",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "5",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "ABS-SR8",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BM2502",
-        "title": "MARKETING INTELLIGENCE: AI & DATA-DRIVEN INSIGHTS*",
-        "academic_units": "4.0 AU",
-        "school_category": "Accountancy And Business (MKG) Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "01200",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "1",
-                        "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "S4-SR1",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BM2504",
-        "title": "INTEGRATED MARKETING COMMUNICATIONS*",
-        "academic_units": "4.0 AU",
-        "school_category": "Accountancy And Business (MKG) Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "00945",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "1",
                         "day": "THU",
                         "time": "0930-1220",
-                        "venue": "ABS-SR14",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "S4-SR14",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BM2505",
+        "title": "VALUE CREATION IN CONSUMER JOURNEY*",
+        "academic_units": "4.0 AU",
+        "school_category": "Accountancy And Business (MKG) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00720",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "//S3-SR5",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00946",
+                "index_number": "00721",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
-                        "day": "THU",
+                        "day": "WED",
                         "time": "1430-1720",
-                        "venue": "S3-SR9",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "//S3-SR5",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -138,41 +130,44 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00919",
+                "index_number": "00730",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
                         "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "S3-SR5",
-                        "remark": ""
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "//S4-SR23",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00920",
+                "index_number": "00731",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "S4-SR20",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00921",
-                "lessons": [
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
                     {
                         "type": "SEM",
-                        "group": "3",
-                        "day": "TUE",
+                        "group": "2",
+                        "day": "MON",
                         "time": "1430-1720",
-                        "venue": "S4-SR20",
-                        "remark": ""
+                        "venue": "//ABS-SR6",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -186,41 +181,65 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00933",
+                "index_number": "00740",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
                         "day": "MON",
                         "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0930-1220",
                         "venue": "S3-SR9",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00934",
+                "index_number": "00741",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
                         "day": "MON",
                         "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "MON",
+                        "time": "1430-1720",
                         "venue": "S3-SR9",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00935",
+                "index_number": "00742",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "3",
-                        "day": "WED",
+                        "day": "TUE",
                         "time": "0930-1220",
-                        "venue": "S4-SR18",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "S3-SR1",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -234,28 +253,44 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00947",
+                "index_number": "00750",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "MON",
+                        "day": "TUE",
                         "time": "0930-1220",
-                        "venue": "//ABS-SR4",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "S4-SR8",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00948",
+                "index_number": "00751",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
-                        "day": "MON",
+                        "day": "TUE",
                         "time": "1430-1720",
-                        "venue": "//S3-SR6",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "S3-SR9",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -269,124 +304,116 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00897",
+                "index_number": "00715",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "MON",
+                        "day": "WED",
                         "time": "0930-1220",
-                        "venue": "S3-SR5",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "S3-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00898",
+                "index_number": "00716",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
-                        "day": "MON",
+                        "day": "WED",
                         "time": "1430-1720",
-                        "venue": "ABS-SR13",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "S4-SR13",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00899",
+                "index_number": "00717",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "3",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "S4-SR22",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00900",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "4",
-                        "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "S4-SR22",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00901",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "5",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "ABS-SR8",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BM2510",
-        "title": "MARKETING INTELLIGENCE: AI & DATA-DRIVEN INSIGHTS~",
-        "academic_units": "3.0 AU",
-        "school_category": "Accountancy And Business (MKG) Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "01203",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "1",
-                        "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "S4-SR1",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BM2512",
-        "title": "INTEGRATED MARKETING COMMUNICATIONS~",
-        "academic_units": "3.0 AU",
-        "school_category": "Accountancy And Business (MKG) Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "00951",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "1",
                         "day": "THU",
                         "time": "0930-1220",
-                        "venue": "ABS-SR14",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "S4-SR14",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BM2513",
+        "title": "VALUE CREATION IN CONSUMER JOURNEY~",
+        "academic_units": "3.0 AU",
+        "school_category": "Accountancy And Business (MKG) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00725",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "S3-SR5",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00952",
+                "index_number": "00726",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
-                        "day": "THU",
+                        "day": "WED",
                         "time": "1430-1720",
-                        "venue": "S3-SR9",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "S3-SR5",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -400,41 +427,44 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00926",
+                "index_number": "00735",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
                         "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "S3-SR5",
-                        "remark": ""
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "S4-SR23",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00927",
+                "index_number": "00736",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "S4-SR20",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00928",
-                "lessons": [
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
                     {
                         "type": "SEM",
-                        "group": "3",
-                        "day": "TUE",
+                        "group": "2",
+                        "day": "MON",
                         "time": "1430-1720",
-                        "venue": "S4-SR20",
-                        "remark": ""
+                        "venue": "ABS-SR6",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -448,41 +478,65 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00939",
+                "index_number": "00745",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
                         "day": "MON",
                         "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0930-1220",
                         "venue": "S3-SR9",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00940",
+                "index_number": "00746",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
                         "day": "MON",
                         "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "MON",
+                        "time": "1430-1720",
                         "venue": "S3-SR9",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00941",
+                "index_number": "00747",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "3",
-                        "day": "WED",
+                        "day": "TUE",
                         "time": "0930-1220",
-                        "venue": "S4-SR18",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "S3-SR1",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -496,63 +550,146 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00949",
+                "index_number": "00755",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "MON",
+                        "day": "TUE",
                         "time": "0930-1220",
-                        "venue": "ABS-SR4",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "//S4-SR8",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00950",
+                "index_number": "00756",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
-                        "day": "MON",
+                        "day": "TUE",
                         "time": "1430-1720",
-                        "venue": "S3-SR6",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "//S3-SR9",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BM2518",
-        "title": "TECH-POWERED MARKETING STRATEGIES FOR FMCG BRANDS~",
+        "course_code": "BM2517",
+        "title": "MARKETING SUSTAINABILITY FOR THE NEXT GENERATION*~",
         "academic_units": "3.0 AU",
         "school_category": "Accountancy And Business (MKG) Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "00955",
+                "index_number": "00760",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "WED",
+                        "day": "THU",
                         "time": "0930-1220",
-                        "venue": "S4-SR14",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ABS-SR8",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00956",
+                "index_number": "00761",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
-                        "day": "WED",
+                        "day": "THU",
                         "time": "1430-1720",
-                        "venue": "S4-SR14",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "ABS-SR8",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "00762",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "ABS-SR14",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BM3501",
+        "title": "MARKETING STRATEGY*",
+        "academic_units": "4.0 AU",
+        "school_category": "Accountancy And Business (MKG) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00765",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "S4-SR23",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -566,41 +703,74 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00958",
+                "index_number": "00770",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "S4-SR10",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "00771",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ABS-SR12",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BM3508",
+        "title": "MARKETING STRATEGY~",
+        "academic_units": "3.0 AU",
+        "school_category": "Accountancy And Business (MKG) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00768",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
                         "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "S4-SR23",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00959",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "2",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "S3-SR7",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00960",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "3",
-                        "day": "WED",
                         "time": "1430-1720",
-                        "venue": "S4-SR13",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "S4-SR23",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -614,63 +784,44 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00964",
+                "index_number": "00775",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "TUE",
+                        "day": "MON",
                         "time": "0930-1220",
-                        "venue": "S4-SR23",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "S4-SR10",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00965",
+                "index_number": "00776",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
-                        "day": "WED",
+                        "day": "THU",
                         "time": "0930-1220",
-                        "venue": "S3-SR7",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00966",
-                "lessons": [
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
                     {
                         "type": "SEM",
-                        "group": "3",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "S4-SR13",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BM3510",
-        "title": "DEVELOPING SOCIAL IMPACT BUSINESS",
-        "academic_units": "3.0 AU",
-        "school_category": "Accountancy And Business (MKG) Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "00983",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "1",
-                        "day": "FRI",
-                        "time": "0830-1120",
-                        "venue": "S4-SR19",
-                        "remark": ""
+                        "group": "2",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ABS-SR12",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -684,15 +835,74 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00985",
+                "index_number": "00790",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
                         "day": "FRI",
                         "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "FRI",
+                        "time": "0930-1220",
                         "venue": "S4-SR23",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BU5545",
+        "title": "CONSUMER NEUROSCIENCE: HOW BRAIN SCIENCE IS INFORMING BUS~#",
+        "academic_units": "3.0 AU",
+        "school_category": "Accountancy And Business (MKG) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00800",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "S3-SR10",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "00801",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "S4-SR18",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -706,15 +916,23 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00981",
+                "index_number": "00795",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
                         "day": "FRI",
                         "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "FRI",
+                        "time": "1330-1620",
                         "venue": "S4-SR23",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }

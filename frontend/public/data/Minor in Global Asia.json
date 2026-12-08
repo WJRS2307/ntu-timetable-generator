@@ -1,143 +1,20 @@
 [
     {
-        "course_code": "CS0209",
-        "title": "MEDIA LAW, ETHICS & POLICY*~",
-        "academic_units": "3.0 AU",
+        "course_code": "CS4054",
+        "title": "ASIAN CINEMA*~",
+        "academic_units": "4.0 AU",
         "school_category": "Minor in Global Asia",
         "exam": null,
         "indexes": [
             {
-                "index_number": "06019",
+                "index_number": "06066",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "FRI",
-                        "time": "1430-1620",
+                        "time": "1230-1620",
                         "venue": "LF-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "MON",
-                        "time": "1430-1550",
-                        "venue": "SCI-EXSR",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "06020",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "1430-1620",
-                        "venue": "LF-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "MON",
-                        "time": "1630-1750",
-                        "venue": "SCI-EXSR",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "06021",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "1430-1620",
-                        "venue": "LF-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "TUE",
-                        "time": "1430-1550",
-                        "venue": "SCI-EXSR",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "06022",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "1430-1620",
-                        "venue": "LF-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T4",
-                        "day": "TUE",
-                        "time": "1630-1750",
-                        "venue": "SCI-EXSR",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "CS2022",
-        "title": "MULTIMEDIA WRITING IN CHINESE*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Global Asia",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "06029",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "0930-1020",
-                        "venue": "SCI-TTM",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "SCI-TTM",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HA3014",
-        "title": "SINGAPORE'S FOREIGN POLICY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Global Asia",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "20136",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "SEM1",
-                        "day": "WED",
-                        "time": "1330-1620",
-                        "venue": "LHS-TR+44",
                         "remark": ""
                     }
                 ]
@@ -145,85 +22,8 @@
         ]
     },
     {
-        "course_code": "HE3033",
-        "title": "THE CHINESE ECONOMY~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Global Asia",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "9.00 am",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "19580",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "1530-1720",
-                        "venue": "LT24",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "FRI",
-                        "time": "1330-1420",
-                        "venue": "LHS-TR+51",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19581",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "1530-1720",
-                        "venue": "LT24",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "FRI",
-                        "time": "1430-1520",
-                        "venue": "LHS-TR+51",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19582",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "1530-1720",
-                        "venue": "LT24",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "FRI",
-                        "time": "1530-1620",
-                        "venue": "LHS-TR+51",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HH1002",
-        "title": "ASIA-PACIFIC IN GLOBAL HISTORY: PRE-1800*~",
+        "course_code": "HH1003",
+        "title": "ASIA-PACIFIC IN GLOBAL HISTORY: FROM 1800*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Global Asia",
         "exam": null,
@@ -234,18 +34,34 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1230-1420",
-                        "venue": "LT29",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "HSSAUDIT",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "FRI",
-                        "time": "1430-1520",
-                        "venue": "TR+92",
-                        "remark": "Teaching Wk2-13"
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "HSS-TR+5",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
@@ -255,18 +71,34 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1230-1420",
-                        "venue": "LT29",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "HSSAUDIT",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T2",
-                        "day": "FRI",
-                        "time": "1530-1620",
-                        "venue": "LHS-TR+29",
-                        "remark": "Teaching Wk2-13"
+                        "day": "WED",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "WED",
+                        "time": "1330-1420",
+                        "venue": "HSS-TR+5",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
@@ -276,18 +108,34 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1230-1420",
-                        "venue": "LT29",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "HSSAUDIT",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T3",
-                        "day": "FRI",
-                        "time": "1630-1720",
-                        "venue": "LHS-TR+29",
-                        "remark": "Teaching Wk2-13"
+                        "day": "WED",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "WED",
+                        "time": "1430-1520",
+                        "venue": "HSS-TR+5",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
@@ -297,262 +145,459 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1230-1420",
-                        "venue": "LT29",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "HSSAUDIT",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T4",
-                        "day": "FRI",
-                        "time": "1730-1820",
-                        "venue": "LHS-TR+29",
-                        "remark": "Teaching Wk2-13"
+                        "day": "WED",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "WED",
+                        "time": "1530-1620",
+                        "venue": "HSS-TR+5",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HH3005",
-        "title": "SEISMIC JAPAN: HISTORY, CULTURE & SOCIETY*~",
+        "course_code": "HL1005",
+        "title": "INTRODUCTION TO SINGAPORE LITERATURE*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Global Asia",
         "exam": null,
         "indexes": [
             {
-                "index_number": "17625",
+                "index_number": "17209",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
+                        "day": "TUE",
                         "time": "1030-1220",
-                        "venue": "HSSAUDIT",
-                        "remark": "Teaching Wk1-11,13"
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
+                        "day": "TUE",
                         "time": "1030-1220",
-                        "venue": "LT24",
-                        "remark": "Teaching Wk12"
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "FRI",
-                        "time": "1230-1320",
-                        "venue": "TR+66",
-                        "remark": "Teaching Wk2-13"
+                        "day": "TUE",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1330-1420",
+                        "venue": "TR+96",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "17626",
+                "index_number": "17210",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
+                        "day": "TUE",
                         "time": "1030-1220",
-                        "venue": "HSSAUDIT",
-                        "remark": "Teaching Wk1-11,13"
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
+                        "day": "TUE",
                         "time": "1030-1220",
-                        "venue": "LT24",
-                        "remark": "Teaching Wk12"
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T2",
-                        "day": "FRI",
+                        "day": "TUE",
                         "time": "1330-1420",
-                        "venue": "TR+66",
-                        "remark": "Teaching Wk2-13"
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "TUE",
+                        "time": "1330-1420",
+                        "venue": "TR+79",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "17627",
+                "index_number": "17211",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
+                        "day": "TUE",
                         "time": "1030-1220",
-                        "venue": "HSSAUDIT",
-                        "remark": "Teaching Wk1-11,13"
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
+                        "day": "TUE",
                         "time": "1030-1220",
-                        "venue": "LT24",
-                        "remark": "Teaching Wk12"
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T3",
-                        "day": "FRI",
+                        "day": "TUE",
                         "time": "1430-1520",
-                        "venue": "TR+66",
-                        "remark": "Teaching Wk2-13"
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "TR+79",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "17628",
+                "index_number": "17212",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
+                        "day": "TUE",
                         "time": "1030-1220",
-                        "venue": "HSSAUDIT",
-                        "remark": "Teaching Wk1-11,13"
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
+                        "day": "TUE",
                         "time": "1030-1220",
-                        "venue": "LT24",
-                        "remark": "Teaching Wk12"
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T4",
-                        "day": "FRI",
-                        "time": "1530-1620",
-                        "venue": "TR+66",
-                        "remark": "Teaching Wk2-13"
+                        "day": "WED",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "WED",
+                        "time": "0930-1020",
+                        "venue": "TR+87",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "17213",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T5",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T5",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "TR+87",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "17214",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T6",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T6",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "TR+87",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "17215",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T7",
+                        "day": "WED",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T7",
+                        "day": "WED",
+                        "time": "0930-1020",
+                        "venue": "TR+109",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "17216",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T8",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T8",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "TR+109",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HS1002",
-        "title": "SINGAPORE SOCIETY IN TRANSITION*~",
+        "course_code": "HR2006",
+        "title": "MODERN & CONTEMPORARY CHINESE ART*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Global Asia",
-        "exam": {
-            "date": "26 November 2026",
-            "day": "Thursday",
-            "time": "1.00 pm",
-            "duration": "2 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "19911",
+                "index_number": "17288",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "LT24",
-                        "remark": ""
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1030-1320",
+                        "venue": "LHS-TR+45",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "MON",
-                        "time": "1430-1520",
-                        "venue": "HSS-TR+2",
-                        "remark": ""
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "HR2007",
+        "title": "CONTEMPORARY SOUTHEAST ASIAN ART*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Global Asia",
+        "exam": null,
+        "indexes": [
             {
-                "index_number": "19912",
+                "index_number": "17289",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
+                        "type": "SEM",
+                        "group": "SEM1",
                         "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "LT24",
-                        "remark": ""
+                        "time": "1330-1620",
+                        "venue": "TR+114",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
-                        "type": "TUT",
-                        "group": "T2",
+                        "type": "SEM",
+                        "group": "SEM1",
                         "day": "MON",
-                        "time": "1530-1620",
-                        "venue": "HSS-TR+2",
-                        "remark": ""
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "HR3004",
+        "title": "ART IN THE AGE OF COLONIALISM*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Global Asia",
+        "exam": null,
+        "indexes": [
             {
-                "index_number": "19913",
+                "index_number": "17290",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "LT24",
-                        "remark": ""
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1030-1320",
+                        "venue": "HSSSEMRM3",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "MON",
-                        "time": "1630-1720",
-                        "venue": "HSS-TR+2",
-                        "remark": ""
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "HR3006",
+        "title": "20TH CENTURY SOUTHEAST ASIAN ART: BEING MODERN*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Global Asia",
+        "exam": null,
+        "indexes": [
             {
-                "index_number": "19914",
+                "index_number": "17291",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "LT24",
-                        "remark": ""
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "HSSSEMRM4",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
-                        "type": "TUT",
-                        "group": "T4",
-                        "day": "MON",
-                        "time": "1730-1820",
-                        "venue": "HSS-TR+2",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19915",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "LT24",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T5",
-                        "day": "MON",
-                        "time": "1830-1920",
-                        "venue": "HSS-TR+2",
-                        "remark": ""
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

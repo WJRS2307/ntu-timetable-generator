@@ -1,265 +1,458 @@
 [
     {
+        "course_code": "HJ5001",
+        "title": "INTRODUCTION TO HEALTH & SOCIETY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Social Sciences",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "20225",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "HSS-TR+2",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "HSS-TR+2",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "HN5010",
         "title": "SINGAPORE: IMAGINING THE NEXT 50 YEARS*~",
         "academic_units": "3.0 AU",
         "school_category": "Social Sciences",
-        "exam": {
-            "date": "26 November 2026",
-            "day": "Thursday",
-            "time": "5.00 pm",
-            "duration": "1 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "20001",
+                "index_number": "20202",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "MON",
                         "time": "1030-1220",
-                        "venue": "LHN-TR+03",
-                        "remark": ""
+                        "venue": "LHN-TR+29",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20002",
+                "index_number": "20203",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM2",
                         "day": "MON",
                         "time": "1330-1520",
-                        "venue": "LHN-TR+03",
-                        "remark": ""
+                        "venue": "LHN-TR+33",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM2",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20003",
+                "index_number": "20204",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM3",
                         "day": "MON",
                         "time": "1530-1720",
-                        "venue": "LHN-TR+03",
-                        "remark": ""
+                        "venue": "LHN-TR+32",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM3",
+                        "day": "MON",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20004",
+                "index_number": "20205",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM4",
                         "day": "WED",
                         "time": "1030-1220",
-                        "venue": "LHN-TR+03",
-                        "remark": ""
+                        "venue": "LHN-TR+19",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM4",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20005",
+                "index_number": "20206",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM5",
                         "day": "WED",
                         "time": "1330-1520",
-                        "venue": "LHN-TR+03",
-                        "remark": ""
+                        "venue": "LHN-TR+19",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM5",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20006",
+                "index_number": "20207",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM6",
                         "day": "WED",
                         "time": "1530-1720",
-                        "venue": "LHN-TR+03",
-                        "remark": ""
+                        "venue": "LHN-TR+19",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM6",
+                        "day": "WED",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20007",
+                "index_number": "20208",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM7",
-                        "day": "THU",
-                        "time": "1230-1420",
-                        "venue": "LHS-TR+32",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "LHN-TR+31",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM7",
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20008",
+                "index_number": "20209",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM8",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "LHS-TR+32",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "1130-1320",
+                        "venue": "LHN-TR+31",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM8",
+                        "day": "FRI",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20009",
+                "index_number": "20210",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM9",
-                        "day": "FRI",
-                        "time": "1030-1220",
-                        "venue": "LHS-TR+46",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "0830-1020",
+                        "venue": "LHN-TR+40",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM9",
+                        "day": "WED",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20010",
+                "index_number": "20211",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM10",
-                        "day": "FRI",
-                        "time": "0830-1020",
-                        "venue": "LHS-TR+46",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+40",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM10",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20011",
+                "index_number": "20212",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM11",
                         "day": "WED",
-                        "time": "0830-1020",
-                        "venue": "LHS-TR+31",
-                        "remark": ""
+                        "time": "1230-1420",
+                        "venue": "LHN-TR+40",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM11",
+                        "day": "WED",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20012",
+                "index_number": "20213",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM12",
                         "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LHS-TR+31",
-                        "remark": ""
+                        "time": "1430-1620",
+                        "venue": "LHN-TR+40",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM12",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20013",
+                "index_number": "20214",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM13",
                         "day": "WED",
-                        "time": "1330-1520",
-                        "venue": "LHS-TR+28",
-                        "remark": ""
+                        "time": "1630-1820",
+                        "venue": "LHN-TR+40",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM13",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20014",
+                "index_number": "20215",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM14",
-                        "day": "WED",
-                        "time": "1530-1720",
-                        "venue": "LHS-TR+28",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "1330-1520",
+                        "venue": "LHS-TR+34",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM14",
+                        "day": "FRI",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20015",
+                "index_number": "20216",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM15",
-                        "day": "WED",
+                        "day": "MON",
                         "time": "0830-1020",
                         "venue": "LHN-TR+31",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM15",
+                        "day": "MON",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20016",
+                "index_number": "20217",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM16",
-                        "day": "WED",
+                        "day": "MON",
                         "time": "1030-1220",
                         "venue": "LHN-TR+31",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM16",
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20017",
+                "index_number": "20218",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM17",
                         "day": "WED",
-                        "time": "1230-1420",
+                        "time": "1530-1720",
                         "venue": "LHN-TR+31",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM17",
+                        "day": "WED",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20018",
+                "index_number": "20219",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM18",
-                        "day": "WED",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+31",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "0830-1020",
+                        "venue": "LHN-TR+40",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM18",
+                        "day": "FRI",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20019",
+                "index_number": "20220",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM19",
-                        "day": "WED",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+31",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+40",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM19",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "20020",
+                "index_number": "20221",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -267,7 +460,45 @@
                         "day": "MON",
                         "time": "1730-1920",
                         "venue": "LHS-TR+41",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM20",
+                        "day": "MON",
+                        "time": "1730-1920",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HU5001",
+        "title": "INTRODUCTION TO HUMAN GEOGRAPHY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Social Sciences",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "20201",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "1030-1320",
+                        "venue": "LHS-TR+48",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

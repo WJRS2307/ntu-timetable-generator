@@ -1,13 +1,13 @@
 [
     {
-        "course_code": "BC2412",
-        "title": "DESIGNING & DEVELOPING DATABASES~",
-        "academic_units": "3.0 AU",
+        "course_code": "BC2406",
+        "title": "ANALYTICS I: VISUAL & PREDICTIVE TECHNIQUES*~",
+        "academic_units": "4.0 AU",
         "school_category": "Accountancy And Business (BA) Year 3",
         "exam": null,
         "indexes": [
             {
-                "index_number": "00903",
+                "index_number": "00533",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -15,124 +15,396 @@
                         "day": "MON",
                         "time": "0930-1220",
                         "venue": "S3-SR2",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BC2407",
+        "title": "ANALYTICS II: ADVANCED PREDICTIVE TECHNIQUES*~",
+        "academic_units": "4.0 AU",
+        "school_category": "Accountancy And Business (BA) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00570",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "ABS-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00904",
+                "index_number": "00571",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "S3-SR4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00572",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "TUE",
+                        "time": "1830-2120",
+                        "venue": "S3-SR4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "TUE",
+                        "time": "1830-2120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00573",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "4",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "S4-SR1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "4",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00574",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "5",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "S3-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "5",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00575",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "6",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "S3-SR9",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "6",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BC2408",
+        "title": "SUPPLY CHAIN ANALYTICS*",
+        "academic_units": "4.0 AU",
+        "school_category": "Accountancy And Business (BA) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00580",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ABS-SR6",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00581",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "THU",
+                        "time": "1230-1520",
+                        "venue": "ABS-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "THU",
+                        "time": "1230-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BC2409",
+        "title": "SUPPLY CHAIN ANALYTICS~",
+        "academic_units": "3.0 AU",
+        "school_category": "Accountancy And Business (BA) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00585",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ABS-SR6",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00586",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "THU",
+                        "time": "1230-1520",
+                        "venue": "ABS-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "THU",
+                        "time": "1230-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BC2410",
+        "title": "PRESCRIPTIVE ANALYTICS WITH GENERATIVE AI*",
+        "academic_units": "4.0 AU",
+        "school_category": "Accountancy And Business (BA) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00590",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "S3-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00591",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
                         "day": "MON",
                         "time": "1430-1720",
-                        "venue": "S3-SR2",
-                        "remark": ""
+                        "venue": "S3-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00905",
+                "index_number": "00592",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "3",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "S4-SR21",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00906",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "4",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "S3-SR7",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00907",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "5",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "ABS-SR7",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00908",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "6",
                         "day": "TUE",
                         "time": "0930-1220",
-                        "venue": "CR2",
-                        "remark": ""
+                        "venue": "S3-SR10",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "BC2411",
+        "title": "PRESCRIPTIVE ANALYTICS WITH GENERATIVE AI~",
+        "academic_units": "3.0 AU",
+        "school_category": "Accountancy And Business (BA) Year 3",
+        "exam": null,
+        "indexes": [
             {
-                "index_number": "00909",
+                "index_number": "00595",
                 "lessons": [
                     {
                         "type": "SEM",
-                        "group": "7",
-                        "day": "THU",
-                        "time": "1430-1720",
-                        "venue": "S4-SR2",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00910",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "8",
-                        "day": "FRI",
-                        "time": "1430-1720",
-                        "venue": "S4-SR10",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00911",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "9",
+                        "group": "1",
                         "day": "MON",
                         "time": "0930-1220",
-                        "venue": "S3-SR7",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "//S3-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00912",
+                "index_number": "00596",
                 "lessons": [
                     {
                         "type": "SEM",
-                        "group": "10",
+                        "group": "2",
                         "day": "MON",
                         "time": "1430-1720",
-                        "venue": "S4-SR2",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "//S3-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "00597",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "//S3-SR10",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -146,180 +418,269 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "01270",
+                "index_number": "00578",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
                         "day": "MON",
                         "time": "0930-1220",
-                        "venue": "ABS-SR11",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "01271",
-                "lessons": [
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
                     {
                         "type": "SEM",
-                        "group": "2",
+                        "group": "1",
                         "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "ABS-SR4",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "01272",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "3",
-                        "day": "TUE",
-                        "time": "1830-2120",
-                        "venue": "ABS-SR5",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "01273",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "4",
-                        "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "S3-SR3",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "01274",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "5",
-                        "day": "WED",
-                        "time": "0830-1120",
-                        "venue": "S4-SR17",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "01275",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "6",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "ABS-SR11",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "01276",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "7",
-                        "day": "THU",
-                        "time": "1830-2120",
-                        "venue": "ABS-SR11",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "01277",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "8",
-                        "day": "THU",
-                        "time": "1430-1720",
-                        "venue": "ABS-SR11",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "01278",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "9",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "S3-SR5",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "01279",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "10",
-                        "day": "FRI",
-                        "time": "1430-1720",
-                        "venue": "ABS-SR8",
-                        "remark": ""
+                        "time": "0930-1220",
+                        "venue": "//S3-SR2",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BC3405",
-        "title": "LEAN OPERATIONS & ANALYTICS*",
-        "academic_units": "4.0 AU",
+        "course_code": "BC2417",
+        "title": "ANALYTICS II: ADVANCED PREDICTIVE TECHNIQUES~",
+        "academic_units": "3.0 AU",
         "school_category": "Accountancy And Business (BA) Year 3",
         "exam": null,
         "indexes": [
             {
-                "index_number": "00545",
+                "index_number": "00534",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
                         "day": "MON",
-                        "time": "0830-1120",
-                        "venue": "S4-SR8",
-                        "remark": ""
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "//ABS-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00546",
+                "index_number": "00535",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "S4-SR9",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "//S3-SR4",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00547",
+                "index_number": "00536",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "3",
+                        "day": "TUE",
+                        "time": "1830-2120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "TUE",
+                        "time": "1830-2120",
+                        "venue": "//S3-SR4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "00537",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "4",
                         "day": "WED",
-                        "time": "1030-1320",
-                        "venue": "S3-SR1",
-                        "remark": ""
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "4",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "//S4-SR1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "00538",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "5",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "5",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "//S3-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "00539",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "6",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "6",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "//S3-SR9",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BC3402",
+        "title": "FINANCIAL SERVICE PROCESSES & ANALYTICS*",
+        "academic_units": "4.0 AU",
+        "school_category": "Accountancy And Business (BA) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00600",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "S4-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00601",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "S4-SR2",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BC3406",
+        "title": "BUSINESS ANALYTICS CONSULTING*",
+        "academic_units": "4.0 AU",
+        "school_category": "Accountancy And Business (BA) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00610",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "S3-SR2",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BC3407",
+        "title": "PROGRAMMING FOR BUSINESS TRANSFORMATION*",
+        "academic_units": "4.0 AU",
+        "school_category": "Accountancy And Business (BA) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00615",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "S4-SR9",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -333,89 +694,176 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00557",
+                "index_number": "00620",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "S4-SR5",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "S4-SR22",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00558",
+                "index_number": "00621",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
-                        "day": "TUE",
+                        "day": "WED",
                         "time": "1430-1720",
-                        "venue": "S4-SR4",
-                        "remark": ""
+                        "venue": "S4-SR1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00559",
+                "index_number": "00622",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "3",
-                        "day": "WED",
+                        "day": "THU",
                         "time": "1430-1720",
-                        "venue": "S4-SR1",
-                        "remark": ""
+                        "venue": "ABS-SR11",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BC3411",
-        "title": "LEAN OPERATIONS & ANALYTICS~",
+        "course_code": "BC3410",
+        "title": "FINANCIAL SERVICE PROCESSES & ANALYTICS~",
         "academic_units": "3.0 AU",
         "school_category": "Accountancy And Business (BA) Year 3",
         "exam": null,
         "indexes": [
             {
-                "index_number": "00551",
+                "index_number": "00605",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "S4-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00606",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "S4-SR2",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BC3412",
+        "title": "BUSINESS ANALYTICS CONSULTING~",
+        "academic_units": "3.0 AU",
+        "school_category": "Accountancy And Business (BA) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00611",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "//S3-SR2",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BC3413",
+        "title": "PROGRAMMING FOR BUSINESS TRANSFORMATION~",
+        "academic_units": "3.0 AU",
+        "school_category": "Accountancy And Business (BA) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00616",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
                         "day": "MON",
-                        "time": "0830-1120",
-                        "venue": "S4-SR8",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00552",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "2",
-                        "day": "MON",
                         "time": "0930-1220",
                         "venue": "S4-SR9",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00553",
-                "lessons": [
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
                     {
                         "type": "SEM",
-                        "group": "3",
-                        "day": "WED",
-                        "time": "1030-1320",
-                        "venue": "S3-SR1",
-                        "remark": ""
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -429,143 +877,65 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00563",
+                "index_number": "00625",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "S4-SR5",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "S4-SR22",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00564",
+                "index_number": "00626",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
-                        "day": "TUE",
+                        "day": "WED",
                         "time": "1430-1720",
-                        "venue": "S4-SR4",
-                        "remark": ""
+                        "venue": "S4-SR1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00565",
+                "index_number": "00627",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "3",
-                        "day": "WED",
+                        "day": "THU",
                         "time": "1430-1720",
-                        "venue": "S4-SR1",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BT2403",
-        "title": "SERVICES OPERATIONS MANAGEMENT*",
-        "academic_units": "4.0 AU",
-        "school_category": "Accountancy And Business (BA) Year 3",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "00613",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "1",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "ITL-SA2",
-                        "remark": "Teaching Wk8,13"
+                        "venue": "ABS-SR11",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "SEM",
-                        "group": "1",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "S4-SR7",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00614",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "2",
-                        "day": "TUE",
+                        "group": "3",
+                        "day": "THU",
                         "time": "1430-1720",
-                        "venue": "ITL-SA2",
-                        "remark": "Teaching Wk8,13"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "2",
-                        "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "S4-SR24",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BT2404",
-        "title": "SERVICES OPERATIONS MANAGEMENT~",
-        "academic_units": "3.0 AU",
-        "school_category": "Accountancy And Business (BA) Year 3",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "00619",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "1",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "ITL-SA2",
-                        "remark": "Teaching Wk8,13"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "1",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "S4-SR7",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00620",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "2",
-                        "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "ITL-SA2",
-                        "remark": "Teaching Wk8,13"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "2",
-                        "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "S4-SR24",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

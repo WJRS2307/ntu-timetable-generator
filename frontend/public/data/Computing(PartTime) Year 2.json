@@ -1,109 +1,205 @@
 [
     {
-        "course_code": "CT2009",
-        "title": "DESIGN THINKING",
+        "course_code": "CT3101",
+        "title": "UX/UI DESIGN",
         "academic_units": "3.0 AU",
         "school_category": "Computing(PartTime) Year 2",
         "exam": null,
         "indexes": [
             {
-                "index_number": "14544",
+                "index_number": "14555",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "COMP3",
-                        "day": "SAT",
-                        "time": "1330-1550",
-                        "venue": "LHN-TR+13",
-                        "remark": "Teaching Wk1,3,5,7,9,11,13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "CT2010",
-        "title": "PROJECT MANAGEMENT (BUSINESS NEEDS ANALYSIS & RISK ANALYSIS)",
-        "academic_units": "3.0 AU",
-        "school_category": "Computing(PartTime) Year 2",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "14545",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "COMP3",
+                        "group": "COMP4",
                         "day": "SAT",
                         "time": "0930-1150",
-                        "venue": "LHN-TR+13",
-                        "remark": "Teaching Wk1,3,5,7,9,11,13"
+                        "venue": "TR+8",
+                        "remark": "Teaching Wk8-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "CT2011",
-        "title": "DATA ANALYSIS & MARKET SENSING (BUSINESS INTELLIGENCE)",
+        "course_code": "CT3202",
+        "title": "MACHINE LEARNING FUNDAMENTALS",
         "academic_units": "3.0 AU",
         "school_category": "Computing(PartTime) Year 2",
         "exam": null,
         "indexes": [
             {
-                "index_number": "14546",
+                "index_number": "14553",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "COMP3",
+                        "group": "COMP4",
                         "day": "SAT",
                         "time": "0930-1150",
-                        "venue": "SWLAB 3",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "venue": "TR+9",
+                        "remark": "Teaching Wk8-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "CT2079",
-        "title": "MINI CAPSTONE (FULL STACK) PROJECT",
+        "course_code": "CT3301",
+        "title": "SOFTWARE SECURITY PRINCIPLES",
         "academic_units": "3.0 AU",
         "school_category": "Computing(PartTime) Year 2",
         "exam": null,
         "indexes": [
             {
-                "index_number": "14547",
+                "index_number": "14550",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "COMP3",
+                        "group": "COMP4",
                         "day": "SAT",
-                        "time": "1330-1550",
-                        "venue": "LHN-TR+13",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "time": "0930-1150",
+                        "venue": "",
+                        "remark": "Teaching Wk1-7"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HW0001",
-        "title": "INTRODUCTION TO ACADEMIC COMMUNICATION",
-        "academic_units": ".0 AU",
+        "course_code": "CT3302",
+        "title": "APPLICATION SECURITY",
+        "academic_units": "3.0 AU",
         "school_category": "Computing(PartTime) Year 2",
         "exam": null,
         "indexes": [
             {
-                "index_number": "14560",
+                "index_number": "14551",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "T1",
-                        "day": "THU",
-                        "time": "1900-2050",
-                        "venue": "ONLINE",
-                        "remark": "Teaching Wk3-13"
+                        "group": "COMP4",
+                        "day": "SAT",
+                        "time": "1330-1620",
+                        "venue": "TR+9",
+                        "remark": "Teaching Wk1-5,7"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CT3303",
+        "title": "SECURITY MANAGEMENT",
+        "academic_units": "3.0 AU",
+        "school_category": "Computing(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "14556",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "COMP4",
+                        "day": "SAT",
+                        "time": "1330-1620",
+                        "venue": "TR+9",
+                        "remark": "Teaching Wk8-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CT3307",
+        "title": "NETWORK SECURITY",
+        "academic_units": "3.0 AU",
+        "school_category": "Computing(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "14554",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "COMP4",
+                        "day": "SAT",
+                        "time": "0930-1150",
+                        "venue": "",
+                        "remark": "Teaching Wk8-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CT3401",
+        "title": "BIG DATA MANAGEMENT",
+        "academic_units": "3.0 AU",
+        "school_category": "Computing(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "14557",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "COMP4",
+                        "day": "SAT",
+                        "time": "1330-1620",
+                        "venue": "",
+                        "remark": "Teaching Wk8-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CT3402",
+        "title": "DATA VISUALISATION",
+        "academic_units": "3.0 AU",
+        "school_category": "Computing(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "14549",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "COMP4",
+                        "day": "SAT",
+                        "time": "0930-1150",
+                        "venue": "",
+                        "remark": "Teaching Wk3,7"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "COMP4",
+                        "day": "SAT",
+                        "time": "0930-1150",
+                        "venue": "TR+9",
+                        "remark": "Teaching Wk1-3,5,6"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CT3403",
+        "title": "CLOUD COMPUTING",
+        "academic_units": "3.0 AU",
+        "school_category": "Computing(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "14552",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "COMP4",
+                        "day": "SAT",
+                        "time": "1330-1620",
+                        "venue": "",
+                        "remark": "Teaching Wk1-7"
                     }
                 ]
             }

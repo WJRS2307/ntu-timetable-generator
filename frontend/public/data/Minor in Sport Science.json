@@ -1,28 +1,28 @@
 [
     {
-        "course_code": "SS5601",
-        "title": "HUMAN ANATOMY & PHYSIOLOGY*~",
+        "course_code": "SS5607",
+        "title": "INTRODUCTION TO SPORT BIOMECHANICS*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Sport Science",
         "exam": null,
         "indexes": [
             {
-                "index_number": "68128",
+                "index_number": "68132",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "1",
                         "day": "THU",
-                        "time": "0830-1020",
-                        "venue": "NIE5-LT11",
+                        "time": "0930-1020",
+                        "venue": "NIE3-LT10",
                         "remark": ""
                     },
                     {
                         "type": "TUT",
                         "group": "1",
                         "day": "THU",
-                        "time": "1030-1120",
-                        "venue": "NIE5-02-02",
+                        "time": "1030-1220",
+                        "venue": "NIE5-B3-01",
                         "remark": ""
                     }
                 ]
@@ -30,59 +30,59 @@
         ]
     },
     {
-        "course_code": "SS5605",
-        "title": "PSYCHOSOCIAL ASPECTS OF SPORT & EXERCISE*~",
+        "course_code": "SS5608",
+        "title": "SPORT COACHING: FOUNDATIONS OF COACHING*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Sport Science",
         "exam": null,
         "indexes": [
             {
-                "index_number": "68129",
+                "index_number": "68133",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "1",
-                        "day": "WED",
-                        "time": "0830-1020",
-                        "venue": "NIE5-LT11",
+                        "day": "TUE",
+                        "time": "0930-1020",
+                        "venue": "NIE3-LT10",
                         "remark": ""
                     },
                     {
                         "type": "TUT",
                         "group": "1",
-                        "day": "THU",
-                        "time": "1430-1520",
-                        "venue": "NIE5-TR501",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "SS5611",
-        "title": "PHYSICAL ACTIVITY IN LIFE COURSE WELLNESS*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Sport Science",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "68130",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "1",
-                        "day": "WED",
+                        "day": "TUE",
                         "time": "1130-1320",
+                        "venue": "NIE5-B2-04",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "SS5612",
+        "title": "FOUNDATIONS OF MOTOR BEHAVIOUR & LEARNING*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Sport Science",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "68134",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "1030-1120",
                         "venue": "NIE5-LT11",
                         "remark": ""
                     },
                     {
                         "type": "TUT",
                         "group": "1",
-                        "day": "WED",
-                        "time": "1430-1520",
-                        "venue": "NIE5-TR501",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "NIE7-TR717",
                         "remark": ""
                     }
                 ]

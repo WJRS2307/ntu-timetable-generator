@@ -1,256 +1,119 @@
 [
     {
-        "course_code": "BG4215",
-        "title": "BIOMEDICAL NANOTECHNOLOGY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Biological Sciences Year 3",
-        "exam": {
-            "date": "23 November 2026",
-            "day": "Monday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "55044",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "CBE-SR3",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BS1008",
-        "title": "BIOSTATISTICS*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Biological Sciences Year 3",
-        "exam": {
-            "date": "27 November 2026",
-            "day": "Friday",
-            "time": "9.00 am",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "08530",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "WED",
-                        "time": "1830-2020",
-                        "venue": "LT20",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P1",
-                        "day": "MON",
-                        "time": "1730-2020",
-                        "venue": "SBS-B1N-18",
-                        "remark": "Teaching Wk2,4,8,12"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BS3003",
-        "title": "DEVELOPMENTAL BIOLOGY~",
-        "academic_units": "3.0 AU",
-        "school_category": "Biological Sciences Year 3",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "1.00 pm",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "08663",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "LT20",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "FRI",
-                        "time": "1330-1420",
-                        "venue": "LHN-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P1",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "SBS-02N-22",
-                        "remark": "Teaching Wk3,4"
-                    }
-                ]
-            },
-            {
-                "index_number": "08664",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "LT20",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "FRI",
-                        "time": "1330-1420",
-                        "venue": "LHN-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P2",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "SBS-02N-22",
-                        "remark": "Teaching Wk3,4"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BS3004",
-        "title": "CANCER BIOLOGY & THERAPY~",
+        "course_code": "AAB20D",
+        "title": "ECOLOGY*~",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences Year 3",
         "exam": null,
         "indexes": [
             {
-                "index_number": "08665",
+                "index_number": "39411",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "NIE-TR704",
+                        "remark": ""
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "NIE-TR704",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS3006",
+        "title": "BIOENTREPRENEURSHIP~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08661",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE1",
                         "day": "MON",
-                        "time": "1230-1520",
+                        "time": "0930-1120",
                         "venue": "SBS-CR1",
-                        "remark": "Teaching Wk2-7,11"
+                        "remark": "Teaching Wk12,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "SBS-TR+5",
+                        "remark": "Teaching Wk1-4,6-9,11"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
                         "day": "WED",
-                        "time": "1230-1520",
-                        "venue": "LT20",
-                        "remark": "Teaching Wk1,8,10,11"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P1",
-                        "day": "MON",
-                        "time": "1230-1520",
-                        "venue": "SBS-B1N-12",
-                        "remark": "Teaching Wk8"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P1",
-                        "day": "MON",
-                        "time": "1230-1520",
-                        "venue": "SBS-B1N-18",
-                        "remark": "Teaching Wk12"
-                    }
-                ]
-            },
-            {
-                "index_number": "08666",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "MON",
-                        "time": "1230-1520",
-                        "venue": "SBS-CR1",
-                        "remark": "Teaching Wk2-7,11"
+                        "time": "0830-1020",
+                        "venue": "SBS-TR+5",
+                        "remark": "Teaching Wk1-4,6,7,9,11"
                     },
                     {
                         "type": "TUT",
-                        "group": "T2",
+                        "group": "T1",
                         "day": "WED",
-                        "time": "1230-1520",
-                        "venue": "LT20",
-                        "remark": "Teaching Wk1,8,10,11"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P2",
-                        "day": "MON",
-                        "time": "1230-1520",
-                        "venue": "SBS-B1N-12",
-                        "remark": "Teaching Wk8"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P2",
-                        "day": "MON",
-                        "time": "1230-1520",
-                        "venue": "SBS-B1N-18",
-                        "remark": "Teaching Wk12"
-                    }
-                ]
-            },
-            {
-                "index_number": "08667",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "MON",
-                        "time": "1230-1520",
-                        "venue": "SBS-CR1",
-                        "remark": "Teaching Wk2-7,11"
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T3",
-                        "day": "WED",
-                        "time": "1230-1520",
-                        "venue": "LT20",
-                        "remark": "Teaching Wk1,8,10,11"
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
-                        "type": "LAB",
-                        "group": "P3",
+                        "type": "TUT",
+                        "group": "T1",
                         "day": "MON",
-                        "time": "1230-1520",
-                        "venue": "SBS-B1N-12",
-                        "remark": "Teaching Wk8"
+                        "time": "1130-1220",
+                        "venue": "SBS-TR+5",
+                        "remark": "Teaching Wk1-4,6-9,11"
                     },
                     {
-                        "type": "LAB",
-                        "group": "P3",
+                        "type": "TUT",
+                        "group": "T1",
                         "day": "MON",
-                        "time": "1230-1520",
-                        "venue": "SBS-B1N-18",
-                        "remark": "Teaching Wk12"
+                        "time": "1130-1220",
+                        "venue": "SBS-CR1",
+                        "remark": "Teaching Wk12,13"
                     }
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "BS3008",
+        "title": "COMPUTER AIDED DRUG DISCOVERY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences Year 3",
+        "exam": null,
+        "indexes": [
             {
                 "index_number": "08668",
                 "lessons": [
@@ -258,49 +121,60 @@
                         "type": "LEC/STUDIO",
                         "group": "LE1",
                         "day": "MON",
-                        "time": "1230-1520",
-                        "venue": "SBS-CR1",
-                        "remark": "Teaching Wk2-7,11"
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "MON",
+                        "time": "0930-1020",
+                        "venue": "SBS-CR4",
+                        "remark": "Teaching Wk1-4,6-9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "T4",
-                        "day": "WED",
-                        "time": "1230-1520",
-                        "venue": "LT20",
-                        "remark": "Teaching Wk1,8,10,11"
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "SBS-CR4",
+                        "remark": "Teaching Wk1-4,6-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "LAB",
-                        "group": "P4",
+                        "group": "P1",
                         "day": "MON",
-                        "time": "1230-1520",
-                        "venue": "SBS-B1N-12",
-                        "remark": "Teaching Wk8"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P4",
-                        "day": "MON",
-                        "time": "1230-1520",
+                        "time": "1130-1420",
                         "venue": "SBS-B1N-18",
-                        "remark": "Teaching Wk12"
+                        "remark": "Teaching Wk1-4,6-9,11-13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "P1",
+                        "day": "MON",
+                        "time": "1130-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BS3018",
-        "title": "PLANT BIOLOGY*~",
+        "course_code": "BS3013",
+        "title": "DRUG DISCOVERY & DEVELOPMENT BIOTECHNOLOGY*~",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences Year 3",
-        "exam": {
-            "date": "27 November 2026",
-            "day": "Friday",
-            "time": "2.30 pm",
-            "duration": "2 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
                 "index_number": "08671",
@@ -308,250 +182,226 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE1",
-                        "day": "FRI",
-                        "time": "0830-1020",
-                        "venue": "SBS-CR1",
-                        "remark": ""
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "LT20",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS3022",
+        "title": "ADVANCED INTEGRATIVE MOLECULAR CELL BIOLOGY~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08670",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "LHS-TR+47",
+                        "remark": "Teaching Wk1-7,9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "THU",
-                        "time": "1230-1320",
-                        "venue": "LHN-TR+01",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P1",
                         "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "WET LAB",
-                        "remark": "Teaching Wk8,10,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "08672",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "FRI",
-                        "time": "0830-1020",
-                        "venue": "SBS-CR1",
-                        "remark": ""
+                        "time": "1530-1620",
+                        "venue": "LHS-TR+47",
+                        "remark": "Teaching Wk1-7,9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "T2",
-                        "day": "THU",
-                        "time": "1230-1320",
-                        "venue": "LHN-TR+02",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P2",
+                        "group": "T1",
                         "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "WET LAB",
-                        "remark": "Teaching Wk8,10,11"
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            },
-            {
-                "index_number": "08673",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "FRI",
-                        "time": "0830-1020",
-                        "venue": "SBS-CR1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "THU",
-                        "time": "1330-1420",
-                        "venue": "LHN-TR+01",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P3",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "WET LAB",
-                        "remark": "Teaching Wk8,10,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "08674",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "FRI",
-                        "time": "0830-1020",
-                        "venue": "SBS-CR1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T4",
-                        "day": "THU",
-                        "time": "1330-1420",
-                        "venue": "LHN-TR+02",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P4",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "WET LAB",
-                        "remark": "Teaching Wk8,10,11"
-                    }
-                ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "BS3025",
+        "title": "NUCLEAR MAGNETIC RESONANCE IN STRUCTURAL BIOLOGY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences Year 3",
+        "exam": null,
+        "indexes": [
             {
                 "index_number": "08675",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE1",
-                        "day": "FRI",
-                        "time": "0830-1020",
-                        "venue": "SBS-CR1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T4",
-                        "day": "THU",
-                        "time": "1330-1420",
-                        "venue": "LHN-TR+02",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P4",
                         "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "WET LAB",
-                        "remark": "Teaching Wk8,10,11"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BS3021",
-        "title": "BIOIMAGING TECHNIQUES IN EM*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Biological Sciences Year 3",
-        "exam": {
-            "date": "23 November 2026",
-            "day": "Monday",
-            "time": "1.00 pm",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "08681",
-                "lessons": [
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE1",
-                        "day": "MON",
-                        "time": "1330-1520",
-                        "venue": "SBS-TR+6",
-                        "remark": "Teaching Wk2-12"
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+25",
+                        "remark": "Teaching Wk1-7,9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "MON",
-                        "time": "1530-1620",
-                        "venue": "SBS-TR+6",
-                        "remark": "Teaching Wk2-4,8-12"
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LHS-TR+25",
+                        "remark": "Teaching Wk1-7,9,11-13"
                     },
                     {
                         "type": "LAB",
                         "group": "P1",
                         "day": "MON",
-                        "time": "1530-1720",
-                        "venue": "SBS-TR+6",
-                        "remark": "Teaching Wk5-7"
+                        "time": "1430-1720",
+                        "venue": "SBS-B1N-03",
+                        "remark": "Teaching Wk4,8,12"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BS3027",
-        "title": "LIGHT & BIOMOLECULE BEHAVIOR IN HEALTH & DISEASE*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Biological Sciences Year 3",
-        "exam": {
-            "date": "25 November 2026",
-            "day": "Wednesday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "08683",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "WED",
-                        "time": "1430-1620",
-                        "venue": "SBS-CR4",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "WED",
-                        "time": "1630-1720",
-                        "venue": "SBS-CR4",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BS3038",
-        "title": "INTELLECTUAL PROPERTY RIGHTS RELATED TO BIOBUSINESS~",
+        "course_code": "BS3028",
+        "title": "NATURAL PRODUCTS IN MEDICINAL CHEMISTRY*~",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences Year 3",
         "exam": null,
         "indexes": [
             {
-                "index_number": "08685",
+                "index_number": "08678",
                 "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "MON",
+                        "time": "1730-1920",
+                        "venue": "LT15",
+                        "remark": "Teaching Wk1-4,6-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "MON",
+                        "time": "1730-1920",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "SBS-TR+6",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "SBS-CR4",
+                        "remark": "Teaching Wk1-7,9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BS3202",
-        "title": "COMMERCIALIZATION OF MOLECULAR & CELL BIOLOGY TECHNIQUES~",
+        "course_code": "BS3036",
+        "title": "FUNDAMENTALS OF IMMUNOLOGY- CONCEPTS & EXPERIMENTS~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08680",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "SBS-CR1",
+                        "remark": "Teaching Wk1-7,9,11,12"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Teaching Wk13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "SBS-TR+5",
+                        "remark": "Teaching Wk3,6,7,9,11"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "P1",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Teaching Wk4,5"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS3037",
+        "title": "VIROLOGY*~",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences Year 3",
         "exam": null,
@@ -560,12 +410,269 @@
                 "index_number": "08687",
                 "lessons": [
                     {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "LT15",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
                         "type": "TUT",
                         "group": "T1",
                         "day": "FRI",
+                        "time": "1430-1520",
+                        "venue": "SBS-CR3",
+                        "remark": "Teaching Wk1-3,5-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "08688",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "LT15",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "SBS-CR3",
+                        "remark": "Teaching Wk1-3,5-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS3039",
+        "title": "EPIGENETICS & EPIGENOMICS IN HEALTH & DISEASE~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08690",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "MON",
+                        "time": "1230-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "MON",
+                        "time": "1230-1520",
+                        "venue": "LT16",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1230-1520",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Teaching Wk9,12"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "P1",
+                        "day": "MON",
+                        "time": "1230-1520",
+                        "venue": "SBS-B1N-12",
+                        "remark": "Teaching Wk8"
+                    }
+                ]
+            },
+            {
+                "index_number": "08691",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "MON",
+                        "time": "1230-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "MON",
+                        "time": "1230-1520",
+                        "venue": "LT16",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1230-1520",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Teaching Wk9,12"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "P1",
+                        "day": "MON",
+                        "time": "1230-1520",
+                        "venue": "SBS-B1N-12",
+                        "remark": "Teaching Wk8"
+                    }
+                ]
+            },
+            {
+                "index_number": "08692",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "MON",
+                        "time": "1230-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "MON",
+                        "time": "1230-1520",
+                        "venue": "LT16",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1230-1520",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Teaching Wk9,12"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "P1",
+                        "day": "MON",
+                        "time": "1230-1520",
+                        "venue": "SBS-B1N-12",
+                        "remark": "Teaching Wk8"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS3040",
+        "title": "PLANT-MICROBE INTERACTIONS~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08686",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "0830-1020",
+                        "venue": "SBS-CR4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "SBS-TR+5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "P1",
+                        "day": "THU",
                         "time": "1330-1620",
-                        "venue": "LHN-TR+20",
-                        "remark": ""
+                        "venue": "SBS-B1N-12",
+                        "remark": "Teaching Wk11"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS3104",
+        "title": "PATHOLOGY",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08651",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "LT18",
+                        "remark": "Teaching Wk1-6,8,9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "LT8",
+                        "remark": "Teaching Wk7"
                     }
                 ]
             }
@@ -579,29 +686,115 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "08716",
+                "index_number": "08674",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "WED",
                         "time": "1430-1720",
-                        "venue": "LHN-TR+20",
-                        "remark": ""
+                        "venue": "LHN-TR+21",
+                        "remark": "Teaching Wk1-7,9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BS3338",
-        "title": "UAEB II - EFFECT OF ANTI-MITOTIC DRUGS ON CANCER CELLS~",
+        "course_code": "BS3335",
+        "title": "UAEB - PROTEINS IN HEALTH & DISEASE - BIOPHYSICAL TOOLS~",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences Year 3",
         "exam": null,
         "indexes": [
             {
-                "index_number": "08690",
+                "index_number": "08654",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "P1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS3340",
+        "title": "UAEB(I) - SCIENCE OF AGING & LIFE EXTENSION IN C.ELEGANS~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08653",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -609,51 +802,47 @@
                         "day": "",
                         "time": "",
                         "venue": "",
-                        "remark": "Teaching Wk13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BS3342",
-        "title": "UAEB II -ROLE OF ACTIN CYTOSKELETON REGULATORS IN METASTASIS~",
-        "academic_units": "3.0 AU",
-        "school_category": "Biological Sciences Year 3",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "08691",
-                "lessons": [
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
                     {
                         "type": "TUT",
                         "group": "T1",
                         "day": "",
                         "time": "",
                         "venue": "",
-                        "remark": "Teaching Wk13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BS3344",
-        "title": "UAEB II - MACROMOLECULAR CRYSTALLOGRAPHY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Biological Sciences Year 3",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "08692",
-                "lessons": [
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
                     {
                         "type": "TUT",
                         "group": "T1",
                         "day": "",
                         "time": "",
                         "venue": "",
-                        "remark": "Teaching Wk13"
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
                     }
                 ]
             }
@@ -667,7 +856,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "08689",
+                "index_number": "08655",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -675,441 +864,398 @@
                         "day": "",
                         "time": "",
                         "venue": "",
-                        "remark": "Teaching Wk13"
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BS4002",
-        "title": "CURRENT TOPICS IN CELL BIOLOGY~",
+        "course_code": "BS3355",
+        "title": "UAEB WORKSHOP (SERIES I) - HOW TO MAKE A PEPTIDE?~",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences Year 3",
         "exam": null,
         "indexes": [
             {
-                "index_number": "08702",
+                "index_number": "08656",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS3356",
+        "title": "UAEB(SERIES I)-ATOMIC SCALE IMAGING OF BIOMOLECULES USING EM~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08657",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS3357",
+        "title": "UAEB SERIES I: REAL-TIME ANALYSIS ON PROTEIN-LIGAND BINDING~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08658",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS4018",
+        "title": "BIOLOGY OF AGING & NEURODEGENERATION~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08694",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE1",
-                        "day": "WED",
-                        "time": "0830-0920",
-                        "venue": "SBS-TR+6",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "SBS-TR+5",
+                        "remark": "Teaching Wk1-4,6-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "SBS-TR+5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "08695",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "SBS-TR+5",
+                        "remark": "Teaching Wk1-4,6-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "FRI",
+                        "time": "1030-1120",
+                        "venue": "SBS-TR+5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS4019",
+        "title": "DISCOVERY & DEVELOPMENT OF THERAPEUTIC ANTIBODIES~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08699",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "LT9",
+                        "remark": "Teaching Wk1-7,9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1730-1820",
+                        "venue": "LT9",
+                        "remark": "Teaching Wk1-7,9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1730-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS4206",
+        "title": "MEDICAL DEVICE RELATED REQUIREMENTS & REGULATIONS~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08705",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "0830-1720",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "0830-1720",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "0830-1720",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "0830-1720",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Not conducted during Teaching Weeks"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
                         "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "SBS-TR+6",
-                        "remark": ""
+                        "time": "0830-1720",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Not conducted during Teaching Weeks"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "CH4306",
-        "title": "BIOANALYTICAL TECHNIQUES*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Biological Sciences Year 3",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "55118",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "CBE-SR3",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ES4301",
-        "title": "CONSERVATION BIOLOGY & BIODIVERSITY*~",
+        "course_code": "ES2303",
+        "title": "INTRODUCTION TO ECOLOGY*~",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences Year 3",
         "exam": null,
         "indexes": [
             {
-                "index_number": "79023",
+                "index_number": "79701",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "LT4",
-                        "remark": "Teaching Wk13"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "LT16",
-                        "remark": "Teaching Wk1-12"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "MH1802",
-        "title": "CALCULUS FOR THE SCIENCES",
-        "academic_units": "4.0 AU",
-        "school_category": "Biological Sciences Year 3",
-        "exam": {
-            "date": "24 November 2026",
-            "day": "Tuesday",
-            "time": "9.00 am",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "70571",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1630-1820",
-                        "venue": "LT1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1630-1720",
-                        "venue": "LT27",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "BSDA",
                         "day": "THU",
-                        "time": "1230-1320",
-                        "venue": "SPMS-TR+12",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "70574",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1630-1820",
-                        "venue": "LT1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1630-1720",
-                        "venue": "LT27",
+                        "time": "0930-1120",
+                        "venue": "LT10",
                         "remark": ""
                     },
                     {
                         "type": "TUT",
-                        "group": "T4",
-                        "day": "WED",
-                        "time": "0930-1020",
-                        "venue": "SPMS-TR+15",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "70575",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1630-1820",
-                        "venue": "LT1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1630-1720",
-                        "venue": "LT27",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T5",
-                        "day": "WED",
-                        "time": "1230-1320",
-                        "venue": "SPMS-TR+15",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "70576",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1630-1820",
-                        "venue": "LT1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1630-1720",
-                        "venue": "LT27",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T6",
-                        "day": "WED",
-                        "time": "1330-1420",
-                        "venue": "SPMS-TR+12",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "70577",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1630-1820",
-                        "venue": "LT1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1630-1720",
-                        "venue": "LT27",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T7",
+                        "group": "T",
                         "day": "THU",
                         "time": "1130-1220",
-                        "venue": "SPMS-TR+12",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "70578",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1630-1820",
-                        "venue": "LT1",
+                        "venue": "LT10",
                         "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1630-1720",
-                        "venue": "LT27",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T8",
-                        "day": "THU",
-                        "time": "1330-1420",
-                        "venue": "SPMS-TR+12",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "70579",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1630-1820",
-                        "venue": "LT1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1630-1720",
-                        "venue": "LT27",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T9",
-                        "day": "FRI",
-                        "time": "1030-1120",
-                        "venue": "SPMS-TR+16",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "70580",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1630-1820",
-                        "venue": "LT1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1630-1720",
-                        "venue": "LT27",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T10",
-                        "day": "FRI",
-                        "time": "1030-1120",
-                        "venue": "SPMS-TR+7",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "70581",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1630-1820",
-                        "venue": "LT1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1630-1720",
-                        "venue": "LT27",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T11",
-                        "day": "FRI",
-                        "time": "1230-1320",
-                        "venue": "SPMS-TR+6",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "70582",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1630-1820",
-                        "venue": "LT1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1630-1720",
-                        "venue": "LT27",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T12",
-                        "day": "FRI",
-                        "time": "1130-1220",
-                        "venue": "SPMS-TR+7",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "MH2500",
-        "title": "PROBABILITY*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Biological Sciences Year 3",
-        "exam": {
-            "date": "24 November 2026",
-            "day": "Tuesday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "70252",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1020",
-                        "venue": "LT1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1130-1320",
-                        "venue": "LKC-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "BSDA",
-                        "day": "MON",
-                        "time": "1630-1720",
-                        "venue": "SPMS-TR+5",
-                        "remark": "Teaching Wk2-13"
                     }
                 ]
             }

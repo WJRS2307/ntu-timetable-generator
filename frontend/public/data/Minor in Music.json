@@ -1,95 +1,7 @@
 [
     {
-        "course_code": "AAI16B",
-        "title": "BAROQUE & CLASSICAL MUSICAL PRACTICES*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Music",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39637",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "1030-1320",
-                        "venue": "NIE3-02-07",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AAI16C",
-        "title": "ROMANTIC & 20TH CENTURY MUSICAL PRACTICES*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Music",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39638",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "NIE3-02-04",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AAI16G",
-        "title": "COMPOSING & ARRANGING*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Music",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39624",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "NIE3-02-09",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AAI16J",
-        "title": "MUSIC THEORY FOR DIVERSE SONIC WORLDS I*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Music",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39636",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "NIE3-02-18",
-                        "remark": "Teaching Wk2-12"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AAI28C",
-        "title": "PERCUSSION*~",
+        "course_code": "AAI16H",
+        "title": "AURAL SKILLS FOR THE 21ST CENTURY MUSICIAN*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Music",
         "exam": null,
@@ -100,9 +12,9 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "NIE3-01-05",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "NIE3-02-14",
                         "remark": ""
                     }
                 ]
@@ -110,14 +22,80 @@
         ]
     },
     {
-        "course_code": "AAI38D",
-        "title": "CHOIR I*~",
+        "course_code": "AAI16K",
+        "title": "ETHNOMUSICOLOGY IN THE SINGAPORE CONTEXT*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Music",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39627",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "NIE3-02-07",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "AAI26B",
+        "title": "MUSIC THEORY FOR DIVERSE SONIC WORLDS II*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Music",
         "exam": null,
         "indexes": [
             {
                 "index_number": "39628",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1130-1420",
+                        "venue": "NIE3-01-01",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "AAI28D",
+        "title": "STUDIES IN INDONESIAN GAMELAN I*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Music",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39629",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "NIE3-02-01",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "AAI38E",
+        "title": "CHOIR II*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Music",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39630",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -132,14 +110,14 @@
         ]
     },
     {
-        "course_code": "AAI38J",
-        "title": "BAND I*~",
+        "course_code": "AAI38K",
+        "title": "BAND II*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Music",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39631",
+                "index_number": "39632",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -161,7 +139,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39633",
+                "index_number": "39635",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -183,7 +161,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39634",
+                "index_number": "39636",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -198,14 +176,14 @@
         ]
     },
     {
-        "course_code": "AAI48D",
-        "title": "CHOIR III*~",
+        "course_code": "AAI48E",
+        "title": "CHOIR IV*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Music",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39629",
+                "index_number": "39631",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -220,14 +198,14 @@
         ]
     },
     {
-        "course_code": "AAI48J",
-        "title": "BAND III*~",
+        "course_code": "AAI48K",
+        "title": "BAND IV*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Music",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39632",
+                "index_number": "39633",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",

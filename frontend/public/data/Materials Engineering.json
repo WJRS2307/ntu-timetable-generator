@@ -1,199 +1,38 @@
 [
     {
-        "course_code": "MS4610",
-        "title": "ADVANCED BIOMATERIALS*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Materials Engineering",
-        "exam": {
-            "date": "25 November 2026",
-            "day": "Wednesday",
-            "time": "1.00 pm",
-            "duration": "1 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "15361",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "0930-1120",
-                        "venue": "LT11",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "TUE",
-                        "time": "1430-1520",
-                        "venue": "TR+17",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "15362",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "0930-1120",
-                        "venue": "LT11",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "TUE",
-                        "time": "1330-1420",
-                        "venue": "TR+17",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "MS4621",
-        "title": "SELECTED TOPICS ON APPLIED POLYMER MATERIALS*~",
+        "course_code": "MS4602",
+        "title": "FUNDAMENTAL OF SEMICONDUCTOR DEVICES*~",
         "academic_units": "2.0 AU",
         "school_category": "Materials Engineering",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "1.00 pm",
-            "duration": "1 hr"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "15351",
+                "index_number": "15431",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "WED",
-                        "time": "1330-1520",
-                        "venue": "LT9",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "FRI",
-                        "time": "1430-1520",
-                        "venue": "TR+21",
-                        "remark": "Teaching Wk2,4,6,8"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "MS4623",
-        "title": "POROUS MATERIALS FOR INDUSTRIAL & SUSTAINABLE TECH~",
-        "academic_units": "3.0 AU",
-        "school_category": "Materials Engineering",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "15541",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "LHN-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "FRI",
-                        "time": "1130-1220",
-                        "venue": "LHN-LT",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "MS4631",
-        "title": "CORROSION ENGINEERING*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Materials Engineering",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "9.00 am",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "15381",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "1530-1720",
-                        "venue": "LHN-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "THU",
-                        "time": "1030-1120",
-                        "venue": "TR+17",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "MS4640",
-        "title": "ADVANCED ANALYSIS OF MATERIALS*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Materials Engineering",
-        "exam": {
-            "date": "2 December 2026",
-            "day": "Wednesday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "15391",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1630-1820",
+                        "time": "0830-1020",
                         "venue": "LT11",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "TUE",
-                        "time": "1330-1420",
-                        "venue": "LT8",
-                        "remark": "Teaching Wk2-13"
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "MS4642",
-        "title": "ADDITIVE MANUFACTURING OF MATERIALS*~",
-        "academic_units": "1.0 AU",
+        "course_code": "MS4603",
+        "title": "MICROELECTRONICS PROCESS INTEGRATION*~",
+        "academic_units": "3.0 AU",
         "school_category": "Materials Engineering",
         "exam": null,
         "indexes": [
@@ -204,25 +43,778 @@
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "MON",
-                        "time": "1630-1820",
-                        "venue": "LHN-LT",
-                        "remark": "Teaching Wk1-7"
+                        "time": "1330-1520",
+                        "venue": "LT12",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1630-1720",
+                        "venue": "TR+18",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "MS4651",
-        "title": "THIN FILM TECHNOLOGY*~",
+        "course_code": "MS4611",
+        "title": "BIOMEDICAL DEVICES*~",
         "academic_units": "3.0 AU",
         "school_category": "Materials Engineering",
-        "exam": {
-            "date": "1 December 2026",
-            "day": "Tuesday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "15381",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "LT6",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "TR+15",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MS4612",
+        "title": "DRUG DELIVERY & TISSUE ENGINEERING*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Materials Engineering",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "15391",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "LT3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "LT12",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "15392",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "LT3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "LT12",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "15393",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "LT3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "LT12",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "15394",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "LT3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "LT12",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MS4614",
+        "title": "PRACTICAL LABORATORY IN DRUG DELIVERY SYSTEMS~",
+        "academic_units": "1.0 AU",
+        "school_category": "Materials Engineering",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "15481",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "LHN-TR+54",
+                        "remark": "Teaching Wk1-3"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+54",
+                        "remark": "Teaching Wk4"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA1",
+                        "day": "MON",
+                        "time": "1130-1420",
+                        "venue": "UGLAB",
+                        "remark": "Teaching Wk1-3"
+                    }
+                ]
+            },
+            {
+                "index_number": "15482",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "LHN-TR+54",
+                        "remark": "Teaching Wk1-3"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "LHN-TR+54",
+                        "remark": "Teaching Wk4"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA2",
+                        "day": "TUE",
+                        "time": "1530-1820",
+                        "venue": "UGLAB",
+                        "remark": "Teaching Wk1-3"
+                    }
+                ]
+            },
+            {
+                "index_number": "15483",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "LHN-TR+54",
+                        "remark": "Teaching Wk1-3"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "THU",
+                        "time": "1230-1420",
+                        "venue": "LHN-TR+54",
+                        "remark": "Teaching Wk4"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA3",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "UGLAB",
+                        "remark": "Teaching Wk1-3"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MS4620",
+        "title": "POLYMER TECHNOLOGY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Materials Engineering",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "15491",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "E-SPACE",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "E-STUDIO",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "1530-1620",
+                        "venue": "E-STUDIO",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "1530-1620",
+                        "venue": "E-SPACE",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MS4622",
+        "title": "COMPOSITE MATERIALS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Materials Engineering",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "15361",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "E-STUDIO",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1730-1820",
+                        "venue": "E-STUDIO",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1730-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MS4630",
+        "title": "PHOTOVOLTAIC DEVICES & ENERGY STORAGE*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Materials Engineering",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "15371",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "LHN-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1530-1620",
+                        "venue": "TR+15",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "15372",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "LHN-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "MON",
+                        "time": "1630-1720",
+                        "venue": "TR+15",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "MON",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MS4650",
+        "title": "FUNCTIONAL NANOSTRUCTURE MATERIALS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Materials Engineering",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "15351",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1420",
+                        "venue": "LT9",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "TR+20",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MS4652",
+        "title": "FAILURE ANALYSIS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Materials Engineering",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "15461",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "E-STUDIO",
+                        "remark": "Teaching Wk9"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "E-SPACE",
+                        "remark": "Teaching Wk9"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "LT20",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1230-1320",
+                        "venue": "E-STUDIO",
+                        "remark": "Teaching Wk9"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1230-1320",
+                        "venue": "E-SPACE",
+                        "remark": "Teaching Wk9"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1230-1320",
+                        "venue": "LT20",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MS4661",
+        "title": "APPLICATN OF PATENTS & REGISTERED DESIGN IN ENG RELATED IND*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Materials Engineering",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "15401",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "LT10",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "LT10",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "15402",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "LT10",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "LT10",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "15403",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "LT10",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "LT10",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MS4662",
+        "title": "APPRECIATING IP IN RESEARCH & DEVELOPMENT*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Materials Engineering",
+        "exam": null,
         "indexes": [
             {
                 "index_number": "15411",
@@ -230,97 +822,122 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "MON",
-                        "time": "1330-1520",
+                        "day": "FRI",
+                        "time": "1030-1220",
                         "venue": "LT10",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
                         "day": "FRI",
                         "time": "1330-1420",
-                        "venue": "TR+17",
-                        "remark": "Teaching Wk2-13"
+                        "venue": "LT10",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "15412",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "LT10",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "1330-1420",
+                        "venue": "LT10",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "15413",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "LT10",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "1330-1420",
+                        "venue": "LT10",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "MS4660",
-        "title": "FUNDAMENTALS OF INTELLECTUAL PROPERTY IN MATLS SCI & ENG*~",
+        "course_code": "MS4664",
+        "title": "ENVIRONMENTAL SUSTAINABILITY & MATERIALS*~",
         "academic_units": "3.0 AU",
         "school_category": "Materials Engineering",
-        "exam": {
-            "date": "23 November 2026",
-            "day": "Monday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "15421",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1030-1220",
-                        "venue": "LHN-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "MON",
-                        "time": "1330-1420",
-                        "venue": "LHN-LT",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "MS4666",
-        "title": "ENVIRONMENTAL DEGRADATION OF PLASTICS*~",
-        "academic_units": "1.0 AU",
-        "school_category": "Materials Engineering",
         "exam": null,
         "indexes": [
             {
-                "index_number": "15521",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "LT11",
-                        "remark": "Teaching Wk2-6"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "THU",
-                        "time": "1030-1120",
-                        "venue": "TR+16",
-                        "remark": "Teaching Wk3-5"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "MS4667",
-        "title": "INTRODUCTION TO SUSTAINABLE MATERIALS*~",
-        "academic_units": "2.0 AU",
-        "school_category": "Materials Engineering",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "15531",
+                "index_number": "15441",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -328,113 +945,137 @@
                         "day": "WED",
                         "time": "1530-1720",
                         "venue": "LT10",
-                        "remark": "Teaching Wk1-7"
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "MON",
-                        "time": "1430-1620",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT10",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MS4665",
+        "title": "SUSTAINABLE DEVELOPMENT IN WATER, AGRICULTURE & AQUACULTURE*~",
+        "academic_units": "2.0 AU",
+        "school_category": "Materials Engineering",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "15451",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0830-1120",
                         "venue": "LT11",
-                        "remark": "Teaching Wk1-7"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "MS4672",
-        "title": "MACHINE LEARNING FOR MATERIALS DESIGN~",
-        "academic_units": "2.0 AU",
-        "school_category": "Materials Engineering",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "15571",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0830-0920",
-                        "venue": "E-STUDIO",
                         "remark": "Teaching Wk1-8"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
                         "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "E-STUDIO",
-                        "remark": "Teaching Wk1-8"
+                        "time": "1230-1420",
+                        "venue": "LT11",
+                        "remark": "Teaching Wk2-7"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "MS4681",
-        "title": "CARBON MARKETS: TOWARDS A LOW-CARBON FUTURE*~",
-        "academic_units": "2.0 AU",
+        "course_code": "MS4671",
+        "title": "INTRODUCTION TO MATERIALS SIMULATION*~",
+        "academic_units": "3.0 AU",
         "school_category": "Materials Engineering",
         "exam": null,
         "indexes": [
             {
-                "index_number": "15551",
+                "index_number": "15421",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "FRI",
-                        "time": "1230-1520",
-                        "venue": "LT12",
-                        "remark": "Teaching Wk8-10"
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "TR+35",
+                        "remark": "Teaching Wk1-9,11,12"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "FRI",
-                        "time": "1530-1820",
-                        "venue": "LT12",
-                        "remark": "Teaching Wk1,3,5,6,8-10"
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "FRI",
-                        "time": "1530-1820",
-                        "venue": "E-STUDIO",
-                        "remark": "Teaching Wk2,4,7,8"
+                        "day": "THU",
+                        "time": "1830-1920",
+                        "venue": "TR+35",
+                        "remark": "Teaching Wk2-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "FRI",
-                        "time": "1530-1820",
-                        "venue": "E-SPACE",
-                        "remark": "Teaching Wk2,4,7,8"
+                        "day": "THU",
+                        "time": "1830-1920",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "MS4682",
-        "title": "MATERIALS FOR HYDROGEN FUEL*~",
-        "academic_units": "1.0 AU",
+        "course_code": "MS5001",
+        "title": "INNOVATING WITH MATERIALS: THINKING DEEP*~",
+        "academic_units": "3.0 AU",
         "school_category": "Materials Engineering",
         "exam": null,
         "indexes": [
             {
-                "index_number": "15561",
+                "index_number": "15661",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "FRI",
-                        "time": "1030-1220",
-                        "venue": "LT12",
-                        "remark": "Teaching Wk1-9"
+                        "day": "MON",
+                        "time": "1730-1920",
+                        "venue": "TR+23",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1730-1920",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

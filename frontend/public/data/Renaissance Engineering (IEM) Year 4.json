@@ -1,56 +1,5 @@
 [
     {
-        "course_code": "CS2024",
-        "title": "WEB DESIGN & TECHNOLOGIES*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Renaissance Engineering (IEM) Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "32601",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "0830-0920",
-                        "venue": "LHS-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "S2.2-B4-04",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "32602",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "0830-0920",
-                        "venue": "LHS-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "THU",
-                        "time": "1630-1820",
-                        "venue": "S2.2-B4-04",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
         "course_code": "DA3000",
         "title": "THINKING & COMMUNICATING VISUALLY III",
         "academic_units": "3.0 AU",
@@ -58,75 +7,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "32631",
+                "index_number": "32361",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "G1",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "S2.2-B4-04",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "32632",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G2",
-                        "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "S2.2-B4-04",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "32633",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G3",
+                        "group": "EE01",
                         "day": "TUE",
-                        "time": "1430-1720",
+                        "time": "1330-1620",
                         "venue": "S2.2-B4-04",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "32634",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G4",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "S2.2-B4-04",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DM2000",
-        "title": "INTERACTIVE I*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Renaissance Engineering (IEM) Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "64029",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "ART-01-11A",
                         "remark": ""
                     }
                 ]
@@ -141,13 +29,26 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "32638",
+                "index_number": "32362",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "G1",
-                        "day": "FRI",
-                        "time": "1630-1920",
+                        "group": "EE01",
+                        "day": "TUE",
+                        "time": "1830-2120",
+                        "venue": "ART-02-21",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "32363",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "EE02",
+                        "day": "THU",
+                        "time": "1830-2120",
                         "venue": "S2.2-B4-04",
                         "remark": ""
                     }
@@ -156,162 +57,166 @@
         ]
     },
     {
-        "course_code": "IE4120",
-        "title": "OPTICAL COMMUNICATION SYSTEM DESIGN*~",
+        "course_code": "EE6111",
+        "title": "5G COMMUNICATION & BEYOND*~",
         "academic_units": "3.0 AU",
         "school_category": "Renaissance Engineering (IEM) Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "32541",
+                "index_number": "32579",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
-                        "group": "EELE",
-                        "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "LT26",
-                        "remark": "Teaching Wk1-8,11"
-                    },
-                    {
-                        "type": "DES",
-                        "group": "F51",
+                        "group": "A",
                         "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "S2-B4C-17",
-                        "remark": "Teaching Wk9,10,12,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "32542",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "EELE",
-                        "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "LT26",
-                        "remark": "Teaching Wk1-8,11"
-                    },
-                    {
-                        "type": "DES",
-                        "group": "F52",
-                        "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "S2-B4C-17",
-                        "remark": "Teaching Wk9,10,12,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "32543",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "EELE",
-                        "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "LT26",
-                        "remark": "Teaching Wk1-8,11"
-                    },
-                    {
-                        "type": "DES",
-                        "group": "F53",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "S2-B4C-17",
-                        "remark": "Teaching Wk9,10,12,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "32544",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "EELE",
-                        "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "LT26",
-                        "remark": "Teaching Wk1-8,11"
-                    },
-                    {
-                        "type": "DES",
-                        "group": "F54",
-                        "day": "WED",
-                        "time": "1330-1620",
-                        "venue": "S2-B4C-17",
-                        "remark": "Teaching Wk9,10,12,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "32545",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "EELE",
-                        "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "LT26",
-                        "remark": "Teaching Wk1-8,11"
-                    },
-                    {
-                        "type": "DES",
-                        "group": "F55",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "S2-B4C-17",
-                        "remark": "Teaching Wk9,10,12,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "32546",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "EELE",
-                        "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "LT26",
-                        "remark": "Teaching Wk1-8,11"
-                    },
-                    {
-                        "type": "DES",
-                        "group": "F56",
-                        "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "S2-B4C-17",
-                        "remark": "Teaching Wk9,10,12,13"
+                        "time": "1830-2120",
+                        "venue": "\"LT2A\"",
+                        "remark": ""
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "IE4154",
-        "title": "DIGITAL & TELECOMMUNICATIONS SYSTEMS*~",
+        "course_code": "EE6403",
+        "title": "DISTRIBUTED MULTIMEDIA SYSTEMS*~",
         "academic_units": "3.0 AU",
         "school_category": "Renaissance Engineering (IEM) Year 4",
-        "exam": {
-            "date": "28 November 2026",
-            "day": "Saturday",
-            "time": "9.00 am",
-            "duration": "2 hr"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "32548",
+                "index_number": "32575",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "A",
+                        "day": "TUE",
+                        "time": "1830-2120",
+                        "venue": "\"LT26\"",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "EE6405",
+        "title": "NATURAL LANGUAGE PROCESSING*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Renaissance Engineering (IEM) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "32577",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "A",
+                        "day": "FRI",
+                        "time": "1900-2150",
+                        "venue": "\"EMB L1\"",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "EE6427",
+        "title": "VIDEO SIGNAL PROCESSING*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Renaissance Engineering (IEM) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "32578",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "A",
+                        "day": "WED",
+                        "time": "1830-2120",
+                        "venue": "\"LT26\"",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "IE4129",
+        "title": "WIRELESS SYSTEM DESIGN*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Renaissance Engineering (IEM) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "34174",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F51",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "S2-B4C-17",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "34175",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F53",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "S2-B4C-17",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "34176",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F52",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "S2-B4C-17",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "IE4155",
+        "title": "WIRELESS COMMUNICATIONS & MOBILE NETWORKS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Renaissance Engineering (IEM) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "34177",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "EELE",
-                        "day": "THU",
-                        "time": "1330-1620",
-                        "venue": "LHS-LT",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "LT29",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EELE",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -325,246 +230,416 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "32514",
+                "index_number": "32181",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
-                        "group": "EELE",
-                        "day": "THU",
-                        "time": "1330-1620",
-                        "venue": "LHN-TR+36",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "IE4476",
-        "title": "IMAGE PROCESSING & COMPUTER VISION*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Renaissance Engineering (IEM) Year 4",
-        "exam": {
-            "date": "26 November 2026",
-            "day": "Thursday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "32549",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "EELE",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "LT28",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "IE4483",
-        "title": "ARTIFICIAL INTELLIGENCE & DATA MINING*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Renaissance Engineering (IEM) Year 4",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "9.00 am",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "32550",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "EELE",
+                        "group": "F31",
                         "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "LT1A",
-                        "remark": ""
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F31",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "LHN TR+36",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "IE4727",
-        "title": "WEB APPLICATION DESIGN*~",
+        "course_code": "IE4424",
+        "title": "MACHINE LEARNING DESIGN & APPLICATION*~",
         "academic_units": "3.0 AU",
         "school_category": "Renaissance Engineering (IEM) Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "32551",
+                "index_number": "34178",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "F31",
                         "day": "MON",
                         "time": "0930-1220",
-                        "venue": "S2-B3A-06",
-                        "remark": "Teaching Wk12,13"
+                        "venue": "S2-B3B-08",
+                        "remark": "Teaching Wk2,4,6,9,12"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "F31",
-                        "day": "MON",
-                        "time": "0930-1120",
-                        "venue": "S2-B3A_06",
-                        "remark": "Teaching Wk1-11"
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F31",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1,3,5,7,9,11,13"
                     }
                 ]
             },
             {
-                "index_number": "32552",
+                "index_number": "34179",
                 "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F32",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
                     {
                         "type": "LEC/STUDIO",
                         "group": "F32",
                         "day": "MON",
                         "time": "1330-1620",
-                        "venue": "S2-B3A-06",
-                        "remark": "Teaching Wk12,13"
+                        "venue": "S2-B3B-08",
+                        "remark": "Teaching Wk2,4,6,9,12"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "F32",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1,3,5,7,9,11,13"
+                    }
+                ]
+            },
+            {
+                "index_number": "34180",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F33",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F33",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "S2-B3B-08",
+                        "remark": "Teaching Wk2,4,6,9,12"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F33",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1,3,5,7,9,11,13"
+                    }
+                ]
+            },
+            {
+                "index_number": "34181",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F34",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "S2-B3B-08",
+                        "remark": "Teaching Wk2,4,6,9,12"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F34",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F34",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1,3,5,7,9,11,13"
+                    }
+                ]
+            },
+            {
+                "index_number": "34182",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F35",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1,3,5,7,9,11,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F35",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "S2-B3B-08",
+                        "remark": "Teaching Wk2,4,6,9,12"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F35",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "34183",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F36",
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "S2-B3B-08",
+                        "remark": "Teaching Wk2,4,6,9,12"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F36",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F36",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1,3,5,7,9,11,13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "IE4497",
+        "title": "PATTERN RECOGNITION & DEEP LEARNING*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Renaissance Engineering (IEM) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "34188",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EELE",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EELE",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "IE4728",
+        "title": "ENTERPRISE NETWORK DESIGN*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Renaissance Engineering (IEM) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "34184",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F51",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "LT28",
+                        "remark": "Teaching Wk1-5"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F51",
                         "day": "MON",
-                        "time": "1330-1520",
-                        "venue": "S2-B3A_06",
-                        "remark": "Teaching Wk1-11"
-                    }
-                ]
-            },
-            {
-                "index_number": "32553",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "F33",
-                        "day": "TUE",
-                        "time": "0930-1120",
-                        "venue": "S2-B3A_06",
-                        "remark": "Teaching Wk1-11"
+                        "time": "0930-1220",
+                        "venue": "S2-B4C-17",
+                        "remark": "Teaching Wk8-13"
                     },
                     {
                         "type": "LEC/STUDIO",
-                        "group": "F33",
-                        "day": "TUE",
+                        "group": "F51",
+                        "day": "MON",
                         "time": "0930-1220",
-                        "venue": "S2-B3A-06",
-                        "remark": "Teaching Wk12,13"
+                        "venue": "S2-B3B-08",
+                        "remark": "Teaching Wk8-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F51",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "TR120",
+                        "remark": "Teaching Wk6,7"
                     }
                 ]
             },
             {
-                "index_number": "32554",
+                "index_number": "34185",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
-                        "group": "F34",
+                        "group": "F52",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "TR120",
+                        "remark": "Teaching Wk6,7"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F52",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "S2-B4C-17",
+                        "remark": "Teaching Wk8-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F52",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "S2-B3B_08",
+                        "remark": "Teaching Wk8-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F52",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "LT28",
+                        "remark": "Teaching Wk1-5"
+                    }
+                ]
+            },
+            {
+                "index_number": "34186",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F53",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "LT28",
+                        "remark": "Teaching Wk1-5"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F53",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "S2-B4C-17",
+                        "remark": "Teaching Wk8-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F53",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "S2-B3B-08",
+                        "remark": "Teaching Wk8-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "F53",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "TR120",
+                        "remark": "Teaching Wk6,7"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "IE4756",
+        "title": "COMPUTER ARCHITECTURE*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Renaissance Engineering (IEM) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "34187",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EELE",
                         "day": "FRI",
                         "time": "0930-1220",
-                        "venue": "S2-B3A-06",
-                        "remark": "Teaching Wk12,13"
+                        "venue": "LT22",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "LEC/STUDIO",
-                        "group": "F34",
+                        "group": "EELE",
                         "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "S2-B3A_06",
-                        "remark": "Teaching Wk1-11"
-                    }
-                ]
-            },
-            {
-                "index_number": "32555",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "F35",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "S2-B3A_06",
-                        "remark": "Teaching Wk1-11"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "F35",
-                        "day": "WED",
                         "time": "0930-1220",
-                        "venue": "S2-B3A_06",
-                        "remark": "Teaching Wk12,13"
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "IE4791",
+        "title": "DATABASE SYSTEMS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Renaissance Engineering (IEM) Year 4",
+        "exam": null,
+        "indexes": [
             {
-                "index_number": "32556",
+                "index_number": "34200",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
-                        "group": "F36",
-                        "day": "WED",
-                        "time": "1330-1520",
-                        "venue": "S2-B3A_06",
-                        "remark": "Teaching Wk1-11"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "F36",
+                        "group": "EELE",
                         "day": "WED",
                         "time": "1330-1620",
-                        "venue": "S2-B3A_06",
-                        "remark": "Teaching Wk12,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "32557",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "F37",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "S2-B3A_06",
-                        "remark": "Teaching Wk1-11"
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "LEC/STUDIO",
-                        "group": "F37",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "S2-B3A_06",
-                        "remark": "Teaching Wk12,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "32559",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "F38",
-                        "day": "THU",
-                        "time": "1330-1520",
-                        "venue": "S2-B3A_06",
-                        "remark": "Teaching Wk1-11"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "F38",
-                        "day": "THU",
+                        "group": "EELE",
+                        "day": "WED",
                         "time": "1330-1620",
-                        "venue": "S2-B3A_06",
-                        "remark": "Teaching Wk12,13"
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

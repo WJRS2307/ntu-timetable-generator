@@ -1,34 +1,544 @@
 [
     {
-        "course_code": "HE2003",
-        "title": "ECONOMETRICS I*~",
+        "course_code": "HE3003",
+        "title": "ECONOMETRICS II~",
         "academic_units": "3.0 AU",
         "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "5.00 pm",
-            "duration": "2 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
+            {
+                "index_number": "19517",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1230-1320",
+                        "venue": "LHS-TR+43",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19518",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "MON",
+                        "time": "1330-1420",
+                        "venue": "LHS-TR+43",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "MON",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19519",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "MON",
+                        "time": "1430-1520",
+                        "venue": "LHS-TR+43",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "MON",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19520",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "MON",
+                        "time": "1530-1620",
+                        "venue": "LHS-TR+43",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "MON",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19521",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T5",
+                        "day": "TUE",
+                        "time": "0930-1020",
+                        "venue": "LHS-TR+43",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T5",
+                        "day": "TUE",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19522",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T6",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "LHS-TR+43",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T6",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19523",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T7",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "LHS-TR+43",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T7",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19524",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T8",
+                        "day": "TUE",
+                        "time": "1230-1320",
+                        "venue": "LHS-TR+43",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T8",
+                        "day": "TUE",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HE3010",
+        "title": "MONEY & BANKING*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19526",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "LHS-TR+56",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "LHS-TR+56",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19527",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "LHS-TR+56",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "FRI",
+                        "time": "1230-1320",
+                        "venue": "LHS-TR+56",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "FRI",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HE3012",
+        "title": "FINANCIAL ECONOMICS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19528",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "LT22",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "TR+111",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19529",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "LT22",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "TR+111",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19530",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "LT22",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "MON",
+                        "time": "1230-1320",
+                        "venue": "TR+111",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "MON",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
             {
                 "index_number": "19531",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "1330-1520",
-                        "venue": "LT27",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "LT22",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "T1",
+                        "group": "T4",
                         "day": "MON",
-                        "time": "0930-1020",
-                        "venue": "LHS-TR+31",
-                        "remark": ""
+                        "time": "1330-1420",
+                        "venue": "TR+111",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "MON",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -38,18 +548,34 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "1330-1520",
-                        "venue": "LT27",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "LT22",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "T2",
+                        "group": "T5",
                         "day": "MON",
-                        "time": "1030-1120",
-                        "venue": "LHS-TR+31",
-                        "remark": ""
+                        "time": "1430-1520",
+                        "venue": "TR+111",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T5",
+                        "day": "MON",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -59,39 +585,80 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "1330-1520",
-                        "venue": "LT27",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "LT22",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "T3",
+                        "group": "T6",
                         "day": "MON",
-                        "time": "1130-1220",
-                        "venue": "LHS-TR+31",
-                        "remark": ""
+                        "time": "1530-1620",
+                        "venue": "TR+111",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T6",
+                        "day": "MON",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "HE3013",
+        "title": "ECONOMICS OF CORPORATE FINANCE~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
             {
                 "index_number": "19534",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "1330-1520",
-                        "venue": "LT27",
-                        "remark": ""
+                        "day": "THU",
+                        "time": "1530-1720",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T4",
-                        "day": "MON",
-                        "time": "0930-1020",
-                        "venue": "LHS-TR+48",
-                        "remark": ""
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "1330-1420",
+                        "venue": "LHS-TR+55",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -101,18 +668,34 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "1330-1520",
-                        "venue": "LT27",
-                        "remark": ""
+                        "day": "THU",
+                        "time": "1530-1720",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T5",
-                        "day": "MON",
-                        "time": "1030-1120",
-                        "venue": "LHS-TR+48",
-                        "remark": ""
+                        "group": "T2",
+                        "day": "FRI",
+                        "time": "1430-1520",
+                        "venue": "LHS-TR+55",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "FRI",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -122,39 +705,80 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "1330-1520",
-                        "venue": "LT27",
-                        "remark": ""
+                        "day": "THU",
+                        "time": "1530-1720",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T6",
-                        "day": "MON",
-                        "time": "1130-1220",
-                        "venue": "LHS-TR+48",
-                        "remark": ""
+                        "group": "T3",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "LHS-TR+55",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "HE3021",
+        "title": "DEVELOPMENT ECONOMICS~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
             {
                 "index_number": "19537",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "1330-1520",
-                        "venue": "LT27",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "LT19",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T7",
-                        "day": "MON",
-                        "time": "1230-1320",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1030-1120",
                         "venue": "LHS-TR+31",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -164,69 +788,200 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "1330-1520",
-                        "venue": "LT27",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "LT19",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T8",
-                        "day": "MON",
+                        "group": "T2",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "LHS-TR+31",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19539",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "LT19",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "WED",
                         "time": "1230-1320",
-                        "venue": "LHS-TR+48",
-                        "remark": ""
+                        "venue": "LHS-TR+31",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HE3001",
-        "title": "MICROECONOMICS III~",
+        "course_code": "HE3023",
+        "title": "LABOUR ECONOMICS~",
         "academic_units": "3.0 AU",
         "school_category": "Mechanical Engineering And Economics (DES) Year 4",
         "exam": null,
         "indexes": [
+            {
+                "index_number": "19540",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "LHS-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1230-1320",
+                        "venue": "LHS-TR+44",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
             {
                 "index_number": "19541",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "THU",
-                        "time": "1530-1720",
-                        "venue": "LT5",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "LHS-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T1",
-                        "day": "WED",
-                        "time": "0930-1020",
-                        "venue": "TR+96",
-                        "remark": ""
+                        "group": "T2",
+                        "day": "MON",
+                        "time": "1330-1420",
+                        "venue": "LHS-TR+44",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "MON",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "HE3025",
+        "title": "HEALTH ECONOMICS~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
             {
                 "index_number": "19542",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "THU",
-                        "time": "1530-1720",
-                        "venue": "LT5",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T2",
-                        "day": "WED",
-                        "time": "1030-1120",
-                        "venue": "TR+96",
-                        "remark": ""
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "0930-1020",
+                        "venue": "LHS-TR+28",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -236,18 +991,34 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "THU",
-                        "time": "1530-1720",
-                        "venue": "LT5",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T3",
-                        "day": "WED",
-                        "time": "1530-1620",
-                        "venue": "TR+96",
-                        "remark": ""
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "LHS-TR+28",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -257,60 +1028,94 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "THU",
-                        "time": "1530-1720",
-                        "venue": "LT5",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T4",
-                        "day": "WED",
-                        "time": "1630-1720",
-                        "venue": "TR+96",
-                        "remark": ""
+                        "group": "T3",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "LHS-TR+28",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "HE3026",
+        "title": "URBAN ECONOMICS~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
             {
                 "index_number": "19545",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "1530-1720",
-                        "venue": "LT5",
-                        "remark": ""
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1330-1620",
+                        "venue": "HSSSEMRM8",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
-                        "type": "TUT",
-                        "group": "T5",
-                        "day": "THU",
-                        "time": "0930-1020",
-                        "venue": "TR+95",
-                        "remark": ""
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "HE3035",
+        "title": "PLATFORM ECONOMICS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
             {
                 "index_number": "19546",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "1530-1720",
-                        "venue": "LT5",
-                        "remark": ""
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "LHS-TR+41",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
-                        "type": "TUT",
-                        "group": "T6",
-                        "day": "THU",
-                        "time": "1030-1120",
-                        "venue": "TR+95",
-                        "remark": ""
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -318,845 +1123,193 @@
                 "index_number": "19547",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
+                        "type": "SEM",
+                        "group": "SEM2",
                         "day": "THU",
-                        "time": "1530-1720",
-                        "venue": "LT5",
-                        "remark": ""
+                        "time": "1330-1620",
+                        "venue": "LHS-TR+41",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
-                        "type": "TUT",
-                        "group": "T7",
+                        "type": "SEM",
+                        "group": "SEM2",
                         "day": "THU",
-                        "time": "1130-1220",
-                        "venue": "TR+95",
-                        "remark": ""
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "HE3102",
+        "title": "INTRODUCTION TO INTERNATIONAL MACROECONOMICS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
             {
                 "index_number": "19548",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "1530-1720",
-                        "venue": "LT5",
-                        "remark": ""
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "LHS-TR+32",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
-                        "type": "TUT",
-                        "group": "T8",
-                        "day": "THU",
-                        "time": "1230-1320",
-                        "venue": "TR+95",
-                        "remark": ""
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19549",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM2",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "LHS-TR+43",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM2",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HE3002",
-        "title": "MACROECONOMICS III~",
+        "course_code": "HE3135",
+        "title": "INTRODUCTION TO DIGITAL ECONOMICS*~",
         "academic_units": "3.0 AU",
         "school_category": "Mechanical Engineering And Economics (DES) Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "19551",
+                "index_number": "19550",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1630-1820",
-                        "venue": "LT23",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+50",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "THU",
-                        "time": "0930-1020",
-                        "venue": "TR+79",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "TR+93",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "HE3621",
+        "title": "INTERMEDIATE ECONOMETRICS*",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
             {
-                "index_number": "19552",
+                "index_number": "19525",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1630-1820",
-                        "venue": "LT23",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "THU",
-                        "time": "1030-1120",
-                        "venue": "TR+79",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19553",
-                "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1630-1820",
-                        "venue": "LT23",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T3",
-                        "day": "THU",
-                        "time": "1130-1220",
-                        "venue": "TR+79",
-                        "remark": ""
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1230-1320",
+                        "venue": "LHS-TR+43",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "HE4010",
+        "title": "SINGAPORE ECONOMY IN A GLOBALIZED WORLD*",
+        "academic_units": "4.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
             {
                 "index_number": "19555",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1630-1820",
-                        "venue": "LT23",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T5",
-                        "day": "FRI",
-                        "time": "0930-1020",
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "1430-1720",
                         "venue": "LHS-TR+41",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19556",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1630-1820",
-                        "venue": "LT23",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
                     },
-                    {
-                        "type": "TUT",
-                        "group": "T6",
-                        "day": "FRI",
-                        "time": "1030-1120",
-                        "venue": "LHS-TR+41",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19557",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1630-1820",
-                        "venue": "LT23",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T7",
-                        "day": "FRI",
-                        "time": "1130-1220",
-                        "venue": "LHS-TR+41",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19558",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1630-1820",
-                        "venue": "LT23",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T8",
-                        "day": "FRI",
-                        "time": "1230-1320",
-                        "venue": "LHS-TR+41",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HE3020",
-        "title": "INTERNATIONAL ECONOMICS*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "19561",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "MON",
-                        "time": "1230-1420",
-                        "venue": "LHS-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "MON",
-                        "time": "1430-1520",
-                        "venue": "LHS-TR+43",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19562",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "MON",
-                        "time": "1230-1420",
-                        "venue": "LHS-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "MON",
-                        "time": "1530-1620",
-                        "venue": "LHS-TR+43",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19563",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "MON",
-                        "time": "1230-1420",
-                        "venue": "LHS-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "MON",
-                        "time": "1630-1720",
-                        "venue": "LHS-TR+43",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HE3022",
-        "title": "PUBLIC ECONOMICS~",
-        "academic_units": "3.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "19564",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LT12",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "TUE",
-                        "time": "0930-1020",
-                        "venue": "LHS-TR+34",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19565",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LT12",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "TUE",
-                        "time": "1030-1120",
-                        "venue": "LHS-TR+34",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HE3024",
-        "title": "ENVIRONMENTAL ECONOMICS~",
-        "academic_units": "3.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": {
-            "date": "27 November 2026",
-            "day": "Friday",
-            "time": "2.30 pm",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "19566",
-                "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "THU",
-                        "time": "1130-1420",
-                        "venue": "HSSSEMRM9",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HE3027",
-        "title": "HOUSING ECONOMICS*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": {
-            "date": "28 November 2026",
-            "day": "Saturday",
-            "time": "1.00 pm",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "19567",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "TUE",
-                        "time": "1330-1520",
-                        "venue": "LHS-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "WED",
-                        "time": "0930-1020",
-                        "venue": "LHS-TR+28",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19568",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "TUE",
-                        "time": "1330-1520",
-                        "venue": "LHS-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "WED",
-                        "time": "1030-1120",
-                        "venue": "LHS-TR+28",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HE3031",
-        "title": "INDUSTRIAL ORGANIZATION & BUSINESS STRATEGIES*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "19571",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "1030-1220",
-                        "venue": "LT24",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "WED",
-                        "time": "1130-1220",
-                        "venue": "LHS-TR+45",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19572",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "1030-1220",
-                        "venue": "LT24",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "WED",
-                        "time": "1230-1320",
-                        "venue": "LHS-TR+45",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19573",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "1030-1220",
-                        "venue": "LT24",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "WED",
-                        "time": "1330-1420",
-                        "venue": "LHS-TR+45",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19574",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "1030-1220",
-                        "venue": "LT24",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T4",
-                        "day": "WED",
-                        "time": "1430-1520",
-                        "venue": "LHS-TR+45",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HE3032",
-        "title": "GAME THEORY~",
-        "academic_units": "3.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "19576",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "LT12",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "THU",
-                        "time": "1230-1320",
-                        "venue": "LHS-TR+41",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19577",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "LT12",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "THU",
-                        "time": "1330-1420",
-                        "venue": "LHS-TR+41",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19578",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "LT12",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "THU",
-                        "time": "1430-1520",
-                        "venue": "LHS-TR+41",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HE3040",
-        "title": "RATIONAL & IRRATIONAL DECISION MAKING*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "19583",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "TR102",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "FRI",
-                        "time": "1330-1420",
-                        "venue": "LHS-TR+42",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19584",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "TR102",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "FRI",
-                        "time": "1430-1520",
-                        "venue": "LHS-TR+42",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19585",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "TR102",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "FRI",
-                        "time": "1530-1620",
-                        "venue": "LHS-TR+42",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HE3112",
-        "title": "FINANCIAL ACCOUNTING FOR ECONOMISTS*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": {
-            "date": "2 December 2026",
-            "day": "Wednesday",
-            "time": "5.00 pm",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "19586",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1530-1720",
-                        "venue": "LT5",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "THU",
-                        "time": "1230-1320",
-                        "venue": "TR+68",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19587",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1530-1720",
-                        "venue": "LT5",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "THU",
-                        "time": "1330-1420",
-                        "venue": "TR+68",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19588",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1530-1720",
-                        "venue": "LT5",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "THU",
-                        "time": "1430-1520",
-                        "venue": "TR+68",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HE3125",
-        "title": "ECONOMICS OF MENTAL HEALTH & WELL-BEING*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": {
-            "date": "25 November 2026",
-            "day": "Wednesday",
-            "time": "5.00 pm",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "19589",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "WED",
-                        "time": "1530-1720",
-                        "venue": "LT25",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "THU",
-                        "time": "1030-1120",
-                        "venue": "LHS-TR+31",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19590",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "WED",
-                        "time": "1530-1720",
-                        "venue": "LT25",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "THU",
-                        "time": "1130-1220",
-                        "venue": "LHS-TR+31",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19591",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "WED",
-                        "time": "1530-1720",
-                        "venue": "LT25",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "THU",
-                        "time": "1330-1420",
-                        "venue": "LHS-TR+31",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19592",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "WED",
-                        "time": "1530-1720",
-                        "venue": "LT25",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T4",
-                        "day": "THU",
-                        "time": "1430-1520",
-                        "venue": "LHS-TR+31",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HE3602",
-        "title": "GAME THEORY*",
-        "academic_units": "3.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "19608",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "LT12",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "THU",
-                        "time": "1230-1320",
-                        "venue": "LHS-TR+41",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -1175,123 +1328,413 @@
         },
         "indexes": [
             {
-                "index_number": "19593",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "SEM1",
-                        "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "LHS-TR+49",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HE4044",
-        "title": "GROWTH THEORY & EMPIRICS*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "19594",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "1130-1320",
-                        "venue": "HSS-TR+1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "THU",
-                        "time": "1030-1120",
-                        "venue": "HSS-TR+1",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HE4045",
-        "title": "QUANTITATIVE ECONOMICS WITH DATA SCIENCE*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "19595",
+                "index_number": "19551",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "TUE",
-                        "time": "1130-1420",
-                        "venue": "LHS-TR+56",
-                        "remark": ""
+                        "time": "1530-1820",
+                        "venue": "HSSSEMRM9",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "1530-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HE4140",
-        "title": "EXPERIMENTAL ECONOMICS*~",
+        "course_code": "HE4041",
+        "title": "COST-BENEFIT ANALYSIS*",
         "academic_units": "4.0 AU",
         "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": {
-            "date": "1 December 2026",
-            "day": "Tuesday",
-            "time": "9.00 am",
-            "duration": "2 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "19596",
+                "index_number": "19552",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
+                        "type": "SEM",
+                        "group": "SEM1",
                         "day": "FRI",
-                        "time": "1130-1320",
-                        "venue": "LT9",
-                        "remark": ""
+                        "time": "1130-1420",
+                        "venue": "HSSSEMRM9",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
-                        "type": "TUT",
-                        "group": "T1",
+                        "type": "SEM",
+                        "group": "SEM1",
                         "day": "FRI",
-                        "time": "1430-1520",
-                        "venue": "LHS-TR+49",
-                        "remark": ""
+                        "time": "1130-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HE4042",
+        "title": "SINGAPORE ECONOMY IN A GLOBALIZED WORLD~",
+        "academic_units": "4.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19553",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "LHS-TR+41",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "19597",
+                "index_number": "19554",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM2",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "LHS-TR+41",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM2",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HE4043",
+        "title": "FINANCE & DEVELOPMENT*~",
+        "academic_units": "4.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19556",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "LHS-TR+51",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19557",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM2",
+                        "day": "TUE",
+                        "time": "1230-1520",
+                        "venue": "LHS-TR+51",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM2",
+                        "day": "TUE",
+                        "time": "1230-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HE4143",
+        "title": "HOUSEHOLD FINANCE*~",
+        "academic_units": "4.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19559",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1130-1320",
-                        "venue": "LT9",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "0930-1120",
+                        "venue": "LHS-TR+56",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "LHS-TR+56",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HE4203",
+        "title": "MICROECONOMETRICS & PANEL DATA*~",
+        "academic_units": "4.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19560",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "TR+93",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "TR+93",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HE4503",
+        "title": "POLICY ANALYSIS USING STATA~",
+        "academic_units": "4.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19561",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "HSSCOMLAB5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "HSSCOMLAB5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19562",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC2",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "HSSCOMLAB5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC2",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "T2",
-                        "day": "FRI",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "HSSCOMLAB5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HE4903",
+        "title": "ADVANCED ECONOMETRICS*~",
+        "academic_units": "4.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19564",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "LHS-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
                         "time": "1530-1620",
-                        "venue": "LHS-TR+49",
-                        "remark": ""
+                        "venue": "LHS-TR+48",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19565",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "LHS-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "LHS-TR+48",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -1305,443 +1748,161 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "10394",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCEA",
-                        "day": "MON",
-                        "time": "0830-1020",
-                        "venue": "TR+64",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10395",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCEB",
-                        "day": "WED",
-                        "time": "1230-1420",
-                        "venue": "TR+23",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10396",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCEC",
-                        "day": "MON",
-                        "time": "1030-1220",
-                        "venue": "TR+33",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10397",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCED",
-                        "day": "FRI",
-                        "time": "1130-1320",
-                        "venue": "CSKL8",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10398",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCEE",
-                        "day": "WED",
-                        "time": "1230-1420",
-                        "venue": "TR+32",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10399",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCE1",
-                        "day": "THU",
-                        "time": "1630-1820",
-                        "venue": "TR+95",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10400",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCSA",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "TR+37",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10401",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCSB",
-                        "day": "MON",
-                        "time": "1430-1620",
-                        "venue": "TR+31",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10402",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCSC",
-                        "day": "MON",
-                        "time": "1430-1620",
-                        "venue": "TR+34",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10403",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCSD",
-                        "day": "FRI",
-                        "time": "1230-1420",
-                        "venue": "TR+37",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10404",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCSE",
-                        "day": "FRI",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+18",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10405",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCSF",
-                        "day": "WED",
-                        "time": "1230-1420",
-                        "venue": "TR+37",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10406",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCSG",
-                        "day": "THU",
-                        "time": "1230-1420",
-                        "venue": "TR+77",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10407",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCSH",
-                        "day": "THU",
-                        "time": "1230-1420",
-                        "venue": "TR+33",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10408",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCSI",
-                        "day": "THU",
-                        "time": "0830-1020",
-                        "venue": "TR+33",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10410",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCS1",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "CSKL9",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10411",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCMA",
-                        "day": "TUE",
-                        "time": "1330-1520",
-                        "venue": "TR+33",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10412",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCMC",
-                        "day": "THU",
-                        "time": "1630-1820",
-                        "venue": "TR+33",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10413",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCMD",
-                        "day": "THU",
-                        "time": "1030-1220",
-                        "venue": "TR+33",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "23027",
+                "index_number": "23012",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "MA1",
                         "day": "MON",
-                        "time": "0930-1120",
-                        "venue": "TR+80",
-                        "remark": "Teaching Wk2-13"
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "MON",
+                        "time": "0830-1020",
+                        "venue": "TR+32",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "23028",
+                "index_number": "23013",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "MA2",
                         "day": "MON",
                         "time": "0930-1120",
-                        "venue": "TR+32",
-                        "remark": "Teaching Wk2-13"
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA2",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "TR+33",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "23029",
+                "index_number": "23014",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "MA3",
                         "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "LHN-TR+20",
-                        "remark": "Teaching Wk2-13"
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA3",
+                        "day": "MON",
+                        "time": "1630-1820",
+                        "venue": "LHN-TR+17",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "23030",
+                "index_number": "23015",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "MA4",
-                        "day": "MON",
-                        "time": "1330-1520",
-                        "venue": "LHN-TR+20",
-                        "remark": "Teaching Wk2-13"
+                        "day": "TUE",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA4",
+                        "day": "TUE",
+                        "time": "1630-1820",
+                        "venue": "TR+5",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "23031",
+                "index_number": "23016",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "MA5",
-                        "day": "TUE",
-                        "time": "0930-1120",
-                        "venue": "LHN-TR+17",
-                        "remark": "Teaching Wk2-13"
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA5",
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "TR+2",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "23032",
+                "index_number": "23017",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "MA6",
-                        "day": "TUE",
-                        "time": "1130-1320",
-                        "venue": "TR+21",
-                        "remark": "Teaching Wk2-13"
+                        "day": "WED",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA6",
+                        "day": "WED",
+                        "time": "0930-1120",
+                        "venue": "TR+2",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "23033",
+                "index_number": "23018",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "MA7",
-                        "day": "TUE",
-                        "time": "1130-1320",
-                        "venue": "LHN-TR+17",
-                        "remark": "Teaching Wk2-13"
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA7",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "TR+37",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "23034",
+                "index_number": "23019",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "MA8",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "TR+23",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "23035",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "MA9",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LHN-TR+21",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "23036",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "MA10",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "TR+80",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "23037",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "MA11",
-                        "day": "WED",
-                        "time": "1130-1320",
-                        "venue": "LHN-TR+21",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "23038",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "MA12",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "TR+32",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "23039",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "MA13",
-                        "day": "THU",
-                        "time": "1130-1320",
-                        "venue": "TR+32",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "23040",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "MA14",
-                        "day": "THU",
-                        "time": "1130-1320",
-                        "venue": "LHN-TR+17",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "23041",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "MA15",
                         "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "CSKL8",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -1749,541 +1910,554 @@
         ]
     },
     {
-        "course_code": "MA4804",
-        "title": "OPTIMIZATION THEORY & APPLICATIONS~",
-        "academic_units": "3.0 AU",
+        "course_code": "MA4011",
+        "title": "ENGINEERING PRODUCT DESIGN",
+        "academic_units": "4.0 AU",
         "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": {
-            "date": "25 November 2026",
-            "day": "Wednesday",
-            "time": "9.00 am",
-            "duration": "2 hr"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "23421",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "1330-1520",
-                        "venue": "LT4",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "MA4811",
-        "title": "PSYCHROMETRY & AIR CONDITIONING~",
-        "academic_units": "3.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": {
-            "date": "3 December 2026",
-            "day": "Thursday",
-            "time": "1.00 pm",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "23422",
+                "index_number": "23350",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "MON",
-                        "time": "1530-1620",
-                        "venue": "LHN-LT",
-                        "remark": ""
+                        "time": "1030-1120",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "WED",
-                        "time": "1630-1820",
-                        "venue": "LHN-LT",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "FRI",
+                        "time": "1330-1620",
+                        "venue": "N3.2-B1-02",
+                        "remark": "Teaching Wk2-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "MA4814",
-        "title": "COMPUTATIONAL FLUID DYNAMICS~",
+        "course_code": "MA4807",
+        "title": "MARINE STRUCTURAL INTEGRITY~",
         "academic_units": "3.0 AU",
         "school_category": "Mechanical Engineering And Economics (DES) Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "23423",
+                "index_number": "23353",
                 "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1530-1620",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA4808",
+        "title": "MARINE CONTROL SYSTEMS~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23354",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1420",
+                        "venue": "LT13",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA4813",
+        "title": "BUILDING SERVICES ENGINEERING~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23355",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "LT14",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA4819",
+        "title": "ENERGY TECHNOLOGIES FOR SUSTAINABILITY~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23356",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "0930-1020",
+                        "venue": "LT11",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "TUE",
-                        "time": "0830-1020",
-                        "venue": "LT13",
-                        "remark": ""
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
-                        "type": "TUT",
-                        "group": "MA1",
-                        "day": "THU",
-                        "time": "1330-1420",
-                        "venue": "N3-B3B-05",
-                        "remark": "Teaching Wk2-7"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "MA1",
-                        "day": "THU",
-                        "time": "1330-1620",
-                        "venue": "N3-B3B-05",
-                        "remark": "Teaching Wk8-13"
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "LT11",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "MA4822",
-        "title": "MEASUREMENTS & SENSING SYSTEMS~",
+        "course_code": "MA4830",
+        "title": "REALTIME SOFTWARE FOR MECHATRONIC SYSTEMS~",
         "academic_units": "3.0 AU",
         "school_category": "Mechanical Engineering And Economics (DES) Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "23424",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0830-1020",
-                        "venue": "LT13",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1630-1720",
-                        "venue": "LT11",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "MA4825",
-        "title": "ROBOTICS~",
-        "academic_units": "3.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": {
-            "date": "3 December 2026",
-            "day": "Thursday",
-            "time": "9.00 am",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "23425",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1330-1520",
-                        "venue": "LT13",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1730-1820",
-                        "venue": "LT13",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "MA4832",
-        "title": "MICROPROCESSOR SYSTEMS~",
-        "academic_units": "3.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": {
-            "date": "1 December 2026",
-            "day": "Tuesday",
-            "time": "5.00 pm",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "23426",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "0930-1120",
-                        "venue": "LT6",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "MA1",
-                        "day": "THU",
-                        "time": "0930-1020",
-                        "venue": "N3.2-B1-03",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "23427",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "0930-1120",
-                        "venue": "LT6",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "MA2",
-                        "day": "THU",
-                        "time": "1030-1120",
-                        "venue": "N3.2-B1-03",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "MA4849",
-        "title": "OPERATIONS RESEARCH~",
-        "academic_units": "3.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "1.00 pm",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "23429",
+                "index_number": "23357",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "WED",
                         "time": "1230-1320",
-                        "venue": "LHN-LT",
-                        "remark": ""
+                        "venue": "LT13",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "TUE",
-                        "time": "1430-1620",
-                        "venue": "LHN-LT",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA1",
+                        "day": "WED",
+                        "time": "0930-1020",
+                        "venue": "N3.2-B1-03",
+                        "remark": "Teaching Wk2-13"
                     }
                 ]
-            }
-        ]
-    },
-    {
-        "course_code": "MA4856",
-        "title": "NAVAL ARCHITECTURE & MARINE ENGINEERING~",
-        "academic_units": "3.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": {
-            "date": "24 November 2026",
-            "day": "Tuesday",
-            "time": "1.00 pm",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
+            },
             {
-                "index_number": "23430",
+                "index_number": "23358",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "MON",
-                        "time": "1030-1120",
-                        "venue": "LT16",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "LT13",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "TUE",
-                        "time": "1530-1720",
-                        "venue": "LT15",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA2",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "N3.2-B1-03",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23359",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "LT13",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MA3",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "N3.2-B1-03",
+                        "remark": "Teaching Wk2-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "MA4858",
-        "title": "PRODUCT DESIGN~",
+        "course_code": "MA4831",
+        "title": "COMPUTER-AIDED ENGINEERING~",
         "academic_units": "3.0 AU",
         "school_category": "Mechanical Engineering And Economics (DES) Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "23431",
+                "index_number": "23360",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "N3.2-B1-02",
-                        "remark": "Teaching Wk1"
+                        "time": "1630-1720",
+                        "venue": "LT13",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
-                    {
-                        "type": "TUT",
-                        "group": "MA1",
-                        "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "N3.2-B1-02",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "MA4880",
-        "title": "AIRPORT OPERATIONS & SYSTEMS~",
-        "academic_units": "3.0 AU",
-        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": {
-            "date": "3 December 2026",
-            "day": "Thursday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "23482",
-                "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LT18",
-                        "remark": ""
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "MA1",
-                        "day": "TUE",
-                        "time": "1330-1420",
-                        "venue": "LHN-TR+40",
-                        "remark": "Teaching Wk2-13"
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "N3-B3B-05",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "23483",
+                "index_number": "23361",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LT18",
-                        "remark": ""
+                        "time": "1630-1720",
+                        "venue": "LT13",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "MA2",
-                        "day": "TUE",
-                        "time": "1430-1520",
-                        "venue": "LHN-TR+40",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "23484",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LT18",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "MA3",
-                        "day": "TUE",
-                        "time": "1530-1620",
-                        "venue": "LHN-TR+40",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "23485",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LT18",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "MA4",
-                        "day": "TUE",
-                        "time": "1630-1720",
-                        "venue": "LHN-TR+40",
-                        "remark": "Teaching Wk2-13"
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "N3-B3B-05",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "MA4881",
-        "title": "AIR TRAFFIC MANAGEMENT~",
+        "course_code": "MA4843",
+        "title": "MANAGEMENT OF PRODUCT DEVELOPMENT~",
         "academic_units": "3.0 AU",
         "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": {
-            "date": "27 November 2026",
-            "day": "Friday",
-            "time": "2.30 pm",
-            "duration": "2 hr"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "23487",
+                "index_number": "23362",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "MON",
-                        "time": "0830-1020",
-                        "venue": "LT13",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "0930-1020",
+                        "venue": "LT15",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
-                    {
-                        "type": "TUT",
-                        "group": "MA1",
-                        "day": "MON",
-                        "time": "1330-1420",
-                        "venue": "LHN-TR+31",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "23488",
-                "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "MON",
-                        "time": "0830-1020",
-                        "venue": "LT13",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
-                    {
-                        "type": "TUT",
-                        "group": "MA2",
-                        "day": "MON",
-                        "time": "1430-1520",
-                        "venue": "LHN-TR+31",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "23489",
-                "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "MON",
-                        "time": "0830-1020",
-                        "venue": "LT13",
-                        "remark": ""
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
-                    {
-                        "type": "TUT",
-                        "group": "MA3",
-                        "day": "MON",
-                        "time": "1530-1620",
-                        "venue": "LHN-TR+31",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "23490",
-                "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "MON",
-                        "time": "0830-1020",
-                        "venue": "LT13",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "MA4",
-                        "day": "MON",
-                        "time": "1630-1720",
-                        "venue": "LHN-TR+31",
-                        "remark": "Teaching Wk2-13"
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "LT15",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "MA4882",
-        "title": "ADVANCED MANUFACTURING & MATERIALS PROCESSING~",
+        "course_code": "MA4845",
+        "title": "ADDITIVE MANUFACTURING IN INDUSTRY 4.0~",
         "academic_units": "3.0 AU",
         "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": {
-            "date": "1 December 2026",
-            "day": "Tuesday",
-            "time": "5.00 pm",
-            "duration": "2 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "23435",
+                "index_number": "23363",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
-                        "group": "PLE",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "LT3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA4846",
+        "title": "SUSTAINABLE DESIGN~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23364",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "LHN-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1730-1820",
+                        "venue": "LT14",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1730-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA4850",
+        "title": "SUPPLY CHAIN & LOGISTICS MANAGEMENT~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23365",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA4853",
+        "title": "MANUFACTURING SYSTEMS~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23366",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
                         "day": "MON",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1630-1820",
+                        "venue": "LT3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA4854",
+        "title": "QUALITY ASSURANCE & MANAGEMENT~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23367",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
                         "time": "1900-2150",
                         "venue": "ONLINE",
                         "remark": ""
@@ -2293,57 +2467,421 @@
         ]
     },
     {
-        "course_code": "MA4884",
-        "title": "SYSTEMS THINKING & SYSTEMS ENGINEERING~",
+        "course_code": "MA4870",
+        "title": "MECHANICS OF COMPOSITE MATERIALS~",
         "academic_units": "3.0 AU",
         "school_category": "Mechanical Engineering And Economics (DES) Year 4",
-        "exam": {
-            "date": "23 November 2026",
-            "day": "Monday",
-            "time": "5.00 pm",
-            "duration": "2 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "23436",
+                "index_number": "23368",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "WED",
-                        "time": "1330-1620",
+                        "time": "0930-1020",
                         "venue": "LT13",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "LT12",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "MA4890",
-        "title": "AUTONOMOUS DRIVING*~",
+        "course_code": "MA4871",
+        "title": "NON-DESTRUCTIVE TESTING~",
         "academic_units": "3.0 AU",
         "school_category": "Mechanical Engineering And Economics (DES) Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "23437",
+                "index_number": "23369",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "LT5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA4872",
+        "title": "AIRCRAFT RELIABILITY & MAINTAINABILITY~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23370",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1530-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1530-1820",
+                        "venue": "LT13",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA4891",
+        "title": "AI/ML TO ENGINEERING APPLICATIONS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23372",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "THU",
-                        "time": "1030-1220",
-                        "venue": "LHN-LT",
-                        "remark": ""
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "LT14",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "MA1",
+                        "day": "MON",
+                        "time": "1630-1720",
+                        "venue": "N3.2-B1-03",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA4892",
+        "title": "ENGINEERING PROJECT MANAGEMENT: PRINCIPLES & PRACTICE*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "23373",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MH1820",
+        "title": "INTRODUCTION TO PROBABILITY & STATISTICAL METHODS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering And Economics (DES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19572",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "LT8",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "0930-1020",
+                        "venue": "LHS-TR+32",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19573",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "LT8",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "LHS-TR+32",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19574",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "LT8",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "LHS-TR+32",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "WED",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19575",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "LT8",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "LHS-TR+32",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19576",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "LT8",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T5",
                         "day": "THU",
                         "time": "0930-1020",
-                        "venue": "LHN-LT",
-                        "remark": ""
+                        "venue": "LHS-TR+31",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T5",
+                        "day": "THU",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19577",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "LT8",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T6",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "LHS-TR+31",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T6",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

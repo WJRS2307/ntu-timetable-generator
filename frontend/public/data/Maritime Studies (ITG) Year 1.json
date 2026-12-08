@@ -4,15 +4,10 @@
         "title": "BUSINESS LAW*~#",
         "academic_units": "3.0 AU",
         "school_category": "Maritime Studies (ITG) Year 1",
-        "exam": {
-            "date": "26 November 2026",
-            "day": "Thursday",
-            "time": "9.00 am",
-            "duration": "2 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "00392",
+                "index_number": "00423",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -20,25 +15,41 @@
                         "day": "MON",
                         "time": "0930-1220",
                         "venue": "S4-SR15",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00393",
+                "index_number": "00424",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
                         "day": "MON",
                         "time": "0930-1220",
-                        "venue": "S3-SR8",
-                        "remark": ""
+                        "venue": "S4-SR22",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00394",
+                "index_number": "00425",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -46,38 +57,62 @@
                         "day": "MON",
                         "time": "1330-1620",
                         "venue": "S4-SR15",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00395",
+                "index_number": "00426",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "4",
                         "day": "MON",
                         "time": "1330-1620",
-                        "venue": "S3-SR8",
-                        "remark": ""
+                        "venue": "S4-SR20",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "4",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00396",
+                "index_number": "00427",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "5",
                         "day": "MON",
                         "time": "1330-1620",
-                        "venue": "ESR4",
-                        "remark": ""
+                        "venue": "ABS-SR14",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "5",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00397",
+                "index_number": "00428",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -85,12 +120,20 @@
                         "day": "TUE",
                         "time": "0930-1220",
                         "venue": "S3-SR7",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "6",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00398",
+                "index_number": "00429",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -98,12 +141,20 @@
                         "day": "TUE",
                         "time": "0930-1220",
                         "venue": "S4-SR13",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "7",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00399",
+                "index_number": "00430",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -111,12 +162,20 @@
                         "day": "TUE",
                         "time": "1330-1620",
                         "venue": "S3-SR7",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "8",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00400",
+                "index_number": "00431",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -124,381 +183,246 @@
                         "day": "TUE",
                         "time": "1330-1620",
                         "venue": "S4-SR17",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "9",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00401",
+                "index_number": "00432",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "10",
                         "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "ABS-SR14",
-                        "remark": ""
+                        "time": "0930-1220",
+                        "venue": "S3-SR8",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "10",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00402",
+                "index_number": "00433",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "11",
                         "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "S3-SR2",
-                        "remark": ""
+                        "time": "0930-1220",
+                        "venue": "S3-SR10",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "11",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00403",
+                "index_number": "00434",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "12",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "ESR4",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ABS-SR8",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "12",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00404",
+                "index_number": "00435",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "13",
-                        "day": "FRI",
-                        "time": "1330-1620",
-                        "venue": "S3-SR1",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "S3-SR2",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "13",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00405",
+                "index_number": "00436",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "14",
-                        "day": "THU",
-                        "time": "1330-1620",
-                        "venue": "S3-SR5",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "S3-SR1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "14",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00406",
+                "index_number": "00437",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "15",
-                        "day": "WED",
+                        "day": "THU",
                         "time": "0930-1220",
-                        "venue": "ABS-SR5",
-                        "remark": ""
+                        "venue": "S3-SR1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "15",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00407",
+                "index_number": "00438",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "16",
-                        "day": "FRI",
+                        "day": "THU",
                         "time": "0930-1220",
-                        "venue": "ABS-SR10",
-                        "remark": ""
+                        "venue": "S4-SR19",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "16",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00408",
+                "index_number": "00439",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "17",
-                        "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "S4-SR9",
-                        "remark": ""
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "S3-SR5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "17",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00409",
+                "index_number": "00440",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "18",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "ABS-SR11",
-                        "remark": ""
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "S4-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "18",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00410",
+                "index_number": "00441",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "19",
                         "day": "FRI",
-                        "time": "1330-1620",
-                        "venue": "S4-SR9",
-                        "remark": ""
+                        "time": "0930-1220",
+                        "venue": "ABS-SR10",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "19",
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00411",
+                "index_number": "00442",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "20",
-                        "day": "MON",
+                        "day": "FRI",
                         "time": "1330-1620",
-                        "venue": "ITL-SA2",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BU5101",
-        "title": "ACCOUNTING: A USER PERSPECTIVE*~#",
-        "academic_units": "3.0 AU",
-        "school_category": "Maritime Studies (ITG) Year 1",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "01180",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "1",
-                        "day": "SAT",
-                        "time": "0930-1220",
-                        "venue": "LT19A",
-                        "remark": "Teaching Wk7"
+                        "venue": "ABS-SR12",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "SEM",
-                        "group": "1",
-                        "day": "TUE",
-                        "time": "1130-1420",
-                        "venue": "FTR2",
-                        "remark": "Teaching Wk8,13"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "1",
-                        "day": "TUE",
-                        "time": "1130-1420",
-                        "venue": "ITL-SA3",
-                        "remark": "Teaching Wk8,13"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "1",
-                        "day": "TUE",
-                        "time": "1130-1420",
-                        "venue": "ABS-SR10",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "01181",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "1",
-                        "day": "SAT",
-                        "time": "0930-1220",
-                        "venue": "LT19A",
-                        "remark": "Teaching Wk7"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "2",
-                        "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "FTR2",
-                        "remark": "Teaching Wk8,13"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "2",
-                        "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "ITL-SA3",
-                        "remark": "Teaching Wk8,13"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "2",
-                        "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "ABS-SR10",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "01182",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "1",
-                        "day": "SAT",
-                        "time": "0930-1220",
-                        "venue": "LT19A",
-                        "remark": "Teaching Wk7"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "3",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "ITL-SA3",
-                        "remark": "Teaching Wk8,13"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "3",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "ITL-SA2",
-                        "remark": "Teaching Wk8,13"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "3",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "S4-SR23",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "01183",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "1",
-                        "day": "SAT",
-                        "time": "0930-1220",
-                        "venue": "LT19A",
-                        "remark": "Teaching Wk7"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "4",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "ITL-SA3",
-                        "remark": "Teaching Wk8,13"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "4",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "ITL-SA2",
-                        "remark": "Teaching Wk8,13"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "4",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "ABS-SR10",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "01184",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "1",
-                        "day": "SAT",
-                        "time": "0930-1220",
-                        "venue": "LT19A",
-                        "remark": "Teaching Wk7"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "5",
+                        "group": "20",
                         "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "ITL-SA1",
-                        "remark": "Teaching Wk8,13"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "5",
-                        "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "ITL-SA3",
-                        "remark": "Teaching Wk8,13"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "5",
-                        "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "S4-SR21",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "01185",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "1",
-                        "day": "SAT",
-                        "time": "0930-1220",
-                        "venue": "LT19A",
-                        "remark": "Teaching Wk7"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "6",
-                        "day": "FRI",
-                        "time": "1230-1520",
-                        "venue": "ITL-SA1",
-                        "remark": "Teaching Wk8,13"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "6",
-                        "day": "FRI",
-                        "time": "1230-1520",
-                        "venue": "ITL-SA3",
-                        "remark": "Teaching Wk8,13"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "6",
-                        "day": "FRI",
-                        "time": "1230-1520",
-                        "venue": "S4-SR21",
-                        "remark": ""
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -512,254 +436,200 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00836",
+                "index_number": "00985",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "1",
                         "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LT27",
-                        "remark": ""
+                        "time": "0930-1120",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "1",
-                        "day": "TUE",
-                        "time": "1430-1620",
-                        "venue": "TR+96",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "S4-SR21",
                         "remark": "Teaching Wk3,5,7,9,11,13"
                     }
                 ]
             },
             {
-                "index_number": "00837",
+                "index_number": "00986",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "1",
                         "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LT27",
-                        "remark": ""
+                        "time": "0930-1120",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "2",
-                        "day": "TUE",
-                        "time": "1430-1620",
-                        "venue": "TR+96",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "2",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "S4-SR21",
+                        "remark": "Teaching Wk2,4,6,8,12"
                     }
                 ]
             },
             {
-                "index_number": "00838",
+                "index_number": "00987",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "1",
                         "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LT27",
-                        "remark": ""
+                        "time": "0930-1120",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "3",
-                        "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "TR+96",
+                        "day": "WED",
+                        "time": "0830-1020",
+                        "venue": "S4-SR20",
                         "remark": "Teaching Wk3,5,7,9,11,13"
                     }
                 ]
             },
             {
-                "index_number": "00839",
+                "index_number": "00988",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "1",
                         "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LT27",
-                        "remark": ""
+                        "time": "0930-1120",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "4",
-                        "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "TR+96",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "day": "WED",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "4",
+                        "day": "WED",
+                        "time": "0830-1020",
+                        "venue": "S4-SR20",
+                        "remark": "Teaching Wk2,4,6,8,12"
                     }
                 ]
             },
             {
-                "index_number": "00840",
+                "index_number": "00989",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "1",
                         "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LT27",
-                        "remark": ""
+                        "time": "0930-1120",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "5",
-                        "day": "WED",
+                        "day": "THU",
                         "time": "0930-1120",
-                        "venue": "LHS-TR+42",
+                        "venue": "S4-SR18",
                         "remark": "Teaching Wk3,5,7,9,11,13"
                     }
                 ]
             },
             {
-                "index_number": "00841",
+                "index_number": "00990",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "1",
                         "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LT27",
-                        "remark": ""
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "6",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LHS-TR+42",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "00842",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "1",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LT27",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "7",
-                        "day": "WED",
-                        "time": "1330-1520",
-                        "venue": "ABS-SR5",
-                        "remark": "Teaching Wk3,5,7,9,11,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "00843",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "1",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LT27",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "8",
-                        "day": "WED",
-                        "time": "1330-1520",
-                        "venue": "ABS-SR5",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "00844",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "1",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LT27",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "9",
                         "day": "THU",
                         "time": "0930-1120",
-                        "venue": "S3-SR1",
-                        "remark": "Teaching Wk3,5,7,9,11,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "00845",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "1",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LT27",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "10",
+                        "group": "6",
                         "day": "THU",
                         "time": "0930-1120",
-                        "venue": "S3-SR1",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "00846",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "1",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LT27",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "11",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "ABS-SR10",
-                        "remark": "Teaching Wk3,5,7,9,11,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "00847",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "1",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LT27",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "12",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "ABS-SR10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "venue": "S4-SR18",
+                        "remark": "Teaching Wk2,4,6,8,12"
                     }
                 ]
             }
@@ -778,372 +648,298 @@
         },
         "indexes": [
             {
-                "index_number": "19601",
+                "index_number": "19566",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
                         "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "LT2A",
-                        "remark": ""
+                        "time": "0830-1020",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T1",
-                        "day": "WED",
-                        "time": "1130-1220",
-                        "venue": "LHS-TR+46",
-                        "remark": ""
+                        "group": "HSS1",
+                        "day": "TUE",
+                        "time": "0930-1020",
+                        "venue": "LHS-TR+55",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "HSS1",
+                        "day": "TUE",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "19602",
+                "index_number": "19567",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
                         "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "LT2A",
-                        "remark": ""
+                        "time": "0830-1020",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T2",
+                        "group": "HSS2",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "TR+80",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "HSS2",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19568",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0830-1020",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "HSS3",
+                        "day": "THU",
+                        "time": "0930-1020",
+                        "venue": "TR+111",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "HSS3",
+                        "day": "THU",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19569",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0830-1020",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "HSS4",
+                        "day": "THU",
+                        "time": "1430-1520",
+                        "venue": "TR+111",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "HSS4",
+                        "day": "THU",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "62201",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC2",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC2",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MS1",
+                        "day": "WED",
+                        "time": "0830-0920",
+                        "venue": "TR+36",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MS1",
+                        "day": "WED",
+                        "time": "0830-0920",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "62202",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC2",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC2",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MS2",
+                        "day": "WED",
+                        "time": "0830-0920",
+                        "venue": "TR+30",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MS2",
+                        "day": "WED",
+                        "time": "0830-0920",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "62203",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC2",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC2",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MS3",
                         "day": "WED",
                         "time": "1230-1320",
-                        "venue": "LHS-TR+46",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19603",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "LT2A",
-                        "remark": ""
+                        "venue": "TRX43",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "T3",
+                        "group": "MS3",
                         "day": "WED",
-                        "time": "1330-1420",
-                        "venue": "LHS-TR+46",
-                        "remark": ""
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "19604",
+                "index_number": "62204",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
-                        "group": "LEC1",
+                        "group": "LEC2",
                         "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "LT2A",
-                        "remark": ""
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC2",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "T4",
+                        "group": "MS4",
                         "day": "WED",
-                        "time": "1430-1520",
-                        "venue": "LHS-TR+46",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "19605",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "LT2A",
-                        "remark": ""
+                        "time": "1230-1320",
+                        "venue": "TR+35",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "T5",
+                        "group": "MS4",
                         "day": "WED",
-                        "time": "1530-1620",
-                        "venue": "LHS-TR+46",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HW0208",
-        "title": "ACADEMIC COMMUNICATION IN THE SOCIAL SCIENCES",
-        "academic_units": "2.0 AU",
-        "school_category": "Maritime Studies (ITG) Year 1",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "20021",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS1",
-                        "day": "MON",
-                        "time": "0930-1120",
-                        "venue": "LHS-TR+34",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20022",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS2",
-                        "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "LHS-TR+34",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20023",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS3",
-                        "day": "MON",
-                        "time": "1330-1520",
-                        "venue": "LHS-TR+34",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20024",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS4",
-                        "day": "TUE",
-                        "time": "0930-1120",
-                        "venue": "LHS-TR+43",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20025",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS5",
-                        "day": "TUE",
-                        "time": "1130-1320",
-                        "venue": "LHS-TR+43",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20026",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS6",
-                        "day": "TUE",
-                        "time": "1330-1520",
-                        "venue": "LHS-TR+43",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20027",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS7",
-                        "day": "TUE",
-                        "time": "1530-1720",
-                        "venue": "LHS-TR+43",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20028",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS8",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LHS-TR+50",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20029",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS9",
-                        "day": "WED",
-                        "time": "1130-1320",
-                        "venue": "LHS-TR+50",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20030",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS10",
-                        "day": "WED",
-                        "time": "1330-1520",
-                        "venue": "LHS-TR+50",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20031",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS11",
-                        "day": "WED",
-                        "time": "1530-1720",
-                        "venue": "LHS-TR+50",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20032",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS12",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "LHS-TR+50",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20033",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS13",
-                        "day": "THU",
-                        "time": "1130-1320",
-                        "venue": "LHS-TR+50",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20034",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS14",
-                        "day": "THU",
-                        "time": "1330-1520",
-                        "venue": "LHS-TR+50",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20035",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS15",
-                        "day": "THU",
-                        "time": "1530-1720",
-                        "venue": "LHS-TR+50",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20036",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS16",
-                        "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "LHS-TR+34",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20037",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS17",
-                        "day": "FRI",
-                        "time": "1130-1320",
-                        "venue": "LHS-TR+34",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20038",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "SSS18",
-                        "day": "FRI",
-                        "time": "1330-1520",
-                        "venue": "LHS-TR+34",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HY0001",
-        "title": "ETHICS & MORAL REASONING",
-        "academic_units": "1.0 AU",
-        "school_category": "Maritime Studies (ITG) Year 1",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "17991",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "SAT",
-                        "time": "1130-1220",
-                        "venue": "",
-                        "remark": ""
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -1162,8 +958,8 @@
                     {
                         "type": "SEM",
                         "group": "S1",
-                        "day": "WED",
-                        "time": "1430-1620",
+                        "day": "FRI",
+                        "time": "1130-1320",
                         "venue": "LHN-TR+33",
                         "remark": ""
                     }
@@ -1175,8 +971,8 @@
                     {
                         "type": "SEM",
                         "group": "S2",
-                        "day": "WED",
-                        "time": "1630-1820",
+                        "day": "FRI",
+                        "time": "1430-1620",
                         "venue": "LHN-TR+33",
                         "remark": ""
                     }
@@ -1190,19 +986,6 @@
                         "group": "S3",
                         "day": "TUE",
                         "time": "1430-1620",
-                        "venue": "LHN-TR+50",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "22133",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "S4",
-                        "day": "TUE",
-                        "time": "1730-1920",
                         "venue": "LHN-TR+50",
                         "remark": ""
                     }

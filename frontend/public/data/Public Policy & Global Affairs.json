@@ -1,196 +1,5 @@
 [
     {
-        "course_code": "HA1001",
-        "title": "INTRODUCTION TO INTERNATIONAL RELATIONS & FOREIGN POLICY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Public Policy & Global Affairs",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "20101",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LT25",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "WED",
-                        "time": "1230-1320",
-                        "venue": "LHS-TR+32",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20102",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LT25",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "WED",
-                        "time": "1330-1420",
-                        "venue": "LHS-TR+32",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20103",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LT25",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "WED",
-                        "time": "1430-1520",
-                        "venue": "LHS-TR+32",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20104",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LT25",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T4",
-                        "day": "WED",
-                        "time": "1530-1620",
-                        "venue": "LHS-TR+32",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HA1002",
-        "title": "INTRODUCTION TO POLITICAL THEORY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Public Policy & Global Affairs",
-        "exam": {
-            "date": "28 November 2026",
-            "day": "Saturday",
-            "time": "9.00 am",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "20111",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "1130-1320",
-                        "venue": "LT25",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "THU",
-                        "time": "1330-1420",
-                        "venue": "HSS-TR+5",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20112",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "1130-1320",
-                        "venue": "LT25",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "THU",
-                        "time": "1430-1520",
-                        "venue": "HSS-TR+5",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20113",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "1130-1320",
-                        "venue": "LT25",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "THU",
-                        "time": "1530-1620",
-                        "venue": "HSS-TR+5",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "20114",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "1130-1320",
-                        "venue": "LT25",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T4",
-                        "day": "THU",
-                        "time": "1630-1720",
-                        "venue": "HSS-TR+5",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
         "course_code": "HA1003",
         "title": "INTRODUCTION TO PUBLIC ADMINISTRATION & POLICY*~",
         "academic_units": "3.0 AU",
@@ -203,184 +12,307 @@
         },
         "indexes": [
             {
-                "index_number": "20115",
+                "index_number": "20101",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "LT25",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "0930-1120",
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "MON",
+                        "day": "WED",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
                         "time": "1330-1420",
                         "venue": "LHS-TR+48",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "20116",
+                "index_number": "20102",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "LT25",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "0930-1120",
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T2",
-                        "day": "MON",
+                        "day": "WED",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "WED",
                         "time": "1430-1520",
                         "venue": "LHS-TR+48",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "20117",
+                "index_number": "20103",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "LT25",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "0930-1120",
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "T3",
-                        "day": "MON",
+                        "day": "WED",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "WED",
                         "time": "1530-1620",
                         "venue": "LHS-TR+48",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "20118",
+                "index_number": "20104",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "LT25",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "0930-1120",
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "T4",
-                        "day": "MON",
+                        "day": "WED",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "WED",
                         "time": "1630-1720",
                         "venue": "LHS-TR+48",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HA1012",
-        "title": "FUNDAMENTALS OF POLITICS*~",
+        "course_code": "HA1011",
+        "title": "POLITICS OF SINGAPORE*~",
         "academic_units": "3.0 AU",
         "school_category": "Public Policy & Global Affairs",
-        "exam": {
-            "date": "27 November 2026",
-            "day": "Friday",
-            "time": "9.00 am",
-            "duration": "2 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "20121",
+                "index_number": "20105",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "TUE",
-                        "time": "1130-1320",
-                        "venue": "LT25",
-                        "remark": ""
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1330-1420",
-                        "venue": "LHS-TR+48",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "1330-1420",
+                        "venue": "LHS-TR+43",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "20122",
+                "index_number": "20106",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "TUE",
-                        "time": "1130-1320",
-                        "venue": "LT25",
-                        "remark": ""
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T2",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1430-1520",
-                        "venue": "LHS-TR+48",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1430-1520",
+                        "venue": "LHS-TR+43",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "20123",
+                "index_number": "20107",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "TUE",
-                        "time": "1130-1320",
-                        "venue": "LT25",
-                        "remark": ""
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T3",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1530-1620",
-                        "venue": "LHS-TR+48",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "THU",
+                        "time": "1530-1620",
+                        "venue": "LHS-TR+43",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "20124",
+                "index_number": "20108",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "TUE",
-                        "time": "1130-1320",
-                        "venue": "LT25",
-                        "remark": ""
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T4",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1630-1720",
-                        "venue": "LHS-TR+48",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "LHS-TR+43",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -399,359 +331,385 @@
         },
         "indexes": [
             {
-                "index_number": "20130",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LHN-TR+40",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "WED",
-                        "time": "1130-1220",
-                        "venue": "LHN-TR+40",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HA2004",
-        "title": "THEORIES IN INTERNATIONAL RELATIONS*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Public Policy & Global Affairs",
-        "exam": {
-            "date": "27 November 2026",
-            "day": "Friday",
-            "time": "2.30 pm",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "20131",
+                "index_number": "20109",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
                         "day": "TUE",
                         "time": "1330-1520",
-                        "venue": "LHS-TR+31",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "TUE",
-                        "time": "1530-1620",
-                        "venue": "LHS-TR+31",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HA2014",
-        "title": "PUBLIC ORGANIZATION THEORY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Public Policy & Global Affairs",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "20132",
-                "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
                         "day": "TUE",
-                        "time": "0930-1120",
-                        "venue": "LHS-TR+28",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "TUE",
-                        "time": "1130-1220",
-                        "venue": "LHS-TR+28",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HA2023",
-        "title": "RESEARCH METHODOLOGY IN SOCIAL SCIENCES*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Public Policy & Global Affairs",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "20133",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "MON",
                         "time": "1330-1520",
-                        "venue": "LHS-TR+56",
-                        "remark": ""
+                        "venue": "LHS-TR+52",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "MON",
+                        "day": "TUE",
                         "time": "1530-1620",
-                        "venue": "LHS-TR+56",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HA2028",
-        "title": "ETHICS IN PUBLIC POLICY MAKING & IMPLEMENTATION*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Public Policy & Global Affairs",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "20134",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "MON",
-                        "time": "0930-1120",
-                        "venue": "LHS-TR+41",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "MON",
-                        "time": "1130-1220",
-                        "venue": "LHS-TR+41",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1530-1620",
+                        "venue": "LHS-TR+52",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HA2029",
-        "title": "LEFT, RIGHT, & CENTER*~",
+        "course_code": "HA2017",
+        "title": "FOREIGN POLICY ANALYSIS*~",
         "academic_units": "3.0 AU",
         "school_category": "Public Policy & Global Affairs",
         "exam": null,
         "indexes": [
             {
-                "index_number": "20135",
+                "index_number": "20110",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "WED",
-                        "time": "1330-1620",
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "0930-1220",
                         "venue": "LHS-TR+48",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HA3014",
-        "title": "SINGAPORE'S FOREIGN POLICY*~",
+        "course_code": "HA3020",
+        "title": "JUSTICE*~",
         "academic_units": "3.0 AU",
         "school_category": "Public Policy & Global Affairs",
         "exam": null,
         "indexes": [
             {
-                "index_number": "20136",
+                "index_number": "20111",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "LHS-TR+31",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HA3024",
+        "title": "CHINA'S RE-EMERGENCE IN WORLD POLITICS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Public Policy & Global Affairs",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "20112",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "LHS-TR+31",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HA3030",
+        "title": "INNOVATION MANAGEMENT & POLICY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Public Policy & Global Affairs",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "20113",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "LHS-TR+35",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HA3033",
+        "title": "QUALITATIVE RESEARCH METHODS FOR PUBLIC AFFAIRS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Public Policy & Global Affairs",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "20114",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "TR+112",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HA3038",
+        "title": "CIVIL-MILITARY RELATIONS IN SOUTHEAST ASIA*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Public Policy & Global Affairs",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "20115",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "LHS-TR+42",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "LHS-TR+42",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HA3039",
+        "title": "DEMOCRACY, POPULISM, & POLITICAL EXTREMISM*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Public Policy & Global Affairs",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "20116",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "1330-1620",
+                        "venue": "LHS-TR+28",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HA3080",
+        "title": "SPECIAL TOPICS IN PUBLIC POLICY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Public Policy & Global Affairs",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "20117",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "WED",
                         "time": "1330-1620",
-                        "venue": "LHS-TR+44",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "TR+77",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HA3022",
-        "title": "THE ORIGINS OF MODERN POLITICAL THOUGHT*~",
+        "course_code": "HA3091",
+        "title": "CROSS-STRAIT RELATIONS*~",
         "academic_units": "3.0 AU",
         "school_category": "Public Policy & Global Affairs",
         "exam": null,
         "indexes": [
             {
-                "index_number": "20137",
+                "index_number": "20118",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "FRI",
-                        "time": "1330-1620",
-                        "venue": "LHS-TR+48",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HA3090",
-        "title": "SPECIAL TOPICS IN GLOBAL AFFAIRS*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Public Policy & Global Affairs",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "20138",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "SEM1",
-                        "day": "THU",
-                        "time": "1330-1620",
-                        "venue": "LHS-TR+51",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HA3093",
-        "title": "NON-WESTERN & GLOBAL INTERNATIONAL RELATIONS THEORIES*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Public Policy & Global Affairs",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "20139",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "SEM1",
-                        "day": "THU",
                         "time": "0930-1220",
-                        "venue": "LHS-TR+48",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HA3094",
-        "title": "INTERNATIONAL RELATIONS OF NORTHEAST ASIA*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Public Policy & Global Affairs",
-        "exam": {
-            "date": "25 November 2026",
-            "day": "Wednesday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "20140",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "1330-1520",
-                        "venue": "LHS-TR+48",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "THU",
-                        "time": "1530-1620",
-                        "venue": "LHS-TR+48",
-                        "remark": ""
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "LHS-TR+55",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HA4001",
-        "title": "ASEAN IN THE 21ST CENTURY*~",
+        "course_code": "HA4011",
+        "title": "PUBLIC ADMINISTRATION: PAST, PRESENT, & FUTURE*~",
         "academic_units": "4.0 AU",
         "school_category": "Public Policy & Global Affairs",
         "exam": null,
         "indexes": [
             {
-                "index_number": "20141",
+                "index_number": "20119",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "WED",
                         "time": "0930-1220",
-                        "venue": "LHS-TR+48",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "LHS-TR+43",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HA4019",
-        "title": "METHODS IN POLITICAL THEORY*~",
+        "course_code": "HA4017",
+        "title": "ECONOMIC ISSUES FOR PUBLIC DECISION MAKING*~",
         "academic_units": "4.0 AU",
         "school_category": "Public Policy & Global Affairs",
         "exam": null,
         "indexes": [
             {
-                "index_number": "20142",
+                "index_number": "20120",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "MON",
                         "time": "1330-1620",
-                        "venue": "LHS-TR+41",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HA4021",
-        "title": "COMPARATIVE POLITICS IN ASIA*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Public Policy & Global Affairs",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "20143",
-                "lessons": [
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "TR+79",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "LHS-TR+28",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -765,59 +723,83 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "20144",
+                "index_number": "20121",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "LHS-TR+51",
-                        "remark": ""
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1330-1620",
+                        "venue": "LHS-TR+29",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HA4044",
-        "title": "POLICY VALUES & DEBATES*~",
+        "course_code": "HA4030",
+        "title": "INTERSTATE CONFLICT*~",
         "academic_units": "4.0 AU",
         "school_category": "Public Policy & Global Affairs",
         "exam": null,
         "indexes": [
             {
-                "index_number": "20145",
+                "index_number": "20123",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "TR120",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HA4066",
+        "title": "WAR IN FILM*~",
+        "academic_units": "4.0 AU",
+        "school_category": "Public Policy & Global Affairs",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "20124",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "LHN-TR+31",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HA4046",
-        "title": "CULTURE, ARTS & POLITICS*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Public Policy & Global Affairs",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "20146",
-                "lessons": [
+                        "time": "0830-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "LHS-TR+43",
-                        "remark": ""
+                        "day": "THU",
+                        "time": "0830-1120",
+                        "venue": "TR121",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -831,37 +813,23 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "20147",
+                "index_number": "20125",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "FRI",
-                        "time": "1430-1720",
-                        "venue": "LHS-TR+44",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HA4068",
-        "title": "POLITICS IN THAILAND*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Public Policy & Global Affairs",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "20148",
-                "lessons": [
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "LHN-TR+31",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "LHS-TR+50",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }

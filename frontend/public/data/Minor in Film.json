@@ -7,36 +7,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "06036",
+                "index_number": "06038",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
-                        "time": "1630-1920",
-                        "venue": "MEDIA CO-L",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "CS2191",
-        "title": "SINGAPORE CINEMA*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Film",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "06058",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "1030-1320",
-                        "venue": "SCI-SR2",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "CS-TR+9",
                         "remark": ""
                     }
                 ]
@@ -51,13 +29,13 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "06102",
+                "index_number": "06052",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "MON",
-                        "time": "1030-1320",
+                        "time": "1430-1720",
                         "venue": "LRG TV STU",
                         "remark": ""
                     }
@@ -73,14 +51,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "06103",
+                "index_number": "06060",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "CS-TR+8",
+                        "time": "1030-1320",
+                        "venue": "CS-TR+7",
                         "remark": ""
                     }
                 ]
@@ -88,38 +66,30 @@
         ]
     },
     {
-        "course_code": "CS4026",
-        "title": "DOCUMENTARY PRODUCTION: CONCEPTS & APPLICATIONS*~",
+        "course_code": "CS4054",
+        "title": "ASIAN CINEMA*~",
         "academic_units": "4.0 AU",
         "school_category": "Minor in Film",
         "exam": null,
         "indexes": [
             {
-                "index_number": "06068",
+                "index_number": "06066",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "CS-TR+9",
+                        "day": "FRI",
+                        "time": "1230-1620",
+                        "venue": "LF-LT",
                         "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "THU",
-                        "time": "1630-1820",
-                        "venue": "CS-TR+9",
-                        "remark": "Teaching Wk2-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "CS4027",
-        "title": "NARRATIVE FILM & TV:CONCEPTS & APPLICATIONS*~",
+        "course_code": "CS4198",
+        "title": "POPULAR ANIMATION IN A GLOBAL CONTEXT*~",
         "academic_units": "4.0 AU",
         "school_category": "Minor in Film",
         "exam": null,
@@ -128,85 +98,40 @@
                 "index_number": "06069",
                 "lessons": [
                     {
-                        "type": "SEM",
-                        "group": "S1",
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
                         "day": "TUE",
-                        "time": "0930-1320",
-                        "venue": "LRG TV STU",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "CS4053",
-        "title": "POPULAR CINEMA*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Minor in Film",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "06077",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "1030-1320",
-                        "venue": "LF-LT",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "CS4068",
-        "title": "ISSUES IN CINEMA STUDIES*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Minor in Film",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "06081",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1030-1320",
-                        "venue": "SCI-SR2",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "CS4197",
-        "title": "WAR & CINEMA*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Minor in Film",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "06090",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "0930-1220",
+                        "time": "1130-1420",
                         "venue": "LF-LT",
                         "remark": ""
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "WED",
-                        "time": "1430-1550",
-                        "venue": "MEDIA C-L",
+                        "day": "TUE",
+                        "time": "1530-1620",
+                        "venue": "CS-TR+7",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "06070",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1130-1420",
+                        "venue": "LF-LT",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "CS-TR+7",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -214,20 +139,42 @@
         ]
     },
     {
-        "course_code": "CS4260",
-        "title": "FILM FESTIVALS: HISTORY & THEORY*~",
+        "course_code": "CS4265",
+        "title": "GLOBAL FILM CULTURES: HOLLYWOOD & THE WEST*~",
         "academic_units": "4.0 AU",
         "school_category": "Minor in Film",
         "exam": null,
         "indexes": [
             {
-                "index_number": "06091",
+                "index_number": "06072",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "WED",
-                        "time": "1330-1620",
+                        "time": "1430-1820",
+                        "venue": "LF-LT",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CS4312",
+        "title": "WOMEN IN FILM & TV INDUSTRIES*~",
+        "academic_units": "4.0 AU",
+        "school_category": "Minor in Film",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "06076",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1430-1720",
                         "venue": "CS-TR+9",
                         "remark": ""
                     }
@@ -236,56 +183,34 @@
         ]
     },
     {
-        "course_code": "CS4272",
-        "title": "FILMMAKING FOR THE COMMERCIAL WORLD*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Minor in Film",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "06100",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1720",
-                        "venue": "LRG TV STU",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DF2000",
-        "title": "DIGITAL FILM PRODUCTION I*~",
+        "course_code": "DF2001",
+        "title": "FILM EDITING*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Film",
         "exam": null,
         "indexes": [
             {
-                "index_number": "64017",
+                "index_number": "64015",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "ART-01-19",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ART-01-12",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "64018",
+                "index_number": "64016",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G02",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "ART-01-19",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "ART-01-12",
                         "remark": ""
                     }
                 ]
@@ -300,128 +225,58 @@
         "exam": null,
         "indexes": [
             {
+                "index_number": "64017",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ART-01-19",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DF2009",
+        "title": "HISTORY OF WORLD CINEMA*~#",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Film",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "64018",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ART-02-15",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DF2011",
+        "title": "SOUND FOR FILM*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Film",
+        "exam": null,
+        "indexes": [
+            {
                 "index_number": "64019",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "MON",
+                        "day": "FRI",
                         "time": "0930-1220",
-                        "venue": "ART-01-19",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DF2005",
-        "title": "WRITING FOR FILM*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Film",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "64020",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "ART-B1-14",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "64021",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G02",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "ART-01-08",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DF3010",
-        "title": "EXPERIMENTAL FILM PRODUCTION*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Film",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "64023",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "MON",
-                        "time": "1330-1620",
                         "venue": "ART-01-12",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DF3012",
-        "title": "FILM DIRECTING*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Film",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "64024",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "ART-01-19",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "64025",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G02",
-                        "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "ART-01-19",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DF3013",
-        "title": "SUSTAINABLE PRODUCING FOR FILM & MEDIA*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Film",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "64026",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "THU",
-                        "time": "1330-1620",
-                        "venue": "ART-02-23A",
                         "remark": ""
                     }
                 ]
@@ -436,14 +291,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64027",
+                "index_number": "64025",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
                         "day": "WED",
                         "time": "0930-1220",
-                        "venue": "ART-B1-14",
+                        "venue": "ART-B1-13",
                         "remark": ""
                     }
                 ]
@@ -451,95 +306,90 @@
         ]
     },
     {
-        "course_code": "DT2007",
-        "title": "HISTORY & CULTURE OF ANIMATION, VFX & GAME*~",
+        "course_code": "HL3003",
+        "title": "FILM & LITERATURE*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Film",
         "exam": null,
         "indexes": [
             {
-                "index_number": "64051",
+                "index_number": "17237",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "ART-B1-03",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "FL5001",
-        "title": "INTRODUCTION TO FILM STUDIES*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Film",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "06098",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "LF-LT",
-                        "remark": ""
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
-                        "type": "TUT",
-                        "group": "T1",
+                        "type": "SEM",
+                        "group": "SEM1",
                         "day": "THU",
-                        "time": "1130-1250",
-                        "venue": "MEDIA C-L",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "06099",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "LF-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "THU",
-                        "time": "1430-1550",
-                        "venue": "MEDIA C-L",
-                        "remark": "Teaching Wk2-13"
+                        "time": "1030-1320",
+                        "venue": "HSSSEMRM6",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HL3001",
-        "title": "FILM THEORY*~",
-        "academic_units": "3.0 AU",
+        "course_code": "HL4014",
+        "title": "ADVANCED STUDIES IN FILM*~",
+        "academic_units": "4.0 AU",
         "school_category": "Minor in Film",
         "exam": null,
         "indexes": [
             {
-                "index_number": "17240",
+                "index_number": "17244",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "MON",
                         "time": "1030-1320",
-                        "venue": "HSSSEMRM4",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "1030-1320",
+                        "venue": "LHS-TR+47",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HZ5205",
+        "title": "CREATIVE WRITING:SCREENWRITING*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Film",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "17258",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "HSSSEMRM6",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

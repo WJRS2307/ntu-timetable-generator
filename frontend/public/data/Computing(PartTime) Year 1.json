@@ -1,20 +1,20 @@
 [
     {
-        "course_code": "CT2001",
-        "title": "DATA STRUCTURES & ALGORITHMS",
+        "course_code": "CT2005",
+        "title": "PRINCIPLES OF OPERATING SYSTEMS",
         "academic_units": "3.0 AU",
         "school_category": "Computing(PartTime) Year 1",
         "exam": null,
         "indexes": [
             {
-                "index_number": "14540",
+                "index_number": "14546",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "COMP1",
+                        "group": "COMP2",
                         "day": "SAT",
-                        "time": "0930-1150",
-                        "venue": "HWLAB 1",
+                        "time": "1230-1620",
+                        "venue": "",
                         "remark": "Teaching Wk1-7"
                     }
                 ]
@@ -22,43 +22,43 @@
         ]
     },
     {
-        "course_code": "CT2002",
-        "title": "INTRODUCTION TO COMPUTER ARCHITECTURE & NETWORKS",
+        "course_code": "CT2006",
+        "title": "ALGORITHM DESIGN & ANALYSIS",
         "academic_units": "3.0 AU",
         "school_category": "Computing(PartTime) Year 1",
         "exam": null,
         "indexes": [
             {
-                "index_number": "14541",
+                "index_number": "14548",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "COMP1",
+                        "group": "COMP2",
                         "day": "SAT",
-                        "time": "1330-1550",
-                        "venue": "HWLAB 1",
-                        "remark": "Teaching Wk1-7"
+                        "time": "1330-1620",
+                        "venue": "",
+                        "remark": "Teaching Wk8-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "CT2003",
-        "title": "OBJECT ORIENTED DESIGN & PROGRAMMING",
+        "course_code": "CT2007",
+        "title": "INTRODUCTION TO DATABASES",
         "academic_units": "3.0 AU",
         "school_category": "Computing(PartTime) Year 1",
         "exam": null,
         "indexes": [
             {
-                "index_number": "14542",
+                "index_number": "14547",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "COMP1",
+                        "group": "COMP2",
                         "day": "SAT",
                         "time": "0930-1150",
-                        "venue": "SWLAB 2",
+                        "venue": "",
                         "remark": "Teaching Wk8-13"
                     }
                 ]
@@ -66,44 +66,22 @@
         ]
     },
     {
-        "course_code": "CT2004",
-        "title": "SOFTWARE ENGINEERING",
+        "course_code": "CT2008",
+        "title": "INTRODUCTION TO COMPUTER SECURITY",
         "academic_units": "3.0 AU",
         "school_category": "Computing(PartTime) Year 1",
         "exam": null,
         "indexes": [
             {
-                "index_number": "14543",
+                "index_number": "14545",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "COMP1",
+                        "group": "COMP2",
                         "day": "SAT",
-                        "time": "1330-1550",
-                        "venue": "SWLAB 2",
-                        "remark": "Teaching Wk8-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HW0001",
-        "title": "INTRODUCTION TO ACADEMIC COMMUNICATION",
-        "academic_units": ".0 AU",
-        "school_category": "Computing(PartTime) Year 1",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "14560",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "THU",
-                        "time": "1900-2050",
-                        "venue": "ONLINE",
-                        "remark": "Teaching Wk3-13"
+                        "time": "0930-1150",
+                        "venue": "TR+8",
+                        "remark": "Teaching Wk1-7"
                     }
                 ]
             }

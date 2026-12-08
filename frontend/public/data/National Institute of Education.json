@@ -7,13 +7,13 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39602",
+                "index_number": "39600",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "THU",
-                        "time": "1130-1420",
+                        "time": "1430-1720",
                         "venue": "NIE7-02-07",
                         "remark": ""
                     }
@@ -29,15 +29,15 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39600",
+                "index_number": "39601",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "MON",
-                        "time": "1430-1720",
+                        "time": "0930-1220",
                         "venue": "NIE3-B2-01",
-                        "remark": "Teaching Wk2-12"
+                        "remark": ""
                     }
                 ]
             }
@@ -51,15 +51,15 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39601",
+                "index_number": "39602",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "MON",
-                        "time": "1130-1420",
+                        "time": "1330-1620",
                         "venue": "NIE3-B2-01",
-                        "remark": "Teaching Wk2-12"
+                        "remark": ""
                     }
                 ]
             }
@@ -73,12 +73,12 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39613",
+                "index_number": "39603",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "TUE",
+                        "day": "FRI",
                         "time": "1430-1720",
                         "venue": "NIE3-B2-01",
                         "remark": ""
@@ -95,26 +95,13 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39603",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LG1",
-                        "day": "TUE",
-                        "time": "1030-1320",
-                        "venue": "NIE3-B1-10",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
                 "index_number": "39604",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
-                        "group": "LG2",
-                        "day": "TUE",
-                        "time": "1430-1720",
+                        "group": "LG1",
+                        "day": "WED",
+                        "time": "1030-1320",
                         "venue": "NIE3-B1-10",
                         "remark": ""
                     }
@@ -125,8 +112,8 @@
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
-                        "group": "LG3",
-                        "day": "THU",
+                        "group": "LG2",
+                        "day": "FRI",
                         "time": "1030-1320",
                         "venue": "NIE3-B1-10",
                         "remark": ""
@@ -170,32 +157,10 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "FRI",
+                        "day": "THU",
                         "time": "1030-1320",
-                        "venue": "NIE3-B2-01",
+                        "venue": "NIE3-B1-10",
                         "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AAA18K",
-        "title": "COMMUNICATION DESIGN*~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39616",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1030-1320",
-                        "venue": "NIE3-B1-06",
-                        "remark": "Teaching Wk2-12"
                     }
                 ]
             }
@@ -215,9 +180,9 @@
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "MON",
-                        "time": "1230-1520",
+                        "time": "1430-1720",
                         "venue": "NIE3-B1-08",
-                        "remark": "Teaching Wk2-12"
+                        "remark": ""
                     }
                 ]
             }
@@ -231,7 +196,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39617",
+                "index_number": "39609",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -239,7 +204,7 @@
                         "day": "MON",
                         "time": "1030-1320",
                         "venue": "NIE3-B1-10",
-                        "remark": "Teaching Wk2-12"
+                        "remark": ""
                     }
                 ]
             }
@@ -253,15 +218,15 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39614",
+                "index_number": "39610",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "MON",
-                        "time": "0930-1220",
+                        "time": "1130-1420",
                         "venue": "NIE3-B1-08",
-                        "remark": "Teaching Wk2-12"
+                        "remark": ""
                     }
                 ]
             }
@@ -275,7 +240,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39609",
+                "index_number": "39611",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -288,7 +253,7 @@
                 ]
             },
             {
-                "index_number": "39610",
+                "index_number": "39612",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -303,28 +268,6 @@
         ]
     },
     {
-        "course_code": "AAA28J",
-        "title": "DIGITAL MEDIA & VISUAL ARTS:MOVING IMAGE*~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39615",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "NIE3-B1-06",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
         "course_code": "AAA28R",
         "title": "CERAMICS I*~",
         "academic_units": "3.0 AU",
@@ -332,13 +275,26 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39611",
+                "index_number": "39613",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
-                        "group": "LE",
+                        "group": "LG1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "NIE3-B2-03",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "39614",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LG2",
                         "day": "THU",
-                        "time": "1130-1420",
+                        "time": "0830-1120",
                         "venue": "NIE3-B2-03",
                         "remark": ""
                     }
@@ -354,13 +310,13 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39612",
+                "index_number": "39615",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "THU",
-                        "time": "0830-1120",
+                        "time": "1130-1420",
                         "venue": "NIE3-B2-03",
                         "remark": ""
                     }
@@ -369,64 +325,29 @@
         ]
     },
     {
-        "course_code": "AAC18A",
-        "title": "CHINESE CALLIGRAPHY*~",
+        "course_code": "AAB20D",
+        "title": "ECOLOGY*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39201",
+                "index_number": "39411",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "WED",
+                        "day": "TUE",
                         "time": "0930-1220",
-                        "venue": "NIE3-B1-10",
-                        "remark": "Teaching Wk1-7,9-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AAE18C",
-        "title": "EXPLORING THE GRAMMAR OF ENGLISH*~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": {
-            "date": "23 November 2026",
-            "day": "Monday",
-            "time": "9.00 am",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "39291",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "L1",
-                        "day": "TUE",
-                        "time": "0930-1050",
-                        "venue": "NIE3-B1-14",
-                        "remark": "Teaching Wk1"
+                        "venue": "NIE-TR704",
+                        "remark": ""
                     },
                     {
                         "type": "LEC/STUDIO",
-                        "group": "L1",
-                        "day": "TUE",
-                        "time": "0930-1050",
-                        "venue": "NIE2-TR215",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
+                        "group": "LE",
                         "day": "THU",
-                        "time": "1130-1250",
-                        "venue": "NIE5-TR502",
+                        "time": "1230-1320",
+                        "venue": "NIE-TR704",
                         "remark": ""
                     }
                 ]
@@ -434,8 +355,38 @@
         ]
     },
     {
-        "course_code": "AAE18E",
-        "title": "INTRODUCTION TO LINGUISTICS*~",
+        "course_code": "AAE18B",
+        "title": "LANGUAGE IN CONTEXT*~",
+        "academic_units": "3.0 AU",
+        "school_category": "National Institute of Education",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39291",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "NIE3-TR318",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "THU",
+                        "time": "0830-1020",
+                        "venue": "NIE3-TR318",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "AAE18D",
+        "title": "EXPLORING THE WORDS & SOUNDS OF ENGLISH*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
@@ -445,18 +396,10 @@
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
-                        "group": "L1",
-                        "day": "MON",
-                        "time": "1630-1720",
-                        "venue": "NIE2-TR214",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "NIE2-TR214",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0830-1120",
+                        "venue": "NIE3-TR314",
                         "remark": ""
                     }
                 ]
@@ -464,8 +407,43 @@
         ]
     },
     {
-        "course_code": "AAE28E",
-        "title": "THE ROLE OF LANGUAGE IN EDUCATION*~",
+        "course_code": "AAE28B",
+        "title": "INTRODUCTION TO CHILDREN'S LITERATURE*~",
+        "academic_units": "3.0 AU",
+        "school_category": "National Institute of Education",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39295",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "NIE3-TR317",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "39296",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE2",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "NIE3-TR302",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "AAE28C",
+        "title": "THE SOCIAL VARIATION OF LANGUAGE*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
@@ -475,109 +453,129 @@
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
-                        "group": "L1",
+                        "group": "LE",
                         "day": "MON",
-                        "time": "1330-1450",
-                        "venue": "NIE3-TR303",
-                        "remark": "Teaching Wk2-13"
-                    },
+                        "time": "1130-1420",
+                        "venue": "NIE3-TR308",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "AAE28G",
+        "title": "LANGUAGE DEVELOPMENT*~",
+        "academic_units": "3.0 AU",
+        "school_category": "National Institute of Education",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39294",
+                "lessons": [
                     {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "FRI",
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
                         "time": "1430-1550",
-                        "venue": "NIE3-TR303",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AAG28C",
-        "title": "UNDERSTANDING TOURISM*~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39321",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "NIE3-02-26",
+                        "venue": "NIE3-TR304",
                         "remark": ""
                     },
                     {
                         "type": "TUT",
                         "group": "T",
                         "day": "WED",
-                        "time": "1230-1320",
-                        "venue": "NIE3-02-26",
-                        "remark": "Teaching Wk2-13"
+                        "time": "0830-0950",
+                        "venue": "NIE2-TR211",
+                        "remark": ""
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "AAG28E",
-        "title": "INTRODUCTION TO GEOGRAPHICAL INFORMATION SYSTEMS*~",
+        "course_code": "AAF08A",
+        "title": "MALAY PERFORMING ARTS*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39222",
+                "index_number": "39204",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "MON",
-                        "time": "1030-1120",
-                        "venue": "NIE3-02-24",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "NIE3-02-24",
-                        "remark": "Teaching Wk2-13"
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "NIE3-1-LT9",
+                        "remark": "Teaching Wk1-7,9-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "AAG38A",
-        "title": "CITIES OF THE WORLD*~",
+        "course_code": "AAF08B",
+        "title": "APPRECIATING MULTICULTURALISM THROUGH STORY*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39323",
+                "index_number": "39205",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "TUE",
-                        "time": "1130-1320",
-                        "venue": "NIE3-02-32",
-                        "remark": ""
-                    },
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "NIE2-01-01",
+                        "remark": "Teaching Wk1-7,9-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "AAI08A",
+        "title": "PIANO ENSEMBLE*~",
+        "academic_units": "3.0 AU",
+        "school_category": "National Institute of Education",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39623",
+                "lessons": [
                     {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "TUE",
-                        "time": "1330-1420",
-                        "venue": "NIE3-02-32",
-                        "remark": "Teaching Wk2-13"
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1030-1320",
+                        "venue": "NIE3-01-01",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "AAI08B",
+        "title": "SINGING WITH FREEDOM*~",
+        "academic_units": "3.0 AU",
+        "school_category": "National Institute of Education",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39624",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "NIE3-02-04",
+                        "remark": ""
                     }
                 ]
             }
@@ -596,73 +594,7 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "MON",
-                        "time": "1030-1320",
-                        "venue": "NIE3-02-09",
-                        "remark": "Teaching Wk2-12"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AAI16B",
-        "title": "BAROQUE & CLASSICAL MUSICAL PRACTICES*~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39637",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "1030-1320",
-                        "venue": "NIE3-02-07",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AAI16C",
-        "title": "ROMANTIC & 20TH CENTURY MUSICAL PRACTICES*~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39638",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "NIE3-02-04",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AAI16G",
-        "title": "COMPOSING & ARRANGING*~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39624",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
+                        "day": "TUE",
                         "time": "0930-1220",
                         "venue": "NIE3-02-09",
                         "remark": ""
@@ -672,30 +604,8 @@
         ]
     },
     {
-        "course_code": "AAI16J",
-        "title": "MUSIC THEORY FOR DIVERSE SONIC WORLDS I*~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39636",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "NIE3-02-18",
-                        "remark": "Teaching Wk2-12"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AAI28C",
-        "title": "PERCUSSION*~",
+        "course_code": "AAI16H",
+        "title": "AURAL SKILLS FOR THE 21ST CENTURY MUSICIAN*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
@@ -706,9 +616,9 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "NIE3-01-05",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "NIE3-02-14",
                         "remark": ""
                     }
                 ]
@@ -716,8 +626,8 @@
         ]
     },
     {
-        "course_code": "AAI38C",
-        "title": "CLASSICAL GUITAR I*~",
+        "course_code": "AAI16K",
+        "title": "ETHNOMUSICOLOGY IN THE SINGAPORE CONTEXT*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
@@ -728,8 +638,30 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "TUE",
-                        "time": "1430-1720",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "NIE3-02-07",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "AAI26B",
+        "title": "MUSIC THEORY FOR DIVERSE SONIC WORLDS II*~",
+        "academic_units": "3.0 AU",
+        "school_category": "National Institute of Education",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39628",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1130-1420",
                         "venue": "NIE3-01-01",
                         "remark": ""
                     }
@@ -738,14 +670,36 @@
         ]
     },
     {
-        "course_code": "AAI38D",
-        "title": "CHOIR I*~",
+        "course_code": "AAI28D",
+        "title": "STUDIES IN INDONESIAN GAMELAN I*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39628",
+                "index_number": "39629",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "NIE3-02-01",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "AAI38E",
+        "title": "CHOIR II*~",
+        "academic_units": "3.0 AU",
+        "school_category": "National Institute of Education",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39630",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -760,14 +714,14 @@
         ]
     },
     {
-        "course_code": "AAI38J",
-        "title": "BAND I*~",
+        "course_code": "AAI38K",
+        "title": "BAND II*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39631",
+                "index_number": "39632",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -789,36 +743,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39630",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "NIE3-02-04",
-                        "remark": "Teaching Wk2-12"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AAI38R",
-        "title": "CONDUCTING*~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39639",
+                "index_number": "39634",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "THU",
-                        "time": "1530-1820",
-                        "venue": "NIE3-01-05",
+                        "time": "1330-1620",
+                        "venue": "NIE3-02-04",
                         "remark": ""
                     }
                 ]
@@ -833,7 +765,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39633",
+                "index_number": "39635",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -855,7 +787,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39634",
+                "index_number": "39636",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -870,14 +802,14 @@
         ]
     },
     {
-        "course_code": "AAI48D",
-        "title": "CHOIR III*~",
+        "course_code": "AAI48E",
+        "title": "CHOIR IV*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39629",
+                "index_number": "39631",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -892,36 +824,14 @@
         ]
     },
     {
-        "course_code": "AAI48G",
-        "title": "STUDIES IN POP AND JAZZ*~",
+        "course_code": "AAI48K",
+        "title": "BAND IV*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39635",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1130-1420",
-                        "venue": "NIE3-01-01",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AAI48J",
-        "title": "BAND III*~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39632",
+                "index_number": "39633",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -936,104 +846,22 @@
         ]
     },
     {
-        "course_code": "AAL18A",
-        "title": "GLOBALISATION: AN INTRODUCTION*~",
+        "course_code": "AAM18G",
+        "title": "HISTORY OF MATHEMATICS I~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39325",
+                "index_number": "39384",
                 "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "0830-1020",
-                        "venue": "NIE3-1-314",
-                        "remark": ""
-                    },
                     {
                         "type": "TUT",
                         "group": "T",
-                        "day": "THU",
-                        "time": "1030-1120",
-                        "venue": "NIE3-1-314",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AAL28A",
-        "title": "SINGAPORE STUDIES*~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39324",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "0830-1020",
-                        "venue": "NIE3-02-25",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "TUE",
-                        "time": "1030-1120",
-                        "venue": "NIE3-02-25",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AAM18A",
-        "title": "MATHEMATICS AROUND US*~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39383",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "THU",
+                        "day": "FRI",
                         "time": "1330-1620",
-                        "venue": "NIE TR705",
+                        "venue": "NIE TR708",
                         "remark": "Teaching Wk1-7,9-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AAR08A",
-        "title": "LITERATURES OF SOUTHEAST ASIA*~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39294",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "L1",
-                        "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "NIE3-TR302",
-                        "remark": "Teaching Wk2-13"
                     }
                 ]
             }
@@ -1047,13 +875,26 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39622",
+                "index_number": "39620",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "1230-1520",
+                        "group": "LG1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "3A-B2-03",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "39621",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LG2",
+                        "day": "THU",
+                        "time": "1330-1620",
                         "venue": "3A-B2-03",
                         "remark": ""
                     }
@@ -1062,21 +903,21 @@
         ]
     },
     {
-        "course_code": "AAU28A",
-        "title": "DRAMA AS ENGAGED & COLLABORATIVE LEARNING*~",
+        "course_code": "AAU28C",
+        "title": "TWENTY-FIRST CENTURY LEARNING THROUGH THEATRE & DRAMA*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39623",
+                "index_number": "39622",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
-                        "time": "1230-1520",
-                        "venue": "3A-B2-03",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "3A-B2-09",
                         "remark": ""
                     }
                 ]
@@ -1091,7 +932,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39618",
+                "index_number": "39616",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -1104,55 +945,11 @@
                 ]
             },
             {
-                "index_number": "39619",
+                "index_number": "39617",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LG2",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "3A-B2-03",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ADP26L",
-        "title": "DEVISING THEATRE: METHODS & PRACTICES*~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39621",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1230-1520",
-                        "venue": "3A-B1-03",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ADP26M",
-        "title": "APPLIED THEATRE: THEORY, PRACTICE & PEDAGOGY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39620",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
                         "day": "FRI",
                         "time": "0930-1220",
                         "venue": "3A-B2-03",
@@ -1163,38 +960,52 @@
         ]
     },
     {
-        "course_code": "AED06C",
-        "title": "TEACHING STRATEGIES FOR INCLUSIVE EDUCATION*~",
+        "course_code": "ADP26D",
+        "title": "THEATRE & TECHNOLOGY*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39261",
+                "index_number": "39618",
                 "lessons": [
                     {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "NIE3-TR303",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "NIE, LT9",
-                        "remark": "Teaching Wk1"
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1530-1820",
+                        "venue": "3A-B2-03",
+                        "remark": ""
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "AED06D",
-        "title": "ASSESSMENT OF SPECIAL NEEDS*~",
+        "course_code": "ADP26E",
+        "title": "PLAYWRITING & SCRIPT ANALYSIS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "National Institute of Education",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39619",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1530-1820",
+                        "venue": "3A-B2-09",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "AED06A",
+        "title": "SPECIAL NEEDS EDUCATION & INCLUSION*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
@@ -1205,34 +1016,26 @@
                     {
                         "type": "TUT",
                         "group": "T",
-                        "day": "WED",
+                        "day": "TUE",
                         "time": "0930-1220",
-                        "venue": "NIE2-TR207",
-                        "remark": "Teaching Wk8-13"
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk4-8,11,13"
                     },
                     {
                         "type": "TUT",
                         "group": "T",
-                        "day": "WED",
+                        "day": "TUE",
                         "time": "0930-1220",
-                        "venue": "NIE3-TR302",
-                        "remark": "Teaching Wk2-7"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "NIE2-TR213",
-                        "remark": "Teaching Wk1"
+                        "venue": "NIE TR718",
+                        "remark": "Teaching Wk1-3,9,10,12"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "AED06E",
-        "title": "CONSULTATION & COLLABORATION WITH FAMILIES*~",
+        "course_code": "AED06B",
+        "title": "DISABILITIES & DISORDERS*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
@@ -1245,38 +1048,46 @@
                         "group": "T",
                         "day": "THU",
                         "time": "0930-1220",
-                        "venue": "NIE2-TR213",
-                        "remark": "Teaching Wk1-4"
+                        "venue": "NIE TR710",
+                        "remark": "Teaching Wk1-3,5,12,13"
                     },
                     {
                         "type": "TUT",
                         "group": "T",
                         "day": "THU",
                         "time": "0930-1220",
-                        "venue": "NIE7-TR717",
-                        "remark": "Teaching Wk5-13"
+                        "venue": "NIE TR206",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk4,6-9,11"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "AED08D",
-        "title": "DIGITAL LITERACY FOR THE NET GENERATION*~",
-        "academic_units": "3.0 AU",
+        "course_code": "AED10A",
+        "title": "EDUCATIONAL PSY I:THEORIES & APPL FOR LEARNING & TEACHING*~",
+        "academic_units": "2.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39351",
+                "index_number": "39261",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T",
-                        "day": "FRI",
-                        "time": "0930-1220",
+                        "day": "THU",
+                        "time": "1330-1520",
                         "venue": "TBC",
-                        "remark": "Teaching Wk2-13"
+                        "remark": ""
                     }
                 ]
             }
@@ -1296,25 +1107,9 @@
                         "type": "TUT",
                         "group": "T",
                         "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "NIE3-TR310",
-                        "remark": "Teaching Wk2-5"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "NIE2-02-04",
-                        "remark": "Teaching Wk1"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "NIE3-TR317",
-                        "remark": "Teaching Wk6-13"
+                        "time": "1330-1620",
+                        "venue": "NIE TR716",
+                        "remark": ""
                     }
                 ]
             }
@@ -1335,7 +1130,7 @@
                         "group": "T",
                         "day": "WED",
                         "time": "0930-1220",
-                        "venue": "NIE7-TR704",
+                        "venue": "NIE TR706",
                         "remark": ""
                     }
                 ]
@@ -1357,7 +1152,7 @@
                         "group": "T",
                         "day": "TUE",
                         "time": "1030-1320",
-                        "venue": "NIE, CDC",
+                        "venue": "NIE CDC",
                         "remark": "Teaching Wk7-13"
                     },
                     {
@@ -1365,7 +1160,7 @@
                         "group": "T",
                         "day": "TUE",
                         "time": "1030-1320",
-                        "venue": "NIE7-TR719",
+                        "venue": "NIE TR717",
                         "remark": "Teaching Wk1-6"
                     }
                 ]
@@ -1387,16 +1182,8 @@
                         "group": "T",
                         "day": "FRI",
                         "time": "0930-1220",
-                        "venue": "NIE3-TR302",
-                        "remark": "Teaching Wk1"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "NIE2-TR213",
-                        "remark": "Teaching Wk2-13"
+                        "venue": "NIE TR708",
+                        "remark": ""
                     }
                 ]
             }
@@ -1417,7 +1204,7 @@
                         "group": "T",
                         "day": "WED",
                         "time": "1430-1720",
-                        "venue": "NIE7-TR717",
+                        "venue": "NIE TR508",
                         "remark": ""
                     }
                 ]
@@ -1439,29 +1226,7 @@
                         "group": "T",
                         "day": "THU",
                         "time": "0930-1220",
-                        "venue": "2-01-TR208",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AED23C",
-        "title": "CRITICAL REASONING SKILLS FOR EFFECTIVE TEACHING*~",
-        "academic_units": "2.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39471",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "2-01-TR207",
+                        "venue": "2-01-TR213",
                         "remark": ""
                     }
                 ]
@@ -1476,14 +1241,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39472",
+                "index_number": "39471",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T",
                         "day": "THU",
                         "time": "0930-1220",
-                        "venue": "NIE2-TR209",
+                        "venue": "TBC",
                         "remark": ""
                     }
                 ]
@@ -1505,8 +1270,60 @@
                         "group": "T",
                         "day": "WED",
                         "time": "1430-1720",
-                        "venue": "NIE7-TR715",
+                        "venue": "NIE TR714",
                         "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "AED28Q",
+        "title": "GROUP COUNSELLING & GROUP WORK IN SCHOOLS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "National Institute of Education",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39270",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "NIE TR714",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "AED28R",
+        "title": "DEVELOPMENTAL ISSUES IN CHILDHOOD & ADOLESCENCE*~",
+        "academic_units": "3.0 AU",
+        "school_category": "National Institute of Education",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39271",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "E LEARNING",
+                        "remark": "Teaching Wk5"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "NIE TR703",
+                        "remark": "Teaching Wk1-4,6-13"
                     }
                 ]
             }
@@ -1520,14 +1337,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39270",
+                "index_number": "39272",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T",
-                        "day": "FRI",
-                        "time": "1430-1720",
-                        "venue": "NIE2-TR216",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "NIE TR504",
                         "remark": ""
                     }
                 ]
@@ -1535,22 +1352,52 @@
         ]
     },
     {
-        "course_code": "AED38C",
-        "title": "DESIGNING ICT-BASED CONSTRUCTIVIST ACTIVITIES*~",
-        "academic_units": "2.0 AU",
+        "course_code": "AED38B",
+        "title": "FACILITATING ASYNCHRONOUS ONLINE DISCUSSION*~",
+        "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39352",
+                "index_number": "39351",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T",
                         "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "TBC",
+                        "time": "0830-1120",
+                        "venue": "NIE2-02-09",
                         "remark": "Teaching Wk2-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "AED38E",
+        "title": "PSYCHOPATHOLOGY IN YOUTHS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "National Institute of Education",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39273",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk5,9-11"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "NIE TR703",
+                        "remark": "Teaching Wk1-4,6-8,12,13"
                     }
                 ]
             }
@@ -1564,14 +1411,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39271",
+                "index_number": "39274",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T",
-                        "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "NIE7-TR710",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "NIE2-B1-14",
                         "remark": ""
                     }
                 ]
@@ -1579,19 +1426,19 @@
         ]
     },
     {
-        "course_code": "AGE06B",
-        "title": "APPLICATIONS OF EDUCATIONAL NEUROSCIENCE*~",
+        "course_code": "AGE06A",
+        "title": "BRAIN LITERACY FOR EDUCATORS*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39559",
+                "index_number": "39550",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T",
-                        "day": "MON",
+                        "day": "THU",
                         "time": "1430-1720",
                         "venue": "NIE7-01-06",
                         "remark": ""
@@ -1601,21 +1448,21 @@
         ]
     },
     {
-        "course_code": "AGE06D",
-        "title": "NEURODIVERSITY & THE LEARNING EXPERIENCE*~",
+        "course_code": "AGE06C",
+        "title": "SOCIO-EMOTIONAL DEVELOPMENT: A NEUROSCIENCE PERSPECTIVE*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39560",
+                "index_number": "39551",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T",
-                        "day": "FRI",
+                        "day": "WED",
                         "time": "1430-1720",
-                        "venue": "NIE7-01-06",
+                        "venue": "NIE7-01-07",
                         "remark": ""
                     }
                 ]
@@ -1623,21 +1470,21 @@
         ]
     },
     {
-        "course_code": "AGE08D",
-        "title": "DESIGNING LEARNING ENVIRONMENTS WITH THE INTERNET OF THINGS*~",
+        "course_code": "AGE06E",
+        "title": "COMPUTATIONAL THINKING & AI IN LEARNING*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39326",
+                "index_number": "39552",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T",
                         "day": "TUE",
                         "time": "1430-1720",
-                        "venue": "NIE3-02-25",
+                        "venue": "NIE7-01-07",
                         "remark": ""
                     }
                 ]
@@ -1645,21 +1492,21 @@
         ]
     },
     {
-        "course_code": "AGE08H",
-        "title": "MARINE ENVIRONMENTAL STUDIES*~",
+        "course_code": "AGE18R",
+        "title": "FOUNDATIONS TO STEM EDUCATION*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
         "indexes": [
             {
-                "index_number": "39411",
+                "index_number": "39413",
                 "lessons": [
                     {
-                        "type": "LAB",
-                        "group": "LA",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "NIE7A-01-7",
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "NIE-TR712",
                         "remark": ""
                     }
                 ]
@@ -1667,8 +1514,8 @@
         ]
     },
     {
-        "course_code": "AGE18N",
-        "title": "INTEGRATED STEM CURRICULUM*~",
+        "course_code": "AGE18S",
+        "title": "EMERGING TECHNOLOGIES IN STEM & STEM EDUCATION*~",
         "academic_units": "3.0 AU",
         "school_category": "National Institute of Education",
         "exam": null,
@@ -1679,53 +1526,9 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "NIE7-02-01",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AGE18Q",
-        "title": "GENDER ISSUES IN SCIENCE, TECHNOLOGY, ENGINEERING & MATH*~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39416",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "NIE TR710",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AGE18T",
-        "title": "RESEARCH PERSPECTIVES IN STEM EDUCATION~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39415",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
                         "day": "THU",
                         "time": "0930-1220",
-                        "venue": "NIE TR715",
+                        "venue": "NIE7-02-01",
                         "remark": ""
                     }
                 ]
@@ -1740,7 +1543,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39413",
+                "index_number": "39412",
                 "lessons": [
                     {
                         "type": "LAB",
@@ -1749,28 +1552,6 @@
                         "time": "0930-1220",
                         "venue": "NIE7-02-12",
                         "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "AGT08A",
-        "title": "TAMIL CULTURE & LIFESTYLES THROUGH MOVIES*~",
-        "academic_units": "3.0 AU",
-        "school_category": "National Institute of Education",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39202",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1720",
-                        "venue": "NIE2-B1-14",
-                        "remark": "Teaching Wk1-7,9-13"
                     }
                 ]
             }

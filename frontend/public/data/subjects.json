@@ -32,10 +32,6 @@
         "file": "Art, Design & Media (ADM) Year 1.json"
     },
     {
-        "name": "Art, Design & Media (ADM) (DA) Year 1",
-        "file": "Art, Design & Media (ADM) (DA) Year 1.json"
-    },
-    {
         "name": "Art, Design & Media (ADM) (DA) Year 2",
         "file": "Art, Design & Media (ADM) (DA) Year 2.json"
     },
@@ -46,10 +42,6 @@
     {
         "name": "Art, Design & Media (ADM) (DA) Year 4",
         "file": "Art, Design & Media (ADM) (DA) Year 4.json"
-    },
-    {
-        "name": "Art, Design & Media (ADM) (MA) Year 1",
-        "file": "Art, Design & Media (ADM) (MA) Year 1.json"
     },
     {
         "name": "Art, Design & Media (ADM) (MA) Year 2",
@@ -346,14 +338,6 @@
     {
         "name": "Biomedical Sciences Year 2",
         "file": "Biomedical Sciences Year 2.json"
-    },
-    {
-        "name": "Biomedical Sciences Year 3",
-        "file": "Biomedical Sciences Year 3.json"
-    },
-    {
-        "name": "Biomedical Sciences Year 4",
-        "file": "Biomedical Sciences Year 4.json"
     },
     {
         "name": "Risk Analytics And Accounting Year 2",
@@ -732,6 +716,10 @@
         "file": "Computing Year 2.json"
     },
     {
+        "name": "Computing Year 3",
+        "file": "Computing Year 3.json"
+    },
+    {
         "name": "Communication Studies Year 1",
         "file": "Communication Studies Year 1.json"
     },
@@ -860,16 +848,20 @@
         "file": "Economics And Psychology Year 4.json"
     },
     {
-        "name": "Electrical & Electronic Engineering Year 2",
-        "file": "Electrical & Electronic Engineering Year 2.json"
+        "name": "Electrical & Electronic Engineering (EEE) Year 2",
+        "file": "Electrical & Electronic Engineering (EEE) Year 2.json"
     },
     {
-        "name": "Electrical & Electronic Engineering Year 3",
-        "file": "Electrical & Electronic Engineering Year 3.json"
+        "name": "Electrical & Electronic Engineering (EEE) Year 3",
+        "file": "Electrical & Electronic Engineering (EEE) Year 3.json"
     },
     {
-        "name": "Electrical & Electronic Engineering Year 4",
-        "file": "Electrical & Electronic Engineering Year 4.json"
+        "name": "Electrical & Electronic Engineering (EEE) Year 4",
+        "file": "Electrical & Electronic Engineering (EEE) Year 4.json"
+    },
+    {
+        "name": "Electrical & Electronic Engineering (EESJ) Year 1",
+        "file": "Electrical & Electronic Engineering (EESJ) Year 1.json"
     },
     {
         "name": "Environmental Earth Systems Science Year 1",
@@ -890,14 +882,6 @@
     {
         "name": "Environmental Earth Systems Science (ECO) Year 4",
         "file": "Environmental Earth Systems Science (ECO) Year 4.json"
-    },
-    {
-        "name": "Environmental Earth Systems Science (GEO) Year 3",
-        "file": "Environmental Earth Systems Science (GEO) Year 3.json"
-    },
-    {
-        "name": "Environmental Earth Systems Science (GEO) Year 4",
-        "file": "Environmental Earth Systems Science (GEO) Year 4.json"
     },
     {
         "name": "Environmental Earth Systems Science (GEOS) Year 2",
@@ -1280,10 +1264,6 @@
         "file": "Mathematical Sciences Year 4.json"
     },
     {
-        "name": "Mathematical Sciences (AMAS) Year 1",
-        "file": "Mathematical Sciences (AMAS) Year 1.json"
-    },
-    {
         "name": "Mathematical Sciences (AMAS) Year 2",
         "file": "Mathematical Sciences (AMAS) Year 2.json"
     },
@@ -1294,10 +1274,6 @@
     {
         "name": "Mathematical Sciences (AMAS) Year 4",
         "file": "Mathematical Sciences (AMAS) Year 4.json"
-    },
-    {
-        "name": "Mathematical Sciences (BA) Year 1",
-        "file": "Mathematical Sciences (BA) Year 1.json"
     },
     {
         "name": "Mathematical Sciences (BA) Year 2",
@@ -1312,10 +1288,6 @@
         "file": "Mathematical Sciences (BA) Year 4.json"
     },
     {
-        "name": "Mathematical Sciences (PMAS) Year 1",
-        "file": "Mathematical Sciences (PMAS) Year 1.json"
-    },
-    {
         "name": "Mathematical Sciences (PMAS) Year 2",
         "file": "Mathematical Sciences (PMAS) Year 2.json"
     },
@@ -1326,10 +1298,6 @@
     {
         "name": "Mathematical Sciences (PMAS) Year 4",
         "file": "Mathematical Sciences (PMAS) Year 4.json"
-    },
-    {
-        "name": "Mathematical Sciences (STAT) Year 1",
-        "file": "Mathematical Sciences (STAT) Year 1.json"
     },
     {
         "name": "Mathematical Sciences (STAT) Year 2",
@@ -1344,52 +1312,68 @@
         "file": "Mathematical Sciences (STAT) Year 4.json"
     },
     {
-        "name": "Mechanical Engineering Year 2",
-        "file": "Mechanical Engineering Year 2.json"
+        "name": "Mechanical Engineering (ME) Year 2",
+        "file": "Mechanical Engineering (ME) Year 2.json"
     },
     {
-        "name": "Mechanical Engineering Year 3",
-        "file": "Mechanical Engineering Year 3.json"
+        "name": "Mechanical Engineering (ME) Year 3",
+        "file": "Mechanical Engineering (ME) Year 3.json"
     },
     {
-        "name": "Mechanical Engineering Year 4",
-        "file": "Mechanical Engineering Year 4.json"
+        "name": "Mechanical Engineering (ME) Year 4",
+        "file": "Mechanical Engineering (ME) Year 4.json"
     },
     {
-        "name": "Mechanical Engineering (DES) Year 2",
-        "file": "Mechanical Engineering (DES) Year 2.json"
+        "name": "Mechanical Engineering (ME) (DES) Year 2",
+        "file": "Mechanical Engineering (ME) (DES) Year 2.json"
     },
     {
-        "name": "Mechanical Engineering (DES) Year 3",
-        "file": "Mechanical Engineering (DES) Year 3.json"
+        "name": "Mechanical Engineering (ME) (DES) Year 3",
+        "file": "Mechanical Engineering (ME) (DES) Year 3.json"
     },
     {
-        "name": "Mechanical Engineering (DES) Year 4",
-        "file": "Mechanical Engineering (DES) Year 4.json"
+        "name": "Mechanical Engineering (ME) (DES) Year 4",
+        "file": "Mechanical Engineering (ME) (DES) Year 4.json"
     },
     {
-        "name": "Mechanical Engineering (IMS) Year 2",
-        "file": "Mechanical Engineering (IMS) Year 2.json"
+        "name": "Mechanical Engineering (ME) (IDMS) Year 1",
+        "file": "Mechanical Engineering (ME) (IDMS) Year 1.json"
     },
     {
-        "name": "Mechanical Engineering (IMS) Year 3",
-        "file": "Mechanical Engineering (IMS) Year 3.json"
+        "name": "Mechanical Engineering (ME) (IDMS) Year 2",
+        "file": "Mechanical Engineering (ME) (IDMS) Year 2.json"
     },
     {
-        "name": "Mechanical Engineering (IMS) Year 4",
-        "file": "Mechanical Engineering (IMS) Year 4.json"
+        "name": "Mechanical Engineering (ME) (IDMS) Year 3",
+        "file": "Mechanical Engineering (ME) (IDMS) Year 3.json"
     },
     {
-        "name": "Mechanical Engineering (RMS) Year 2",
-        "file": "Mechanical Engineering (RMS) Year 2.json"
+        "name": "Mechanical Engineering (ME) (IMS) Year 2",
+        "file": "Mechanical Engineering (ME) (IMS) Year 2.json"
     },
     {
-        "name": "Mechanical Engineering (RMS) Year 3",
-        "file": "Mechanical Engineering (RMS) Year 3.json"
+        "name": "Mechanical Engineering (ME) (IMS) Year 3",
+        "file": "Mechanical Engineering (ME) (IMS) Year 3.json"
     },
     {
-        "name": "Mechanical Engineering (RMS) Year 4",
-        "file": "Mechanical Engineering (RMS) Year 4.json"
+        "name": "Mechanical Engineering (ME) (IMS) Year 4",
+        "file": "Mechanical Engineering (ME) (IMS) Year 4.json"
+    },
+    {
+        "name": "Mechanical Engineering (ME) (RMS) Year 2",
+        "file": "Mechanical Engineering (ME) (RMS) Year 2.json"
+    },
+    {
+        "name": "Mechanical Engineering (ME) (RMS) Year 3",
+        "file": "Mechanical Engineering (ME) (RMS) Year 3.json"
+    },
+    {
+        "name": "Mechanical Engineering (ME) (RMS) Year 4",
+        "file": "Mechanical Engineering (ME) (RMS) Year 4.json"
+    },
+    {
+        "name": "Mechanical Engineering (MESJ) Year 1",
+        "file": "Mechanical Engineering (MESJ) Year 1.json"
     },
     {
         "name": "Maritime Studies Year 1",
@@ -1418,10 +1402,6 @@
     {
         "name": "Maritime Studies (ITG) Year 3",
         "file": "Maritime Studies (ITG) Year 3.json"
-    },
-    {
-        "name": "Maritime Studies (ITG) Year 4",
-        "file": "Maritime Studies (ITG) Year 4.json"
     },
     {
         "name": "Maritime Studies (MSB) Year 1",
@@ -1632,20 +1612,12 @@
         "file": "Renaissance Engineering (BIE) Year 2.json"
     },
     {
-        "name": "Renaissance Engineering (BIE) Year 3",
-        "file": "Renaissance Engineering (BIE) Year 3.json"
-    },
-    {
         "name": "Renaissance Engineering (BIE) Year 4",
         "file": "Renaissance Engineering (BIE) Year 4.json"
     },
     {
         "name": "Renaissance Engineering (CBE) Year 2",
         "file": "Renaissance Engineering (CBE) Year 2.json"
-    },
-    {
-        "name": "Renaissance Engineering (CBE) Year 3",
-        "file": "Renaissance Engineering (CBE) Year 3.json"
     },
     {
         "name": "Renaissance Engineering (CBE) Year 4",
@@ -1680,10 +1652,6 @@
         "file": "Renaissance Engineering (CVEN) Year 2.json"
     },
     {
-        "name": "Renaissance Engineering (CVEN) Year 3",
-        "file": "Renaissance Engineering (CVEN) Year 3.json"
-    },
-    {
         "name": "Renaissance Engineering (CVEN) Year 4",
         "file": "Renaissance Engineering (CVEN) Year 4.json"
     },
@@ -1692,20 +1660,12 @@
         "file": "Renaissance Engineering (EEE) Year 2.json"
     },
     {
-        "name": "Renaissance Engineering (EEE) Year 3",
-        "file": "Renaissance Engineering (EEE) Year 3.json"
-    },
-    {
         "name": "Renaissance Engineering (EEE) Year 4",
         "file": "Renaissance Engineering (EEE) Year 4.json"
     },
     {
         "name": "Renaissance Engineering (ENE) Year 2",
         "file": "Renaissance Engineering (ENE) Year 2.json"
-    },
-    {
-        "name": "Renaissance Engineering (ENE) Year 3",
-        "file": "Renaissance Engineering (ENE) Year 3.json"
     },
     {
         "name": "Renaissance Engineering (ENE) Year 4",
@@ -1718,10 +1678,6 @@
     {
         "name": "Renaissance Engineering (MAT) Year 2",
         "file": "Renaissance Engineering (MAT) Year 2.json"
-    },
-    {
-        "name": "Renaissance Engineering (MAT) Year 3",
-        "file": "Renaissance Engineering (MAT) Year 3.json"
     },
     {
         "name": "Renaissance Engineering (MAT) Year 4",
@@ -2252,44 +2208,44 @@
         "file": "Materials Engineering And Economics Year 5.json"
     },
     {
-        "name": "Electrical & Electronic Engineering(PartTime) Year 1",
-        "file": "Electrical & Electronic Engineering(PartTime) Year 1.json"
+        "name": "Electrical & Electronic Engineering (EEE)(PartTime) Year 1",
+        "file": "Electrical & Electronic Engineering (EEE)(PartTime) Year 1.json"
     },
     {
-        "name": "Electrical & Electronic Engineering(PartTime) Year 2",
-        "file": "Electrical & Electronic Engineering(PartTime) Year 2.json"
+        "name": "Electrical & Electronic Engineering (EEE)(PartTime) Year 2",
+        "file": "Electrical & Electronic Engineering (EEE)(PartTime) Year 2.json"
     },
     {
-        "name": "Electrical & Electronic Engineering(PartTime) Year 3",
-        "file": "Electrical & Electronic Engineering(PartTime) Year 3.json"
+        "name": "Electrical & Electronic Engineering (EEE)(PartTime) Year 3",
+        "file": "Electrical & Electronic Engineering (EEE)(PartTime) Year 3.json"
     },
     {
-        "name": "Electrical & Electronic Engineering(PartTime) Year 4",
-        "file": "Electrical & Electronic Engineering(PartTime) Year 4.json"
+        "name": "Electrical & Electronic Engineering (EEE)(PartTime) Year 4",
+        "file": "Electrical & Electronic Engineering (EEE)(PartTime) Year 4.json"
     },
     {
-        "name": "Electrical & Electronic Engineering(PartTime) Year 5",
-        "file": "Electrical & Electronic Engineering(PartTime) Year 5.json"
+        "name": "Electrical & Electronic Engineering (EEE)(PartTime) Year 5",
+        "file": "Electrical & Electronic Engineering (EEE)(PartTime) Year 5.json"
     },
     {
-        "name": "Mechanical Engineering(PartTime) Year 1",
-        "file": "Mechanical Engineering(PartTime) Year 1.json"
+        "name": "Mechanical Engineering (ME)(PartTime) Year 1",
+        "file": "Mechanical Engineering (ME)(PartTime) Year 1.json"
     },
     {
-        "name": "Mechanical Engineering(PartTime) Year 2",
-        "file": "Mechanical Engineering(PartTime) Year 2.json"
+        "name": "Mechanical Engineering (ME)(PartTime) Year 2",
+        "file": "Mechanical Engineering (ME)(PartTime) Year 2.json"
     },
     {
-        "name": "Mechanical Engineering(PartTime) Year 3",
-        "file": "Mechanical Engineering(PartTime) Year 3.json"
+        "name": "Mechanical Engineering (ME)(PartTime) Year 3",
+        "file": "Mechanical Engineering (ME)(PartTime) Year 3.json"
     },
     {
-        "name": "Mechanical Engineering(PartTime) Year 4",
-        "file": "Mechanical Engineering(PartTime) Year 4.json"
+        "name": "Mechanical Engineering (ME)(PartTime) Year 4",
+        "file": "Mechanical Engineering (ME)(PartTime) Year 4.json"
     },
     {
-        "name": "Mechanical Engineering(PartTime) Year 5",
-        "file": "Mechanical Engineering(PartTime) Year 5.json"
+        "name": "Mechanical Engineering (ME)(PartTime) Year 5",
+        "file": "Mechanical Engineering (ME)(PartTime) Year 5.json"
     },
     {
         "name": "Computer Science(PartTime) Year 1",
@@ -2338,6 +2294,10 @@
     {
         "name": "Minor in Archaeology",
         "file": "Minor in Archaeology.json"
+    },
+    {
+        "name": "Minor in Business Technology",
+        "file": "Minor in Business Technology.json"
     },
     {
         "name": "Minor in Chinese Creative Writing",
@@ -2402,10 +2362,6 @@
     {
         "name": "Minor in English Literature",
         "file": "Minor in English Literature.json"
-    },
-    {
-        "name": "Minor in Energy",
-        "file": "Minor in Energy.json"
     },
     {
         "name": "Minor in Entrepreneurship",
@@ -2478,6 +2434,10 @@
     {
         "name": "Minor in Modern Languages",
         "file": "Minor in Modern Languages.json"
+    },
+    {
+        "name": "Minor in Modern Languages (Arabic)",
+        "file": "Minor in Modern Languages (Arabic).json"
     },
     {
         "name": "Minor in Modern Languages (Chinese)",
@@ -2684,8 +2644,8 @@
         "file": "Economics.json"
     },
     {
-        "name": "Electrical & Electronic Engineering",
-        "file": "Electrical & Electronic Engineering.json"
+        "name": "Electrical & Electronic Engineering (EEE)",
+        "file": "Electrical & Electronic Engineering (EEE).json"
     },
     {
         "name": "Environmental Earth Systems Science",
@@ -2716,8 +2676,8 @@
         "file": "Mathematical Sciences.json"
     },
     {
-        "name": "Mechanical Engineering",
-        "file": "Mechanical Engineering.json"
+        "name": "Mechanical Engineering (ME)",
+        "file": "Mechanical Engineering (ME).json"
     },
     {
         "name": "Medicine",

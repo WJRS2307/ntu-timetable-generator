@@ -1,53 +1,59 @@
 [
     {
-        "course_code": "BA2202",
-        "title": "MATHEMATICS OF FINANCE*~",
+        "course_code": "BA2201",
+        "title": "ACTUARIAL ECONOMICS*~",
         "academic_units": "4.0 AU",
         "school_category": "Accountancy And Business (ACS) Year 2",
-        "exam": {
-            "date": "24 November 2026",
-            "day": "Tuesday",
-            "time": "9.00 am",
-            "duration": "3 hr"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "00117",
+                "index_number": "00185",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "FRI",
-                        "time": "0830-1220",
-                        "venue": "ABS-SR14",
-                        "remark": ""
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "S4-SR11",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BA2203",
-        "title": "STATISTICAL MODELLING*~",
+        "course_code": "BA2204",
+        "title": "MODELS*~",
         "academic_units": "4.0 AU",
         "school_category": "Accountancy And Business (ACS) Year 2",
-        "exam": {
-            "date": "26 November 2026",
-            "day": "Thursday",
-            "time": "1.00 pm",
-            "duration": "3 hr"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "00122",
+                "index_number": "00187",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "MON",
-                        "time": "1330-1720",
-                        "venue": "ABS-SR6",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1430-1820",
+                        "venue": "ABS-SR11",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "1430-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

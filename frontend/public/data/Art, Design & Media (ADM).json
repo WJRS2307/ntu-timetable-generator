@@ -1,7 +1,64 @@
 [
     {
-        "course_code": "DA5000",
-        "title": "APPLIED DRAWING*~",
+        "course_code": "DA1100",
+        "title": "DRAWING: LINE & FORM~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63001",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ART-02-28",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DA1101",
+        "title": "DRAWING: FIGURES, SPACE & COMPOSITION~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63002",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ART-02-28",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63003",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G02",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ART-02-28",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DA2004",
+        "title": "EXHIBITION DESIGN*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
@@ -13,8 +70,8 @@
                         "type": "TUT",
                         "group": "G01",
                         "day": "THU",
-                        "time": "1330-1620",
-                        "venue": "ART-02-28",
+                        "time": "0930-1220",
+                        "venue": "ART-02-23A",
                         "remark": ""
                     }
                 ]
@@ -22,243 +79,121 @@
         ]
     },
     {
-        "course_code": "DA5001",
-        "title": "PAINTING*~",
+        "course_code": "DC1100",
+        "title": "TYPOGRAPHIC FORM~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
         "indexes": [
             {
-                "index_number": "64002",
+                "index_number": "63004",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "FRI",
-                        "time": "1330-1620",
-                        "venue": "ART-02-28",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DA5002",
-        "title": "WATERMEDIA LANDSCAPE PAINTING*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Art, Design & Media (ADM)",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "64003",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "THU",
-                        "time": "1730-2020",
-                        "venue": "ART-02-29",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DA5005",
-        "title": "COMPOSITIONAL STUDY - SHAPES, SPACE & COLOR INTERACTION*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Art, Design & Media (ADM)",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "64004",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "FRI",
-                        "time": "1730-2020",
-                        "venue": "ART-02-28",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DA5007",
-        "title": "DRAWING FOR ANIMATION*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Art, Design & Media (ADM)",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "64005",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "WED",
-                        "time": "1330-1620",
-                        "venue": "ART-02-28",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DD1102",
-        "title": "GLOBAL PERSPECTIVES ON VISUAL CULTURE~",
-        "academic_units": "3.0 AU",
-        "school_category": "Art, Design & Media (ADM)",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "64010",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
                         "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "ART-02-35",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "WED",
-                        "time": "0930-1050",
-                        "venue": "ART-B1-02A",
+                        "time": "0930-1220",
+                        "venue": "ART-02-02A",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "64011",
+                "index_number": "63005",
                 "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "ART-02-35",
-                        "remark": ""
-                    },
                     {
                         "type": "TUT",
                         "group": "G02",
-                        "day": "WED",
-                        "time": "1130-1250",
-                        "venue": "ART-B1-02A",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ART-02-23B",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "64012",
+                "index_number": "63006",
                 "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "ART-02-35",
-                        "remark": ""
-                    },
                     {
                         "type": "TUT",
                         "group": "G03",
-                        "day": "WED",
-                        "time": "1330-1450",
-                        "venue": "ART-B1-02A",
+                        "day": "THU",
+                        "time": "1930-2220",
+                        "venue": "ART-02-02A",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DC1101",
+        "title": "VISUAL FORM, COLOUR & COMPOSITION~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63007",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "MON",
+                        "time": "1630-1920",
+                        "venue": "ART-02-20A",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "64013",
+                "index_number": "63008",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
+                        "type": "TUT",
+                        "group": "G02",
                         "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "ART-02-35",
+                        "time": "0930-1220",
+                        "venue": "ART-02-20A",
                         "remark": ""
-                    },
+                    }
+                ]
+            },
+            {
+                "index_number": "63009",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G03",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "ART-02-20A",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63010",
+                "lessons": [
                     {
                         "type": "TUT",
                         "group": "G04",
                         "day": "WED",
-                        "time": "1530-1650",
-                        "venue": "ART-B1-02A",
+                        "time": "0930-1220",
+                        "venue": "ART-02-23B",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "64014",
+                "index_number": "63011",
                 "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "ART-02-35",
-                        "remark": ""
-                    },
                     {
                         "type": "TUT",
                         "group": "G05",
-                        "day": "FRI",
-                        "time": "0930-1050",
-                        "venue": "ART-B1-02A",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "64015",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "ART-02-35",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "G06",
-                        "day": "FRI",
-                        "time": "1130-1250",
-                        "venue": "ART-B1-02A",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "64016",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "ART-02-35",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "G07",
-                        "day": "FRI",
-                        "time": "1330-1450",
-                        "venue": "ART-B1-02A",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "ART-02-20A",
                         "remark": ""
                     }
                 ]
@@ -266,8 +201,56 @@
         ]
     },
     {
-        "course_code": "DD3016",
-        "title": "HISTORY OF DESIGN*~",
+        "course_code": "DC1102",
+        "title": "PHOTOGRAPHY FOR DESIGNERS~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63012",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ART-02-26",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63013",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G02",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ART-02-26",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63014",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G03",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ART-02-26",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DF1100",
+        "title": "SIGHT & SOUND~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
@@ -276,11 +259,11 @@
                 "index_number": "63015",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LE01",
+                        "type": "TUT",
+                        "group": "G01",
                         "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "ART-B1-02A",
+                        "time": "0930-1220",
+                        "venue": "ART-02-23A",
                         "remark": ""
                     }
                 ]
@@ -289,11 +272,11 @@
                 "index_number": "63016",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LE02",
+                        "type": "TUT",
+                        "group": "G02",
                         "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "ART-B1-13",
+                        "time": "1330-1620",
+                        "venue": "ART-02-23A",
                         "remark": ""
                     }
                 ]
@@ -302,11 +285,11 @@
                 "index_number": "63017",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LE03",
-                        "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "ART-B1-02B",
+                        "type": "TUT",
+                        "group": "G03",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ART-02-23A",
                         "remark": ""
                     }
                 ]
@@ -314,34 +297,82 @@
         ]
     },
     {
-        "course_code": "DF2000",
-        "title": "DIGITAL FILM PRODUCTION I*~",
+        "course_code": "DF1101",
+        "title": "STORY & SCRIPT~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
         "indexes": [
             {
-                "index_number": "64017",
+                "index_number": "63018",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "ART-01-19",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ART-B1-02A",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "64018",
+                "index_number": "63019",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G02",
                         "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "ART-B1-14",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63020",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G03",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "ART-02-23A",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DF2001",
+        "title": "FILM EDITING*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "64015",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "TUE",
                         "time": "0930-1220",
-                        "venue": "ART-01-19",
+                        "venue": "ART-01-12",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "64016",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G02",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "ART-01-12",
                         "remark": ""
                     }
                 ]
@@ -356,7 +387,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64019",
+                "index_number": "64017",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -371,8 +402,74 @@
         ]
     },
     {
-        "course_code": "DF2005",
-        "title": "WRITING FOR FILM*~",
+        "course_code": "DF2004",
+        "title": "SOUND IN MEDIA*~#",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "64038",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ART-01-12",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DF2009",
+        "title": "HISTORY OF WORLD CINEMA*~#",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "64018",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ART-02-15",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DF2011",
+        "title": "SOUND FOR FILM*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "64019",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "ART-01-12",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DF2012",
+        "title": "ADVANCED SCREENWRITING*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
@@ -389,25 +486,12 @@
                         "remark": ""
                     }
                 ]
-            },
-            {
-                "index_number": "64021",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G02",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "ART-01-08",
-                        "remark": ""
-                    }
-                ]
             }
         ]
     },
     {
-        "course_code": "DF3010",
-        "title": "EXPERIMENTAL FILM PRODUCTION*~",
+        "course_code": "DF3005",
+        "title": "AUDIO POST-PRODUCTION FOR FILM*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
@@ -418,7 +502,7 @@
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "MON",
+                        "day": "FRI",
                         "time": "1330-1620",
                         "venue": "ART-01-12",
                         "remark": ""
@@ -428,8 +512,8 @@
         ]
     },
     {
-        "course_code": "DF3012",
-        "title": "FILM DIRECTING*~",
+        "course_code": "DF3011",
+        "title": "ADVANCED DIRECTING FOR FILM*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
@@ -440,44 +524,9 @@
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "ART-01-19",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "64025",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G02",
-                        "day": "TUE",
+                        "day": "MON",
                         "time": "1330-1620",
                         "venue": "ART-01-19",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DF3013",
-        "title": "SUSTAINABLE PRODUCING FOR FILM & MEDIA*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Art, Design & Media (ADM)",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "64026",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "THU",
-                        "time": "1330-1620",
-                        "venue": "ART-02-23A",
                         "remark": ""
                     }
                 ]
@@ -492,14 +541,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64027",
+                "index_number": "64025",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
                         "day": "WED",
                         "time": "0930-1220",
-                        "venue": "ART-B1-14",
+                        "venue": "ART-B1-13",
                         "remark": ""
                     }
                 ]
@@ -507,33 +556,64 @@
         ]
     },
     {
-        "course_code": "DM2000",
-        "title": "INTERACTIVE I*~",
+        "course_code": "DF5002",
+        "title": "CINEMATOGRAPHY II*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
         "indexes": [
             {
-                "index_number": "64028",
+                "index_number": "64026",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "THU",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ART-01-19",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DM2006",
+        "title": "NARRATIVES FOR INTERACTION*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63050",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "TUE",
                         "time": "0930-1220",
                         "venue": "ART-01-11A",
                         "remark": ""
                     }
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "DM2007",
+        "title": "INTERACTIVE II*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
             {
-                "index_number": "64029",
+                "index_number": "63051",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "THU",
-                        "time": "0930-1220",
+                        "day": "MON",
+                        "time": "1330-1620",
                         "venue": "ART-01-11A",
                         "remark": ""
                     }
@@ -549,24 +629,11 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64030",
+                "index_number": "64007",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "ART-02-17",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "64031",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G02",
                         "day": "FRI",
                         "time": "1330-1620",
                         "venue": "ART-02-17",
@@ -584,7 +651,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64032",
+                "index_number": "63052",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -599,21 +666,21 @@
         ]
     },
     {
-        "course_code": "DM3008",
-        "title": "GENERATIVE ART*~#",
+        "course_code": "DM3009",
+        "title": "AUDIO-VISUAL CREATIVE CODING*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
         "indexes": [
             {
-                "index_number": "64033",
+                "index_number": "63053",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "MON",
-                        "time": "1630-1920",
-                        "venue": "ART-02-17",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ART-01-11A",
                         "remark": ""
                     }
                 ]
@@ -621,19 +688,19 @@
         ]
     },
     {
-        "course_code": "DM3013",
-        "title": "INTERACTIVE SPACES*~",
+        "course_code": "DM3015",
+        "title": "INTERACTIVE ENVIRONMENTS*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
         "indexes": [
             {
-                "index_number": "63051",
+                "index_number": "63055",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "MON",
+                        "day": "WED",
                         "time": "0930-1220",
                         "venue": "ART-01-11A",
                         "remark": ""
@@ -643,20 +710,20 @@
         ]
     },
     {
-        "course_code": "DM3014",
-        "title": "INTERACTIVE DEVICES*~",
+        "course_code": "DM5000",
+        "title": "CREATIVE ROBOTICS*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
         "indexes": [
             {
-                "index_number": "64034",
+                "index_number": "64008",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "MON",
-                        "time": "1330-1620",
+                        "day": "TUE",
+                        "time": "1630-1920",
                         "venue": "ART-01-11A",
                         "remark": ""
                     }
@@ -672,24 +739,11 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64037",
+                "index_number": "64027",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "ART-02-26",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "64038",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G02",
                         "day": "TUE",
                         "time": "1630-1920",
                         "venue": "ART-02-26",
@@ -698,11 +752,11 @@
                 ]
             },
             {
-                "index_number": "64039",
+                "index_number": "64028",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "G03",
+                        "group": "G02",
                         "day": "THU",
                         "time": "1330-1620",
                         "venue": "ART-02-26",
@@ -720,7 +774,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64040",
+                "index_number": "64029",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -735,6 +789,28 @@
         ]
     },
     {
+        "course_code": "DP2005",
+        "title": "PHOTOGRAPHY: COLOUR & CONTEXT*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "64030",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "ART-02-26",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "DP2006",
         "title": "PRINCIPLES OF LIGHTING*~",
         "academic_units": "3.0 AU",
@@ -742,7 +818,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64041",
+                "index_number": "64031",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -755,7 +831,7 @@
                 ]
             },
             {
-                "index_number": "64042",
+                "index_number": "64032",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -777,7 +853,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64043",
+                "index_number": "64033",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -792,14 +868,80 @@
         ]
     },
     {
-        "course_code": "DP3000",
-        "title": "PHOTOGRAPHIC MEDIA & PRESENTATION*~",
+        "course_code": "DP2011",
+        "title": "PHOTOGRAPHY: LIGHT & LOCATION*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
         "indexes": [
             {
-                "index_number": "64044",
+                "index_number": "63120",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ART-02-24B",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DP3008",
+        "title": "LOCATION EXPERIENCES IN PHOTOGRAPHY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63121",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "FRI",
+                        "time": "1630-1920",
+                        "venue": "ART-02-26",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DP3011",
+        "title": "DOCUMENTARY PRACTICES*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "64034",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "TUE",
+                        "time": "1630-1920",
+                        "venue": "ART-02-30",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DP4001",
+        "title": "EXTENDED PHOTOGRAPHY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63122",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -807,28 +949,6 @@
                         "day": "THU",
                         "time": "1330-1620",
                         "venue": "ART-02-30",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DP3010",
-        "title": "MOVING IMAGE FOR MEDIA ARTISTS*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Art, Design & Media (ADM)",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "64045",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "ART-02-26",
                         "remark": ""
                     }
                 ]
@@ -843,20 +963,20 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64046",
+                "index_number": "64035",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
                         "day": "TUE",
-                        "time": "1330-1620",
+                        "time": "0930-1220",
                         "venue": "ART-02-30",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "64047",
+                "index_number": "64036",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -869,12 +989,12 @@
                 ]
             },
             {
-                "index_number": "64048",
+                "index_number": "64037",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G03",
-                        "day": "FRI",
+                        "day": "WED",
                         "time": "1330-1620",
                         "venue": "ART-02-30",
                         "remark": ""
@@ -884,19 +1004,19 @@
         ]
     },
     {
-        "course_code": "DR2001",
-        "title": "PRODUCT DESIGN I*~",
+        "course_code": "DR2000",
+        "title": "CONCEPTUAL DESIGN*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
         "indexes": [
             {
-                "index_number": "63100",
+                "index_number": "64009",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "FRI",
+                        "day": "WED",
                         "time": "0930-1220",
                         "venue": "ART-B1-22",
                         "remark": ""
@@ -906,19 +1026,63 @@
         ]
     },
     {
-        "course_code": "DR2002",
-        "title": "EMERGING PRODUCT DESIGN PRACTICES*~",
+        "course_code": "DR2008",
+        "title": "DESIGN FUTURES & EXPERIENCES*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
         "indexes": [
             {
-                "index_number": "64049",
+                "index_number": "63071",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
                         "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ART-B1-17A",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DR3002",
+        "title": "COMPUTER AIDED DESIGN II*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "64010",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ART-B1-23",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DR3008",
+        "title": "ADVANCED DEVELOPMENT & PROTOTYPING*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63073",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "WED",
                         "time": "0930-1220",
                         "venue": "ART-B1-23",
                         "remark": ""
@@ -928,21 +1092,21 @@
         ]
     },
     {
-        "course_code": "DR2005",
-        "title": "COMPUTER AIDED DESIGN WORKSHOP I*~",
+        "course_code": "DR5000",
+        "title": "SURFACE DESIGN*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
         "indexes": [
             {
-                "index_number": "63101",
+                "index_number": "64011",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "WED",
+                        "day": "THU",
                         "time": "0930-1220",
-                        "venue": "ART-B1-23",
+                        "venue": "ART-B1-22",
                         "remark": ""
                     }
                 ]
@@ -957,14 +1121,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64050",
+                "index_number": "64012",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
                         "day": "WED",
                         "time": "0930-1220",
-                        "venue": "LHN-TR+08",
+                        "venue": "LHN-TR+13",
                         "remark": ""
                     }
                 ]
@@ -972,18 +1136,136 @@
         ]
     },
     {
-        "course_code": "DT2000",
-        "title": "BASIC PRINCIPLES OF MOTION*~",
+        "course_code": "DR5004",
+        "title": "DESIGN & SYSTEMS THINKING*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
         "indexes": [
             {
-                "index_number": "63150",
+                "index_number": "64013",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
+                        "day": "MON",
+                        "time": "1630-1920",
+                        "venue": "ART-B1-17A",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DS1100",
+        "title": "TRANSVERSAL STUDIO: FORM & SPACE~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63021",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ART-B1-22",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63022",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G02",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "ART-B1-22",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DS1101",
+        "title": "TRANSVERSAL STUDIO: SENSE & INTERACTION~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63023",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "ART-01-11A",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63024",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G02",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ART-01-11A",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63025",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G03",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "ART-01-11A",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DT1100",
+        "title": "DYNAMIC DRAWING & MOTION~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63026",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ART-B1-05F",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63027",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G02",
                         "day": "MON",
                         "time": "1330-1620",
                         "venue": "ART-B1-04A",
@@ -992,13 +1274,74 @@
                 ]
             },
             {
-                "index_number": "63151",
+                "index_number": "63028",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G03",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ART-B1-05F",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DT1101",
+        "title": "SEQUENTIAL ART~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63029",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ART-B1-04A",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63030",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G02",
-                        "day": "THU",
-                        "time": "0930-1220",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ART-B1-04A",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63031",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G03",
+                        "day": "FRI",
+                        "time": "1330-1620",
+                        "venue": "ART-B1-04A",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63032",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G04",
+                        "day": "FRI",
+                        "time": "1630-1920",
                         "venue": "ART-B1-04A",
                         "remark": ""
                     }
@@ -1007,33 +1350,68 @@
         ]
     },
     {
-        "course_code": "DT2001",
-        "title": "3D PRODUCTION*~",
+        "course_code": "DT1102",
+        "title": "GAMEPLAY~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
         "indexes": [
             {
-                "index_number": "63152",
+                "index_number": "63033",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
                         "day": "WED",
-                        "time": "1930-2220",
-                        "venue": "ART-B1-05F",
+                        "time": "0930-1220",
+                        "venue": "ART-02-17",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "63153",
+                "index_number": "63034",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G02",
-                        "day": "THU",
-                        "time": "1930-2220",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ART-02-17",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63035",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G03",
+                        "day": "WED",
+                        "time": "1630-1920",
+                        "venue": "ART-02-17",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DT2005",
+        "title": "LIGHTING & RENDERING PIPELINE*~#",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63140",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "TUE",
+                        "time": "1630-1920",
                         "venue": "ART-B1-05F",
                         "remark": ""
                     }
@@ -1042,21 +1420,34 @@
         ]
     },
     {
-        "course_code": "DT2007",
-        "title": "HISTORY & CULTURE OF ANIMATION, VFX & GAME*~",
+        "course_code": "DT2009",
+        "title": "STORYBOARDING & PRODUCTION DESIGN*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
         "indexes": [
             {
-                "index_number": "64051",
+                "index_number": "63141",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "MON",
                         "time": "1330-1620",
-                        "venue": "ART-B1-03",
+                        "venue": "ART-B1-05F",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63142",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G02",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ART-B1-04A",
                         "remark": ""
                     }
                 ]
@@ -1071,7 +1462,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "63154",
+                "index_number": "63144",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1086,21 +1477,21 @@
         ]
     },
     {
-        "course_code": "DT2011",
-        "title": "STOP MOTION PRINCIPLES*~",
+        "course_code": "DT2015",
+        "title": "ADVANCED 3D PRODUCTION*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
         "indexes": [
             {
-                "index_number": "63155",
+                "index_number": "63145",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "ART-B1-05A",
+                        "day": "TUE",
+                        "time": "1930-2220",
+                        "venue": "ART-B1-05G",
                         "remark": ""
                     }
                 ]
@@ -1115,83 +1506,35 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "63170",
+                "index_number": "63147",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ART-B1-14",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DT2019",
+        "title": "ANIMATION FOR GAMES II*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63148",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
                         "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "ART-B1-13",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DT2018",
-        "title": "ANIMATION FOR GAMES I*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Art, Design & Media (ADM)",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "63157",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "MON",
-                        "time": "1930-2220",
-                        "venue": "ART-B1-05G",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "63158",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G02",
-                        "day": "WED",
                         "time": "1630-1920",
-                        "venue": "ART-B1-05G",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DT2020",
-        "title": "GAME DESIGN I*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Art, Design & Media (ADM)",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "63159",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "ART-B1-05G",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "63160",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G02",
-                        "day": "MON",
-                        "time": "1330-1620",
                         "venue": "ART-B1-05G",
                         "remark": ""
                     }
@@ -1207,14 +1550,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "63161",
+                "index_number": "63149",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "TUE",
-                        "time": "1930-2220",
-                        "venue": "ART-B1-05F",
+                        "day": "MON",
+                        "time": "1630-1920",
+                        "venue": "ART-B1-05G",
                         "remark": ""
                     }
                 ]
@@ -1229,14 +1572,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "63162",
+                "index_number": "63151",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "WED",
+                        "day": "TUE",
                         "time": "1930-2220",
-                        "venue": "ART-B1-05G",
+                        "venue": "ART-B1-05F",
                         "remark": ""
                     }
                 ]
@@ -1251,12 +1594,12 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "63163",
+                "index_number": "63155",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "TUE",
+                        "day": "WED",
                         "time": "1630-1920",
                         "venue": "ART-B1-05G",
                         "remark": ""
@@ -1266,21 +1609,21 @@
         ]
     },
     {
-        "course_code": "DT3017",
-        "title": "GAME SEMINAR*~",
+        "course_code": "DT3014",
+        "title": "GAME DESIGN II*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
         "indexes": [
             {
-                "index_number": "63167",
+                "index_number": "63160",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "FRI",
+                        "day": "TUE",
                         "time": "0930-1220",
-                        "venue": "ART-B1-05G",
+                        "venue": "ART-02-17",
                         "remark": ""
                     }
                 ]
@@ -1288,21 +1631,65 @@
         ]
     },
     {
-        "course_code": "DT5001",
-        "title": "GRAPHIC STORYTELLING*~",
+        "course_code": "DT3015",
+        "title": "STOP MOTION SEMINAR*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
         "indexes": [
             {
-                "index_number": "63169",
+                "index_number": "63161",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
                         "day": "THU",
                         "time": "1330-1620",
-                        "venue": "ART-B1-04A",
+                        "venue": "ART-B1-05A",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DT3016",
+        "title": "GAME JAM*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63162",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ART-02-17",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DT5000",
+        "title": "DIGITAL SCULPTING*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63163",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ART-B1-05G",
                         "remark": ""
                     }
                 ]
@@ -1317,13 +1704,26 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "63168",
+                "index_number": "63164",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "THU",
+                        "day": "FRI",
                         "time": "1330-1620",
+                        "venue": "ART-B1-05G",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "64039",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G02",
+                        "day": "FRI",
+                        "time": "1630-1920",
                         "venue": "ART-B1-05G",
                         "remark": ""
                     }
@@ -1339,20 +1739,20 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64052",
+                "index_number": "63165",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "WED",
-                        "time": "0930-1220",
+                        "day": "THU",
+                        "time": "1330-1620",
                         "venue": "ART-B1-05F",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "64053",
+                "index_number": "63166",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1367,95 +1767,21 @@
         ]
     },
     {
-        "course_code": "DV2000",
-        "title": "TYPOGRAPHY I*~",
+        "course_code": "DT5004",
+        "title": "FUNDAMENTALS OF IMMERSIVE 360 DEGREES & VR EXPERIENCES*~",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM)",
         "exam": null,
         "indexes": [
             {
-                "index_number": "63200",
+                "index_number": "63167",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "ART-02-23B",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "63201",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G02",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "ART-01-02",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "63202",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G03",
                         "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "ART-02-02A",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DV2001",
-        "title": "VISUAL COMMUNICATION I*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Art, Design & Media (ADM)",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "63203",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "ART-02-02A",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "63204",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G02",
-                        "day": "TUE",
                         "time": "1330-1620",
-                        "venue": "ART-02-02A",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "63205",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G03",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "ART-02-23B",
+                        "venue": "ART-B1-05G",
                         "remark": ""
                     }
                 ]
@@ -1470,7 +1796,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "63206",
+                "index_number": "63090",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1492,27 +1818,49 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "63207",
+                "index_number": "63091",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
                         "day": "THU",
                         "time": "1330-1620",
-                        "venue": "ART-02-02A",
+                        "venue": "ART-01-02",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "64054",
+                "index_number": "64014",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
                         "day": "THU",
                         "time": "1330-1620",
-                        "venue": "ART-02-02A",
+                        "venue": "ART-01-02",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DV2006",
+        "title": "DESIGNED EXPERIENCES*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63098",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "TUE",
+                        "time": "1630-1920",
+                        "venue": "ART-02-23B",
                         "remark": ""
                     }
                 ]
@@ -1527,26 +1875,52 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "32638",
+                "index_number": "32362",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "G1",
-                        "day": "FRI",
-                        "time": "1630-1920",
+                        "group": "EE01",
+                        "day": "TUE",
+                        "time": "1830-2120",
+                        "venue": "ART-02-21",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "32363",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "EE02",
+                        "day": "THU",
+                        "time": "1830-2120",
                         "venue": "S2.2-B4-04",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "63208",
+                "index_number": "63180",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "G1",
-                        "day": "FRI",
-                        "time": "1630-1920",
+                        "group": "EE01",
+                        "day": "TUE",
+                        "time": "1830-2120",
+                        "venue": "ART-02-21",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63181",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "EE02",
+                        "day": "THU",
+                        "time": "1830-2120",
                         "venue": "S2.2-B4-04",
                         "remark": ""
                     }
@@ -1562,14 +1936,36 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "63215",
+                "index_number": "63103",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "TUE",
+                        "day": "WED",
                         "time": "1630-1920",
                         "venue": "ART-02-02B",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DV5002",
+        "title": "PACKAGING DESIGN*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63104",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ART-01-02",
                         "remark": ""
                     }
                 ]

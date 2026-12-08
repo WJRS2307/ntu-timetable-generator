@@ -1,0 +1,309 @@
+[
+    {
+        "course_code": "CC0002",
+        "title": "NAVIGATING THE DIGITAL WORLD",
+        "academic_units": "2.0 AU",
+        "school_category": "Mechanical Engineering (ME)(PartTime) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "26501",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "THU",
+                        "time": "1900-2050",
+                        "venue": "LHS-TR+35",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "THU",
+                        "time": "1900-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HW0288",
+        "title": "ENGINEERING COMMUNICATION",
+        "academic_units": "2.0 AU",
+        "school_category": "Mechanical Engineering (ME)(PartTime) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "26506",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "THU",
+                        "time": "1900-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "THU",
+                        "time": "1900-2050",
+                        "venue": "LHN-TR+18",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "26507",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MAPT2",
+                        "day": "THU",
+                        "time": "1900-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MAPT2",
+                        "day": "THU",
+                        "time": "1900-2050",
+                        "venue": "LHN-TR+20",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA0218",
+        "title": "INTRODUCTION TO DATA SCIENCE & ARTIFICIAL INTELLIGENCE*",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME)(PartTime) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "26508",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "TUE",
+                        "time": "1900-1950",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1,3-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "TUE",
+                        "time": "1900-1950",
+                        "venue": "TR103",
+                        "remark": "Teaching Wk2"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "TUE",
+                        "time": "1900-1950",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "PT1",
+                        "day": "TUE",
+                        "time": "2000-2150",
+                        "venue": "N3.2-01-34",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "26509",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "TUE",
+                        "time": "1900-1950",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1,3-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "TUE",
+                        "time": "1900-1950",
+                        "venue": "TR103",
+                        "remark": "Teaching Wk2"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "TUE",
+                        "time": "1900-1950",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "PT2",
+                        "day": "TUE",
+                        "time": "2000-2150",
+                        "venue": "N3.2-01-34",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA3002",
+        "title": "SOLID MECHANICS & VIBRATION",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME)(PartTime) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "26517",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "WED",
+                        "time": "1900-2050",
+                        "venue": "LHN-TR+37",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "WED",
+                        "time": "1900-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "PT1",
+                        "day": "WED",
+                        "time": "2100-2150",
+                        "venue": "LHN-TR+37",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "PT1",
+                        "day": "WED",
+                        "time": "2100-2150",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA3004",
+        "title": "MATHEMATICAL METHODS IN ENGINEERING",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME)(PartTime) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "26518",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "MON",
+                        "time": "1900-2050",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "MON",
+                        "time": "1900-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "PT1",
+                        "day": "MON",
+                        "time": "2100-2150",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "PT1",
+                        "day": "MON",
+                        "time": "2100-2150",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA3006",
+        "title": "FLUID MECHANICS",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME)(PartTime) Year 3",
+        "exam": {
+            "date": "26 November 2026",
+            "day": "Thursday",
+            "time": "5.00 pm",
+            "duration": "2 hr 30 min"
+        },
+        "indexes": [
+            {
+                "index_number": "26519",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "WED",
+                        "time": "1900-2050",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "WED",
+                        "time": "1900-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "PT1",
+                        "day": "WED",
+                        "time": "2100-2150",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "PT1",
+                        "day": "WED",
+                        "time": "2100-2150",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    }
+]

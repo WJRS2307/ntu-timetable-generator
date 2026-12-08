@@ -1,0 +1,506 @@
+[
+    {
+        "course_code": "CC0001",
+        "title": "INQUIRY & COMMUNICATION IN AN INTERDISCIPLINARY WORLD",
+        "academic_units": "2.0 AU",
+        "school_category": "Electrical & Electronic Engineering (EEE)(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "37551",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "EPT1",
+                        "day": "TUE",
+                        "time": "1900-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "EPT1",
+                        "day": "TUE",
+                        "time": "1900-2050",
+                        "venue": "LHS-TR+37",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "37552",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "EPT2",
+                        "day": "TUE",
+                        "time": "1900-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "EPT2",
+                        "day": "TUE",
+                        "time": "1900-2050",
+                        "venue": "LHN-TR+24",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "37553",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "EPT3",
+                        "day": "TUE",
+                        "time": "1900-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "EPT3",
+                        "day": "TUE",
+                        "time": "1900-2050",
+                        "venue": "LHS-TR+39",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CC0002",
+        "title": "NAVIGATING THE DIGITAL WORLD",
+        "academic_units": "2.0 AU",
+        "school_category": "Electrical & Electronic Engineering (EEE)(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "26501",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "THU",
+                        "time": "1900-2050",
+                        "venue": "LHS-TR+35",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "THU",
+                        "time": "1900-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CC0006",
+        "title": "SUSTAINABILITY: SOCIETY, ECONOMY & ENVIRONMENT",
+        "academic_units": "3.0 AU",
+        "school_category": "Electrical & Electronic Engineering (EEE)(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "26502",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "THU",
+                        "time": "1900-2050",
+                        "venue": "TR102",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "THU",
+                        "time": "1900-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CC0007",
+        "title": "SCIENCE & TECHNOLOGY FOR HUMANITY",
+        "academic_units": "3.0 AU",
+        "school_category": "Electrical & Electronic Engineering (EEE)(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "26503",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "FRI",
+                        "time": "1900-2050",
+                        "venue": "LHS-TR+38",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "FRI",
+                        "time": "1900-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "EE2073",
+        "title": "INTRODUCTION TO EEE DESIGN & PROJECT",
+        "academic_units": "2.0 AU",
+        "school_category": "Electrical & Electronic Engineering (EEE)(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "37560",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EPLE",
+                        "day": "THU",
+                        "time": "1930-2120",
+                        "venue": "LHS-LT",
+                        "remark": "Teaching Wk1,2"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EPLE",
+                        "day": "SAT",
+                        "time": "1930-2020",
+                        "venue": "RECORDED",
+                        "remark": "Teaching Wk1,2"
+                    },
+                    {
+                        "type": "PRJ",
+                        "group": "EPJ01",
+                        "day": "FRI",
+                        "time": "1900-2150",
+                        "venue": "S2-B4C-16",
+                        "remark": "Teaching Wk2,3,5-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "37561",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EPLE",
+                        "day": "THU",
+                        "time": "1930-2120",
+                        "venue": "LHS-LT",
+                        "remark": "Teaching Wk1,2"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EPLE",
+                        "day": "SAT",
+                        "time": "1930-2020",
+                        "venue": "RECORDED",
+                        "remark": "Teaching Wk1,2"
+                    },
+                    {
+                        "type": "PRJ",
+                        "group": "EPJ02",
+                        "day": "FRI",
+                        "time": "1900-2150",
+                        "venue": "S2-B4C-16",
+                        "remark": "Teaching Wk2,3,5-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "EE2103",
+        "title": "SEMICONDUCTOR FUNDAMENTALS",
+        "academic_units": "3.0 AU",
+        "school_category": "Electrical & Electronic Engineering (EEE)(PartTime) Year 2",
+        "exam": {
+            "date": "25 November 2026",
+            "day": "Wednesday",
+            "time": "1.00 pm",
+            "duration": "2 hr"
+        },
+        "indexes": [
+            {
+                "index_number": "37565",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EPLE",
+                        "day": "MON",
+                        "time": "2000-2150",
+                        "venue": "LT10",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EPLE",
+                        "day": "MON",
+                        "time": "2000-2150",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "EPT1",
+                        "day": "MON",
+                        "time": "1900-1950",
+                        "venue": "TR+62",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "EPT1",
+                        "day": "MON",
+                        "time": "1900-1950",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "EPL1",
+                        "day": "THU",
+                        "time": "1900-2150",
+                        "venue": "S2-B4A-04",
+                        "remark": "Teaching Wk5,9"
+                    }
+                ]
+            },
+            {
+                "index_number": "37566",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EPLE",
+                        "day": "MON",
+                        "time": "2000-2150",
+                        "venue": "LT10",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EPLE",
+                        "day": "MON",
+                        "time": "2000-2150",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "EPT2",
+                        "day": "MON",
+                        "time": "1900-1950",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "EPT2",
+                        "day": "MON",
+                        "time": "1900-1950",
+                        "venue": "TR+63",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "EPL2",
+                        "day": "THU",
+                        "time": "1900-2150",
+                        "venue": "S2-B4A-04",
+                        "remark": "Teaching Wk6,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "37567",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EPLE",
+                        "day": "MON",
+                        "time": "2000-2150",
+                        "venue": "LT10",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EPLE",
+                        "day": "MON",
+                        "time": "2000-2150",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "EPT3",
+                        "day": "MON",
+                        "time": "1900-1950",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "EPT3",
+                        "day": "MON",
+                        "time": "1900-1950",
+                        "venue": "TR+64",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "EPL3",
+                        "day": "THU",
+                        "time": "1900-2150",
+                        "venue": "S2-B4A-04",
+                        "remark": "Teaching Wk7,10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "EG1001",
+        "title": "ENGINEERS IN SOCIETY",
+        "academic_units": "2.0 AU",
+        "school_category": "Electrical & Electronic Engineering (EEE)(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "26504",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "MPLE",
+                        "day": "SAT",
+                        "time": "2000-2150",
+                        "venue": "RECORDED",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "FRI",
+                        "time": "1900-1950",
+                        "venue": "LHN-TR+16",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "FRI",
+                        "time": "1900-1950",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "IE2107",
+        "title": "ENGINEERING MATHEMATICS II~",
+        "academic_units": "3.0 AU",
+        "school_category": "Electrical & Electronic Engineering (EEE)(PartTime) Year 2",
+        "exam": {
+            "date": "23 November 2026",
+            "day": "Monday",
+            "time": "1.00 pm",
+            "duration": "2 hr"
+        },
+        "indexes": [
+            {
+                "index_number": "37580",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EPLE",
+                        "day": "WED",
+                        "time": "1900-2020",
+                        "venue": "LHS-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EPLE",
+                        "day": "WED",
+                        "time": "1900-2020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "EPT1",
+                        "day": "WED",
+                        "time": "2030-2150",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "EPT1",
+                        "day": "WED",
+                        "time": "2030-2150",
+                        "venue": "TR103",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "37581",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EPLE",
+                        "day": "WED",
+                        "time": "1900-2020",
+                        "venue": "LHS-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EPLE",
+                        "day": "WED",
+                        "time": "1900-2020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "EPT2",
+                        "day": "WED",
+                        "time": "2030-2150",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "EPT2",
+                        "day": "WED",
+                        "time": "2030-2150",
+                        "venue": "TR+91",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    }
+]

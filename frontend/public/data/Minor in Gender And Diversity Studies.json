@@ -1,20 +1,20 @@
 [
     {
-        "course_code": "CS4321",
-        "title": "DIGITAL INCLUSION & DISABILITY:TECH, INCL. DES & SOC FUTURES*~",
+        "course_code": "CS4312",
+        "title": "WOMEN IN FILM & TV INDUSTRIES*~",
         "academic_units": "4.0 AU",
         "school_category": "Minor in Gender And Diversity Studies",
         "exam": null,
         "indexes": [
             {
-                "index_number": "06096",
+                "index_number": "06076",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "MON",
-                        "time": "1030-1320",
-                        "venue": "MEDIA C-L",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "CS-TR+9",
                         "remark": ""
                     }
                 ]
@@ -22,65 +22,71 @@
         ]
     },
     {
-        "course_code": "HC4013",
-        "title": "GENDER & SEXUALITY IN CHINESE LITERATURE*~",
-        "academic_units": "4.0 AU",
+        "course_code": "HG2023",
+        "title": "LANGUAGE & GENDER*~",
+        "academic_units": "3.0 AU",
         "school_category": "Minor in Gender And Diversity Studies",
         "exam": null,
         "indexes": [
             {
-                "index_number": "17024",
+                "index_number": "17416",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "THU",
-                        "time": "1430-1720",
-                        "venue": "HSSSEMRM4",
-                        "remark": ""
+                        "time": "1330-1620",
+                        "venue": "LHS-TR+47",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HH3019",
-        "title": "HISTORY OF THE BODY*~",
+        "course_code": "HL3016",
+        "title": "GENDER & SEXUALITY STUDIES*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Gender And Diversity Studies",
-        "exam": {
-            "date": "25 November 2026",
-            "day": "Wednesday",
-            "time": "1.00 pm",
-            "duration": "2 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "17623",
+                "index_number": "17239",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "LHS-TR+31",
-                        "remark": ""
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "HSSSEMRM9",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HL3012",
-        "title": "THE DISCOURSE OF LOVE*~",
+        "course_code": "HL3040",
+        "title": "GENDER & DIVERSITY*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Gender And Diversity Studies",
-        "exam": {
-            "date": "26 November 2026",
-            "day": "Thursday",
-            "time": "9.00 am",
-            "duration": "2 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
                 "index_number": "17241",
@@ -88,10 +94,78 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "WED",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "HSS-TR+1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HQ5010",
+        "title": "INTRODUCTION TO GENDER & DIVERSITY*~#",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Gender And Diversity Studies",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "17249",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
                         "time": "1330-1620",
-                        "venue": "LHS-TR+55",
-                        "remark": ""
+                        "venue": "LHS-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HY2025",
+        "title": "MEDICAL ETHICS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Gender And Diversity Studies",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "17806",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "TR+112",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

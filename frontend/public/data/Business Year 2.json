@@ -4,15 +4,10 @@
         "title": "DECISION MAKING WITH PROGRAMMING & ANALYTICS*~#",
         "academic_units": "3.0 AU",
         "school_category": "Business Year 2",
-        "exam": {
-            "date": "24 November 2026",
-            "day": "Tuesday",
-            "time": "5.00 pm",
-            "duration": "1 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "00458",
+                "index_number": "00540",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -20,12 +15,20 @@
                         "day": "MON",
                         "time": "0830-1020",
                         "venue": "S4-SR21",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00459",
+                "index_number": "00541",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -33,12 +36,20 @@
                         "day": "MON",
                         "time": "1030-1220",
                         "venue": "S4-SR21",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00460",
+                "index_number": "00542",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -46,12 +57,20 @@
                         "day": "MON",
                         "time": "1430-1620",
                         "venue": "S4-SR4",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00461",
+                "index_number": "00543",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -59,12 +78,20 @@
                         "day": "MON",
                         "time": "1630-1820",
                         "venue": "S4-SR4",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "4",
+                        "day": "MON",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00462",
+                "index_number": "00544",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -72,12 +99,20 @@
                         "day": "TUE",
                         "time": "0830-1020",
                         "venue": "S4-SR2",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "5",
+                        "day": "TUE",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00463",
+                "index_number": "00545",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -85,12 +120,20 @@
                         "day": "TUE",
                         "time": "1030-1220",
                         "venue": "S4-SR2",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "6",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00464",
+                "index_number": "00546",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -98,137 +141,225 @@
                         "day": "TUE",
                         "time": "1430-1620",
                         "venue": "S4-SR14",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "7",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00465",
+                "index_number": "00547",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "8",
                         "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "S4-SR14",
-                        "remark": ""
+                        "time": "1430-1620",
+                        "venue": "S4-SR9",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "8",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00466",
+                "index_number": "00548",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "9",
                         "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "S4-SR21",
-                        "remark": ""
+                        "time": "1630-1820",
+                        "venue": "S4-SR14",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "9",
+                        "day": "TUE",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00467",
+                "index_number": "00549",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "10",
-                        "day": "FRI",
-                        "time": "1430-1620",
-                        "venue": "S4-SR6",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "S4-SR21",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "10",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00468",
+                "index_number": "00550",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "11",
-                        "day": "FRI",
-                        "time": "1630-1820",
-                        "venue": "S4-SR6",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "S4-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "11",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00469",
+                "index_number": "00551",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "12",
-                        "day": "THU",
-                        "time": "0830-1020",
-                        "venue": "S4-SR2",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "S4-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "12",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00470",
+                "index_number": "00552",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "13",
                         "day": "THU",
                         "time": "1030-1220",
-                        "venue": "S4-SR2",
-                        "remark": ""
+                        "venue": "S4-SR17",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "13",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00471",
+                "index_number": "00553",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "14",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "S4-SR15",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "0830-1020",
+                        "venue": "S4-SR1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "14",
+                        "day": "FRI",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00472",
+                "index_number": "00554",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "15",
-                        "day": "THU",
-                        "time": "1630-1820",
-                        "venue": "S4-SR15",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "S4-SR1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "15",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00473",
+                "index_number": "00555",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "16",
-                        "day": "THU",
-                        "time": "0830-1020",
-                        "venue": "S4-SR1",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "1430-1620",
+                        "venue": "S4-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "16",
+                        "day": "FRI",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00474",
+                "index_number": "00556",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "17",
                         "day": "FRI",
-                        "time": "1030-1220",
-                        "venue": "S4-SR3",
-                        "remark": ""
+                        "time": "1630-1820",
+                        "venue": "S4-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "17",
+                        "day": "FRI",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -239,20 +370,15 @@
         "title": "BUSINESS OPERATIONS & PROCESS*#",
         "academic_units": "4.0 AU",
         "school_category": "Business Year 2",
-        "exam": {
-            "date": "25 November 2026",
-            "day": "Wednesday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "00569",
+                "index_number": "00630",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "FRI",
+                        "day": "MON",
                         "time": "0830-1120",
                         "venue": "FTR2",
                         "remark": "Teaching Wk6,7,10,11"
@@ -260,22 +386,22 @@
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "FRI",
+                        "day": "MON",
                         "time": "0830-1120",
-                        "venue": "S4-SR10",
+                        "venue": "S4-SR5",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "00570",
+                "index_number": "00631",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
                         "day": "MON",
                         "time": "0830-1120",
-                        "venue": "FTR",
+                        "venue": "FTR3",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
@@ -289,28 +415,28 @@
                 ]
             },
             {
-                "index_number": "00571",
+                "index_number": "00632",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "3",
-                        "day": "THU",
-                        "time": "0830-1120",
-                        "venue": "FTR",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "FTR3",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
                         "type": "SEM",
                         "group": "3",
-                        "day": "THU",
-                        "time": "0830-1120",
-                        "venue": "S4-SR8",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "S4-SR13",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "00572",
+                "index_number": "00633",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -331,40 +457,61 @@
                 ]
             },
             {
-                "index_number": "00573",
+                "index_number": "00634",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "5",
                         "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "FTR1",
+                        "time": "0830-1120",
+                        "venue": "FTR2",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
                         "type": "SEM",
                         "group": "5",
                         "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "S3-SR8",
+                        "time": "0830-1120",
+                        "venue": "S3-SR3",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "00574",
+                "index_number": "00635",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "6",
                         "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "FTR",
+                        "time": "0830-1120",
+                        "venue": "ITL-SA2",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
                         "type": "SEM",
                         "group": "6",
+                        "day": "TUE",
+                        "time": "0830-1120",
+                        "venue": "S4-SR20",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "00636",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "7",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "ITL-SA2",
+                        "remark": "Teaching Wk6,7,10,11"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "7",
                         "day": "TUE",
                         "time": "1430-1720",
                         "venue": "S3-SR6",
@@ -373,53 +520,53 @@
                 ]
             },
             {
-                "index_number": "00575",
+                "index_number": "00637",
                 "lessons": [
                     {
                         "type": "SEM",
-                        "group": "7",
-                        "day": "WED",
+                        "group": "8",
+                        "day": "TUE",
                         "time": "1430-1720",
                         "venue": "ITL-SA3",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
                         "type": "SEM",
-                        "group": "7",
-                        "day": "WED",
+                        "group": "8",
+                        "day": "TUE",
                         "time": "1430-1720",
-                        "venue": "S3-SR1",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00576",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "8",
-                        "day": "THU",
-                        "time": "0830-1120",
-                        "venue": "FTR1",
-                        "remark": "Teaching Wk6,7,10,11"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "8",
-                        "day": "THU",
-                        "time": "0830-1120",
                         "venue": "S3-SR8",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "00577",
+                "index_number": "00638",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "9",
+                        "day": "WED",
+                        "time": "0830-1120",
+                        "venue": "ITL-SA2",
+                        "remark": "Teaching Wk6,7,10,11"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "9",
+                        "day": "WED",
+                        "time": "0830-1120",
+                        "venue": "S3-SR1",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "00639",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "10",
                         "day": "WED",
                         "time": "0830-1120",
                         "venue": "FTR2",
@@ -427,7 +574,7 @@
                     },
                     {
                         "type": "SEM",
-                        "group": "9",
+                        "group": "10",
                         "day": "WED",
                         "time": "0830-1120",
                         "venue": "S3-SR4",
@@ -436,19 +583,40 @@
                 ]
             },
             {
-                "index_number": "00578",
+                "index_number": "00640",
                 "lessons": [
                     {
                         "type": "SEM",
-                        "group": "10",
+                        "group": "11",
                         "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "FTR",
+                        "time": "0830-1120",
+                        "venue": "ITL-SA3",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
                         "type": "SEM",
-                        "group": "10",
+                        "group": "11",
+                        "day": "WED",
+                        "time": "0830-1120",
+                        "venue": "S4-SR8",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "00641",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "12",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ITL-SA2",
+                        "remark": "Teaching Wk6,7,10,11"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "12",
                         "day": "WED",
                         "time": "1430-1720",
                         "venue": "S4-SR21",
@@ -457,54 +625,12 @@
                 ]
             },
             {
-                "index_number": "00579",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "11",
-                        "day": "TUE",
-                        "time": "0830-1120",
-                        "venue": "FTR1",
-                        "remark": "Teaching Wk6,7,10,11"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "11",
-                        "day": "TUE",
-                        "time": "0830-1120",
-                        "venue": "S4-SR19",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00580",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "12",
-                        "day": "TUE",
-                        "time": "0830-1120",
-                        "venue": "FTR2",
-                        "remark": "Teaching Wk6,7,10,11"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "12",
-                        "day": "TUE",
-                        "time": "0830-1120",
-                        "venue": "S3-SR8",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00581",
+                "index_number": "00642",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "13",
-                        "day": "THU",
+                        "day": "WED",
                         "time": "1430-1720",
                         "venue": "FTR2",
                         "remark": "Teaching Wk6,7,10,11"
@@ -512,114 +638,93 @@
                     {
                         "type": "SEM",
                         "group": "13",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "S4-SR15",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "00643",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "14",
                         "day": "THU",
                         "time": "1430-1720",
-                        "venue": "S4-SR21",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00582",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "14",
-                        "day": "FRI",
-                        "time": "1430-1720",
-                        "venue": "FTR",
+                        "venue": "FTR2",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
                         "type": "SEM",
                         "group": "14",
-                        "day": "FRI",
+                        "day": "THU",
                         "time": "1430-1720",
-                        "venue": "S3-SR6",
+                        "venue": "S4-SR2",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "00583",
+                "index_number": "00644",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "15",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "FTR3",
+                        "day": "FRI",
+                        "time": "0830-1120",
+                        "venue": "ITL-SA2",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
                         "type": "SEM",
                         "group": "15",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "S3-SR10",
+                        "day": "FRI",
+                        "time": "0830-1120",
+                        "venue": "S4-SR10",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "00584",
+                "index_number": "00645",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "16",
-                        "day": "THU",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "ITL-SA2",
+                        "remark": "Teaching Wk6,7,10,11"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "16",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "S3-SR3",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "00646",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "17",
+                        "day": "FRI",
                         "time": "1430-1720",
                         "venue": "ITL-SA3",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
                         "type": "SEM",
-                        "group": "16",
-                        "day": "THU",
-                        "time": "1430-1720",
-                        "venue": "S3-SR8",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00585",
-                "lessons": [
-                    {
-                        "type": "SEM",
                         "group": "17",
-                        "day": "WED",
-                        "time": "0830-1120",
-                        "venue": "ITL-SA1",
-                        "remark": "Teaching Wk6,7,10,11"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "17",
-                        "day": "WED",
-                        "time": "0830-1120",
-                        "venue": "S3-SR2",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00586",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "18",
-                        "day": "WED",
+                        "day": "FRI",
                         "time": "1430-1720",
-                        "venue": "ITL-SA1",
-                        "remark": "Teaching Wk6,7,10,11"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "18",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "S3-SR6",
+                        "venue": "S3-SR1",
                         "remark": ""
                     }
                 ]
@@ -631,20 +736,15 @@
         "title": "BUSINESS OPERATIONS & PROCESS~",
         "academic_units": "3.0 AU",
         "school_category": "Business Year 2",
-        "exam": {
-            "date": "25 November 2026",
-            "day": "Wednesday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "00591",
+                "index_number": "00650",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "FRI",
+                        "day": "MON",
                         "time": "0830-1120",
                         "venue": "FTR2",
                         "remark": "Teaching Wk6,7,10,11"
@@ -652,22 +752,22 @@
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "FRI",
+                        "day": "MON",
                         "time": "0830-1120",
-                        "venue": "S4-SR10",
+                        "venue": "S4-SR5",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "00592",
+                "index_number": "00651",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
                         "day": "MON",
                         "time": "0830-1120",
-                        "venue": "FTR",
+                        "venue": "FTR3",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
@@ -681,28 +781,28 @@
                 ]
             },
             {
-                "index_number": "00593",
+                "index_number": "00652",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "3",
-                        "day": "THU",
-                        "time": "0830-1120",
-                        "venue": "FTR",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "FTR3",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
                         "type": "SEM",
                         "group": "3",
-                        "day": "THU",
-                        "time": "0830-1120",
-                        "venue": "S4-SR8",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "S4-SR13",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "00594",
+                "index_number": "00653",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -723,40 +823,61 @@
                 ]
             },
             {
-                "index_number": "00595",
+                "index_number": "00654",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "5",
                         "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "FTR1",
+                        "time": "0830-1120",
+                        "venue": "FTR2",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
                         "type": "SEM",
                         "group": "5",
                         "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "S3-SR8",
+                        "time": "0830-1120",
+                        "venue": "S3-SR3",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "00596",
+                "index_number": "00655",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "6",
                         "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "FTR",
+                        "time": "0830-1120",
+                        "venue": "ITL-SA2",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
                         "type": "SEM",
                         "group": "6",
+                        "day": "TUE",
+                        "time": "0830-1120",
+                        "venue": "S4-SR20",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "00656",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "7",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "ITL-SA2",
+                        "remark": "Teaching Wk6,7,10,11"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "7",
                         "day": "TUE",
                         "time": "1430-1720",
                         "venue": "S3-SR6",
@@ -765,53 +886,53 @@
                 ]
             },
             {
-                "index_number": "00597",
+                "index_number": "00657",
                 "lessons": [
                     {
                         "type": "SEM",
-                        "group": "7",
-                        "day": "WED",
+                        "group": "8",
+                        "day": "TUE",
                         "time": "1430-1720",
                         "venue": "ITL-SA3",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
                         "type": "SEM",
-                        "group": "7",
-                        "day": "WED",
+                        "group": "8",
+                        "day": "TUE",
                         "time": "1430-1720",
-                        "venue": "S3-SR1",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00598",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "8",
-                        "day": "THU",
-                        "time": "0830-1120",
-                        "venue": "FTR1",
-                        "remark": "Teaching Wk6,7,10,11"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "8",
-                        "day": "THU",
-                        "time": "0830-1120",
                         "venue": "S3-SR8",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "00599",
+                "index_number": "00658",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "9",
+                        "day": "WED",
+                        "time": "0830-1120",
+                        "venue": "ITL-SA2",
+                        "remark": "Teaching Wk6,7,10,11"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "9",
+                        "day": "WED",
+                        "time": "0830-1120",
+                        "venue": "S3-SR1",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "00659",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "10",
                         "day": "WED",
                         "time": "0830-1120",
                         "venue": "FTR2",
@@ -819,7 +940,7 @@
                     },
                     {
                         "type": "SEM",
-                        "group": "9",
+                        "group": "10",
                         "day": "WED",
                         "time": "0830-1120",
                         "venue": "S3-SR4",
@@ -828,19 +949,40 @@
                 ]
             },
             {
-                "index_number": "00600",
+                "index_number": "00660",
                 "lessons": [
                     {
                         "type": "SEM",
-                        "group": "10",
+                        "group": "11",
                         "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "FTR",
+                        "time": "0830-1120",
+                        "venue": "ITL-SA3",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
                         "type": "SEM",
-                        "group": "10",
+                        "group": "11",
+                        "day": "WED",
+                        "time": "0830-1120",
+                        "venue": "S4-SR8",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "00661",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "12",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ITL-SA2",
+                        "remark": "Teaching Wk6,7,10,11"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "12",
                         "day": "WED",
                         "time": "1430-1720",
                         "venue": "S4-SR21",
@@ -849,54 +991,12 @@
                 ]
             },
             {
-                "index_number": "00601",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "11",
-                        "day": "TUE",
-                        "time": "0830-1120",
-                        "venue": "FTR1",
-                        "remark": "Teaching Wk6,7,10,11"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "11",
-                        "day": "TUE",
-                        "time": "0830-1120",
-                        "venue": "S4-SR19",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00602",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "12",
-                        "day": "TUE",
-                        "time": "0830-1120",
-                        "venue": "FTR2",
-                        "remark": "Teaching Wk6,7,10,11"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "12",
-                        "day": "TUE",
-                        "time": "0830-1120",
-                        "venue": "S3-SR8",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00603",
+                "index_number": "00662",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "13",
-                        "day": "THU",
+                        "day": "WED",
                         "time": "1430-1720",
                         "venue": "FTR2",
                         "remark": "Teaching Wk6,7,10,11"
@@ -904,136 +1004,93 @@
                     {
                         "type": "SEM",
                         "group": "13",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "S4-SR15",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "00663",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "14",
                         "day": "THU",
                         "time": "1430-1720",
-                        "venue": "S4-SR21",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00604",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "14",
-                        "day": "FRI",
-                        "time": "1430-1720",
-                        "venue": "FTR",
+                        "venue": "FTR2",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
                         "type": "SEM",
                         "group": "14",
-                        "day": "FRI",
+                        "day": "THU",
                         "time": "1430-1720",
-                        "venue": "S3-SR6",
+                        "venue": "S4-SR2",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "00605",
+                "index_number": "00664",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "15",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "FTR3",
+                        "day": "FRI",
+                        "time": "0830-1120",
+                        "venue": "ITL-SA2",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
                         "type": "SEM",
                         "group": "15",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "S3-SR10",
+                        "day": "FRI",
+                        "time": "0830-1120",
+                        "venue": "S4-SR10",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "00606",
+                "index_number": "00665",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "16",
-                        "day": "THU",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "ITL-SA2",
+                        "remark": "Teaching Wk6,7,10,11"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "16",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "S3-SR3",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "00666",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "17",
+                        "day": "FRI",
                         "time": "1430-1720",
                         "venue": "ITL-SA3",
                         "remark": "Teaching Wk6,7,10,11"
                     },
                     {
                         "type": "SEM",
-                        "group": "16",
-                        "day": "THU",
-                        "time": "1430-1720",
-                        "venue": "S3-SR8",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00607",
-                "lessons": [
-                    {
-                        "type": "SEM",
                         "group": "17",
-                        "day": "WED",
-                        "time": "0830-1120",
-                        "venue": "ITL-SA1",
-                        "remark": "Teaching Wk6,7,10,11"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "17",
-                        "day": "WED",
-                        "time": "0830-1120",
-                        "venue": "S3-SR2",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00608",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "18",
-                        "day": "WED",
+                        "day": "FRI",
                         "time": "1430-1720",
-                        "venue": "ITL-SA1",
-                        "remark": "Teaching Wk6,7,10,11"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "18",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "S3-SR6",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HY0001",
-        "title": "ETHICS & MORAL REASONING",
-        "academic_units": "1.0 AU",
-        "school_category": "Business Year 2",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "17991",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "SAT",
-                        "time": "1130-1220",
-                        "venue": "",
+                        "venue": "S3-SR1",
                         "remark": ""
                     }
                 ]
@@ -1053,8 +1110,8 @@
                     {
                         "type": "SEM",
                         "group": "S1",
-                        "day": "WED",
-                        "time": "1430-1620",
+                        "day": "FRI",
+                        "time": "1130-1320",
                         "venue": "LHN-TR+33",
                         "remark": ""
                     }
@@ -1066,8 +1123,8 @@
                     {
                         "type": "SEM",
                         "group": "S2",
-                        "day": "WED",
-                        "time": "1630-1820",
+                        "day": "FRI",
+                        "time": "1430-1620",
                         "venue": "LHN-TR+33",
                         "remark": ""
                     }
@@ -1081,19 +1138,6 @@
                         "group": "S3",
                         "day": "TUE",
                         "time": "1430-1620",
-                        "venue": "LHN-TR+50",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "22133",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "S4",
-                        "day": "TUE",
-                        "time": "1730-1920",
                         "venue": "LHN-TR+50",
                         "remark": ""
                     }

@@ -7,15 +7,23 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "17029",
+                "index_number": "17026",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "TUE",
+                        "day": "MON",
                         "time": "0930-1220",
-                        "venue": "HSSSEMRM8",
-                        "remark": ""
+                        "venue": "HSSSEMRM4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -29,37 +37,83 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "17030",
+                "index_number": "17027",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "HSSSEMRM8",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "1030-1320",
+                        "venue": "LHS-TR+35",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HT5301",
-        "title": "LINGUISTICS, CULTURE & TRANSLATION*~",
+        "course_code": "HT5201",
+        "title": "TRANSLATION: TECHNIQUES & PRACTICES*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Translation",
         "exam": null,
         "indexes": [
             {
-                "index_number": "17031",
+                "index_number": "17028",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "HSS-TR+5",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1530-1820",
+                        "venue": "LHS-TR+44",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1530-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HT5302",
+        "title": "LITERARY TRANSLATION INTO CHINESE CONTEXT*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Translation",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "17029",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1030-1320",
+                        "venue": "HSSSEMRM8",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -73,15 +127,23 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "17033",
+                "index_number": "17030",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "THU",
-                        "time": "1430-1720",
-                        "venue": "HSS-TR+1",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "1530-1820",
+                        "venue": "HSSSEMRM4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "1530-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

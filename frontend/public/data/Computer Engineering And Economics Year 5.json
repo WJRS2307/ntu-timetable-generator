@@ -1,5 +1,333 @@
 [
     {
+        "course_code": "EG1001",
+        "title": "ENGINEERS IN SOCIETY",
+        "academic_units": "2.0 AU",
+        "school_category": "Computer Engineering And Economics Year 5",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "10001",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0830-1020",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-7"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E035",
+                        "day": "THU",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E035",
+                        "day": "THU",
+                        "time": "1430-1520",
+                        "venue": "LHN-TR+18",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "23001",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0830-1020",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-7"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E019",
+                        "day": "TUE",
+                        "time": "0930-1020",
+                        "venue": "TR+32",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E019",
+                        "day": "TUE",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23002",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0830-1020",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-7"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E020",
+                        "day": "TUE",
+                        "time": "0930-1020",
+                        "venue": "TR+1",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E020",
+                        "day": "TUE",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23003",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0830-1020",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-7"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E021",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "TR+32",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E021",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23004",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0830-1020",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-7"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E022",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "TR+1",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E022",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23005",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0830-1020",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-7"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E023",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "TR+32",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E023",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23007",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0830-1020",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-7"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E025",
+                        "day": "WED",
+                        "time": "0830-0920",
+                        "venue": "TR+4",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E025",
+                        "day": "WED",
+                        "time": "0830-0920",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23008",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0830-1020",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-7"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E026",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "TR+32",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E026",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23009",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0830-1020",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-7"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E027",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "TR+4",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E027",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23010",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0830-1020",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-7"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E028",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "TR+33",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E028",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "23011",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0830-1020",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-7"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E017",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "E017",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "LHN-TR+53",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "HW0288",
         "title": "ENGINEERING COMMUNICATION",
         "academic_units": "2.0 AU",
@@ -7,262 +335,225 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "10394",
+                "index_number": "10361",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "TCEA",
-                        "day": "MON",
-                        "time": "0830-1020",
-                        "venue": "TR+64",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10395",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCEB",
-                        "day": "WED",
-                        "time": "1230-1420",
-                        "venue": "TR+23",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10396",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCEC",
-                        "day": "MON",
-                        "time": "1030-1220",
-                        "venue": "TR+33",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10397",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCED",
+                        "group": "TCEX",
                         "day": "FRI",
-                        "time": "1130-1320",
-                        "venue": "CSKL8",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "10398",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCEE",
-                        "day": "WED",
-                        "time": "1230-1420",
-                        "venue": "TR+32",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10399",
+                "index_number": "10362",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "TCE1",
-                        "day": "THU",
+                        "day": "FRI",
                         "time": "1630-1820",
-                        "venue": "TR+95",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10400",
-                "lessons": [
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
                     {
                         "type": "TUT",
-                        "group": "TCSA",
-                        "day": "TUE",
-                        "time": "1030-1220",
+                        "group": "TCE1",
+                        "day": "FRI",
+                        "time": "1630-1820",
                         "venue": "TR+37",
-                        "remark": "Teaching Wk2-13"
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "10401",
+                "index_number": "10363",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "TCSB",
-                        "day": "MON",
+                        "group": "TCE2",
+                        "day": "FRI",
                         "time": "1430-1620",
-                        "venue": "TR+31",
-                        "remark": "Teaching Wk2-13"
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TCE2",
+                        "day": "FRI",
+                        "time": "1430-1620",
+                        "venue": "TR+37",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "10402",
+                "index_number": "10364",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "TCSC",
-                        "day": "MON",
-                        "time": "1430-1620",
+                        "group": "TCSX",
+                        "day": "THU",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TCSX",
+                        "day": "THU",
+                        "time": "1130-1320",
                         "venue": "TR+34",
-                        "remark": "Teaching Wk2-13"
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "10403",
+                "index_number": "10365",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "TCSD",
-                        "day": "FRI",
-                        "time": "1230-1420",
+                        "group": "TCSY",
+                        "day": "THU",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TCSY",
+                        "day": "THU",
+                        "time": "1130-1320",
                         "venue": "TR+37",
-                        "remark": "Teaching Wk2-13"
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "10404",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCSE",
-                        "day": "FRI",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+18",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10405",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCSF",
-                        "day": "WED",
-                        "time": "1230-1420",
-                        "venue": "TR+37",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10406",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCSG",
-                        "day": "THU",
-                        "time": "1230-1420",
-                        "venue": "TR+77",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10407",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCSH",
-                        "day": "THU",
-                        "time": "1230-1420",
-                        "venue": "TR+33",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10408",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCSI",
-                        "day": "THU",
-                        "time": "0830-1020",
-                        "venue": "TR+33",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10409",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCSJ",
-                        "day": "THU",
-                        "time": "0830-1020",
-                        "venue": "TR+37",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10410",
+                "index_number": "10366",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "TCS1",
                         "day": "TUE",
                         "time": "1030-1220",
-                        "venue": "CSKL9",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10411",
-                "lessons": [
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
                     {
                         "type": "TUT",
-                        "group": "TCMA",
+                        "group": "TCS1",
                         "day": "TUE",
-                        "time": "1330-1520",
-                        "venue": "TR+33",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10412",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCMC",
-                        "day": "THU",
-                        "time": "1630-1820",
-                        "venue": "TR+33",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10413",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "TCMD",
-                        "day": "THU",
                         "time": "1030-1220",
-                        "venue": "TR+33",
-                        "remark": "Teaching Wk2-13"
+                        "venue": "TR+34",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "10367",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "TCS2",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TCS2",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "TR+2",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "10368",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "TCS3",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TCS3",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "CSKL6",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "10369",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "TCS4",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TCS4",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "TR+2",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "10370",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "TCS5",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TCS5",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "TR+37",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "10371",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "TCS6",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TCS6",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "TR+37",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             }
@@ -276,191 +567,1115 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "10133",
+                "index_number": "10159",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "SCL2",
                         "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "LT3",
-                        "remark": ""
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "FAIA",
-                        "day": "FRI",
-                        "time": "1330-1420",
-                        "venue": "TR+3",
-                        "remark": "Teaching Wk2-13"
+                        "group": "FCEA",
+                        "day": "MON",
+                        "time": "1530-1620",
+                        "venue": "TR+5",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCEA",
+                        "day": "MON",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "10134",
+                "index_number": "10160",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "SCL2",
                         "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "LT3",
-                        "remark": ""
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "FDDB",
-                        "day": "WED",
-                        "time": "1330-1420",
-                        "venue": "TR+3",
-                        "remark": "Teaching Wk2-13"
+                        "group": "FCEB",
+                        "day": "MON",
+                        "time": "1530-1620",
+                        "venue": "TR+7",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCEB",
+                        "day": "MON",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "10135",
+                "index_number": "10161",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "SCL2",
                         "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "LT3",
-                        "remark": ""
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
-                    {
-                        "type": "TUT",
-                        "group": "FDDC",
-                        "day": "WED",
-                        "time": "1330-1420",
-                        "venue": "TR+4",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10136",
-                "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "SCL2",
                         "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "LT3",
-                        "remark": ""
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
-                    {
-                        "type": "TUT",
-                        "group": "SCMA",
-                        "day": "WED",
-                        "time": "0930-1020",
-                        "venue": "TR+17",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10137",
-                "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "SCL2",
-                        "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "LT3",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "SCMB",
-                        "day": "WED",
-                        "time": "0930-1020",
+                        "group": "FCEC",
+                        "day": "THU",
+                        "time": "1030-1120",
                         "venue": "TR+8",
-                        "remark": "Teaching Wk2-13"
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCEC",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "10138",
+                "index_number": "10162",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "SCL2",
                         "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "LT3",
-                        "remark": ""
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "SCMC",
+                        "group": "FCED",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "TR+7",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCED",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10163",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCEE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "TR+16",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCEE",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10164",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCE1",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "TR+9",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCE1",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10165",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCE2",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "TR+15",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCE2",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10166",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCE3",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "TR+17",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCE3",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10167",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCSA",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "TR+6",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCSA",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10168",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCSB",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "TR+5",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCSB",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10169",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCSC",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "TR+16",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCSC",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10170",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCSD",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "TR+9",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCSD",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10171",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCSE",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "TR+17",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCSE",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10172",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCSF",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "TR+18",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCSF",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10173",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCSG",
                         "day": "THU",
                         "time": "1530-1620",
-                        "venue": "TR+6",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10139",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL2",
-                        "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "LT3",
-                        "remark": ""
+                        "venue": "TR+17",
+                        "remark": "Teaching Wk2-9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "SCMD",
+                        "group": "FCSG",
                         "day": "THU",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10174",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCSH",
+                        "day": "THU",
+                        "time": "1530-1620",
+                        "venue": "TR+15",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCSH",
+                        "day": "THU",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10175",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCSI",
+                        "day": "FRI",
                         "time": "1430-1520",
-                        "venue": "TR+3",
-                        "remark": "Teaching Wk2-13"
+                        "venue": "TR+5",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCSI",
+                        "day": "FRI",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "10140",
+                "index_number": "10176",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "SCL2",
                         "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "LT3",
-                        "remark": ""
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "SDDA",
-                        "day": "MON",
-                        "time": "1630-1720",
+                        "group": "FCS1",
+                        "day": "FRI",
+                        "time": "1330-1420",
                         "venue": "TR+4",
-                        "remark": "Teaching Wk2-13"
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCS1",
+                        "day": "FRI",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "10141",
+                "index_number": "10177",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "SCL2",
                         "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "LT3",
-                        "remark": ""
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "SDDB",
-                        "day": "MON",
+                        "group": "FCS2",
+                        "day": "FRI",
+                        "time": "1330-1420",
+                        "venue": "TR+5",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCS2",
+                        "day": "FRI",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10178",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
                         "time": "1630-1720",
-                        "venue": "TR+3",
-                        "remark": "Teaching Wk2-13"
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCS3",
+                        "day": "WED",
+                        "time": "1530-1620",
+                        "venue": "TR+18",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCS3",
+                        "day": "WED",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10179",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCS4",
+                        "day": "WED",
+                        "time": "1530-1620",
+                        "venue": "TR+15",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "FCS4",
+                        "day": "WED",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -474,321 +1689,47 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "10297",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL2",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LT22",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "SCEA",
-                        "day": "MON",
-                        "time": "1730-1820",
-                        "venue": "TR+8",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "SCEA",
-                        "day": "THU",
-                        "time": "0830-1120",
-                        "venue": "HWLAB2",
-                        "remark": "Teaching Wk1,3,5,7,9,11,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10298",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL2",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LT22",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "SCEB",
-                        "day": "MON",
-                        "time": "1730-1820",
-                        "venue": "TR+9",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "SCEB",
-                        "day": "THU",
-                        "time": "0830-1120",
-                        "venue": "HWLAB2",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "10299",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL2",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LT22",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "SCEC",
-                        "day": "TUE",
-                        "time": "0930-1020",
-                        "venue": "TR+9",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "SCEC",
-                        "day": "WED",
-                        "time": "1330-1620",
-                        "venue": "HWLAB2",
-                        "remark": "Teaching Wk1,3,5,7,9,11,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10300",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL2",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LT22",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "SCED",
-                        "day": "TUE",
-                        "time": "0930-1020",
-                        "venue": "TR+15",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "SCED",
-                        "day": "WED",
-                        "time": "1330-1620",
-                        "venue": "HWLAB2",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "10301",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL2",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LT22",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "SCEE",
-                        "day": "FRI",
-                        "time": "1030-1120",
-                        "venue": "TR+7",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "SCEE",
-                        "day": "THU",
-                        "time": "0830-1120",
-                        "venue": "HWLAB2",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "10302",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL2",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LT22",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "SCEF",
-                        "day": "FRI",
-                        "time": "1030-1120",
-                        "venue": "TR+5",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "SCEF",
-                        "day": "THU",
-                        "time": "0830-1120",
-                        "venue": "HWLAB2",
-                        "remark": "Teaching Wk1,3,5,7,9,11,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10303",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL2",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LT22",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "SCE1",
-                        "day": "MON",
-                        "time": "0930-1020",
-                        "venue": "TR+17",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "SCE1",
-                        "day": "FRI",
-                        "time": "1330-1620",
-                        "venue": "HWLAB2",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "10304",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL2",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LT22",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "SCE2",
-                        "day": "MON",
-                        "time": "0930-1020",
-                        "venue": "TR+6",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "SCE2",
-                        "day": "FRI",
-                        "time": "1330-1620",
-                        "venue": "HWLAB2",
-                        "remark": "Teaching Wk1,3,5,7,9,11,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10305",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL2",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LT22",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "SCE3",
-                        "day": "MON",
-                        "time": "1430-1520",
-                        "venue": "TR+8",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "SCE3",
-                        "day": "WED",
-                        "time": "1330-1620",
-                        "venue": "HPL",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "10306",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL2",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LT22",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "TCMA",
-                        "day": "MON",
-                        "time": "1630-1720",
-                        "venue": "TR+7",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "TCMA",
-                        "day": "FRI",
-                        "time": "1330-1620",
-                        "venue": "HWLAB2",
-                        "remark": "Teaching Wk1,3,5,7,9,11,13"
-                    }
-                ]
-            },
-            {
                 "index_number": "10307",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "SCL2",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LT22",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "LT3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL2",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "TDDA",
-                        "day": "THU",
+                        "group": "SR1",
+                        "day": "WED",
                         "time": "1630-1720",
-                        "venue": "TR+5",
-                        "remark": "Teaching Wk2-13"
+                        "venue": "TR+4",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SR1",
+                        "day": "WED",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "LAB",
-                        "group": "TDDA",
-                        "day": "MON",
-                        "time": "0930-1220",
+                        "group": "SR1",
+                        "day": "WED",
+                        "time": "0830-1120",
                         "venue": "HPL",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "remark": "Teaching Wk1,3,5,7,9,11,13"
                     }
                 ]
             }
@@ -807,18 +1748,34 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "SCL4",
-                        "day": "TUE",
+                        "day": "WED",
                         "time": "0830-1020",
-                        "venue": "LT27",
-                        "remark": ""
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "WED",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "SCEL",
-                        "day": "WED",
-                        "time": "1730-1820",
-                        "venue": "LT26",
-                        "remark": "Teaching Wk2-13"
+                        "day": "MON",
+                        "time": "0830-0920",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "MON",
+                        "time": "0830-0920",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -838,47 +1795,41 @@
                         "type": "LEC/STUDIO",
                         "group": "SCL4",
                         "day": "FRI",
-                        "time": "1230-1420",
-                        "venue": "LT1",
-                        "remark": ""
+                        "time": "1430-1620",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
-                    {
-                        "type": "TUT",
-                        "group": "SCEL",
-                        "day": "FRI",
-                        "time": "1430-1520",
-                        "venue": "LT1",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "SC3030",
-        "title": "ADVANCED COMPUTER NETWORKS~",
-        "academic_units": "3.0 AU",
-        "school_category": "Computer Engineering And Economics Year 5",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "10502",
-                "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "SCL4",
-                        "day": "TUE",
+                        "day": "FRI",
                         "time": "1430-1620",
-                        "venue": "LT8",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "SCEL",
-                        "day": "TUE",
-                        "time": "1630-1720",
-                        "venue": "LT8",
-                        "remark": "Teaching Wk2-13"
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk2-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -889,31 +1840,42 @@
         "title": "MACHINE LEARNING~",
         "academic_units": "3.0 AU",
         "school_category": "Computer Engineering And Economics Year 5",
-        "exam": {
-            "date": "25 November 2026",
-            "day": "Wednesday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "10519",
+                "index_number": "10502",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "SCL4",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LT2A",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "SCEL",
-                        "day": "TUE",
+                        "day": "MON",
                         "time": "1230-1320",
                         "venue": "LT2A",
-                        "remark": "Teaching Wk2-13"
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "MON",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -924,12 +1886,757 @@
         "title": "NEURAL NETWORK & DEEP LEARNING~",
         "academic_units": "3.0 AU",
         "school_category": "Computer Engineering And Economics Year 5",
-        "exam": {
-            "date": "28 November 2026",
-            "day": "Saturday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "10503",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "1530-1720",
+                        "venue": "LT1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "WED",
+                        "time": "1630-1720",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "WED",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "SC4003",
+        "title": "INTELLIGENT AGENTS~",
+        "academic_units": "3.0 AU",
+        "school_category": "Computer Engineering And Economics Year 5",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "10504",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "SC4012",
+        "title": "SOFTWARE SECURITY~",
+        "academic_units": "3.0 AU",
+        "school_category": "Computer Engineering And Economics Year 5",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "10505",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "TUE",
+                        "time": "0930-1020",
+                        "venue": "LT26",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "TUE",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "SC4015",
+        "title": "CYBER PHYSICAL SYSTEM SECURITY~",
+        "academic_units": "3.0 AU",
+        "school_category": "Computer Engineering And Economics Year 5",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "10506",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "TEL1",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "HWLAB1",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "10507",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "TEL2",
+                        "day": "MON",
+                        "time": "0830-1020",
+                        "venue": "HWLAB1",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "10508",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "TEL3",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "HWLAB1",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "10509",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "TEL4",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "HWLAB1",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "10510",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "TEL5",
+                        "day": "FRI",
+                        "time": "1430-1620",
+                        "venue": "HWLAB1",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "SC4018",
+        "title": "SECURITY OPERATIONS & DETECTION ENGINEERING~",
+        "academic_units": "3.0 AU",
+        "school_category": "Computer Engineering And Economics Year 5",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "10511",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TEL1",
+                        "day": "TUE",
+                        "time": "1530-1620",
+                        "venue": "TR+17",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TEL1",
+                        "day": "TUE",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10512",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TEL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "TR+17",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TEL2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10513",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TEL3",
+                        "day": "THU",
+                        "time": "0930-1020",
+                        "venue": "TR+6",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TEL3",
+                        "day": "THU",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10514",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TEL4",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "TR+3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TEL4",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "10515",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "LT4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TEL5",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "TR+3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TEL5",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "SC4021",
+        "title": "INFORMATION RETRIEVAL~",
+        "academic_units": "3.0 AU",
+        "school_category": "Computer Engineering And Economics Year 5",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "10516",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "1130-1320",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "LT20",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "SC4023",
+        "title": "BIG DATA MANAGEMENT~",
+        "academic_units": "3.0 AU",
+        "school_category": "Computer Engineering And Economics Year 5",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "10517",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "LT1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "SC4031",
+        "title": "INTERNET OF THINGS: COMMUNICATIONS & NETWORKING~",
+        "academic_units": "3.0 AU",
+        "school_category": "Computer Engineering And Economics Year 5",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "10518",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "LT1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "WED",
+                        "time": "1330-1420",
+                        "venue": "LT26",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "WED",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "SC4051",
+        "title": "DISTRIBUTED SYSTEMS~",
+        "academic_units": "3.0 AU",
+        "school_category": "Computer Engineering And Economics Year 5",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "10519",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "LT20",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "LT20",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "SC4052",
+        "title": "CLOUD COMPUTING~",
+        "academic_units": "3.0 AU",
+        "school_category": "Computer Engineering And Economics Year 5",
+        "exam": null,
         "indexes": [
             {
                 "index_number": "10520",
@@ -938,505 +2645,162 @@
                         "type": "LEC/STUDIO",
                         "group": "SCL4",
                         "day": "FRI",
-                        "time": "1430-1620",
+                        "time": "0830-1020",
                         "venue": "LT19",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "FRI",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "SCEL",
-                        "day": "WED",
-                        "time": "1730-1820",
-                        "venue": "LT19",
-                        "remark": "Teaching Wk2-13"
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "SC4010",
-        "title": "APPLIED CRYPTOGRAPHY~",
+        "course_code": "SC4063",
+        "title": "NETWORK SECURITY~",
         "academic_units": "3.0 AU",
         "school_category": "Computer Engineering And Economics Year 5",
         "exam": null,
         "indexes": [
-            {
-                "index_number": "10522",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL4",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "LT4",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "TEL1",
-                        "day": "TUE",
-                        "time": "1130-1220",
-                        "venue": "TR+32",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10523",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL4",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "LT4",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "TEL2",
-                        "day": "THU",
-                        "time": "1430-1520",
-                        "venue": "TR+32",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10524",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL4",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "LT4",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "TEL3",
-                        "day": "FRI",
-                        "time": "0930-1020",
-                        "venue": "TR+20",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
             {
                 "index_number": "10525",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "SCL4",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "LT4",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "1830-2020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
-                    {
-                        "type": "TUT",
-                        "group": "TEL4",
-                        "day": "FRI",
-                        "time": "1030-1120",
-                        "venue": "TR+20",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "10526",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL4",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "LT4",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "TEL5",
-                        "day": "FRI",
-                        "time": "1530-1620",
-                        "venue": "TR+20",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "SC4011",
-        "title": "SECURITY MANAGEMENT~",
-        "academic_units": "3.0 AU",
-        "school_category": "Computer Engineering And Economics Year 5",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "10542",
-                "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "SCL4",
                         "day": "MON",
-                        "time": "1530-1720",
-                        "venue": "LT7",
-                        "remark": ""
+                        "time": "1830-2020",
+                        "venue": "LT8",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "SCEL",
                         "day": "MON",
-                        "time": "1730-1820",
-                        "venue": "LT7",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "SC4013",
-        "title": "APPLICATION SECURITY~",
-        "academic_units": "3.0 AU",
-        "school_category": "Computer Engineering And Economics Year 5",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "10541",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL4",
-                        "day": "TUE",
-                        "time": "1730-1920",
-                        "venue": "LT8",
-                        "remark": ""
+                        "time": "2030-2120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "SCEL",
-                        "day": "TUE",
-                        "time": "1930-2020",
+                        "day": "MON",
+                        "time": "2030-2120",
                         "venue": "LT8",
-                        "remark": "Teaching Wk2-13"
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "SC4016",
-        "title": "CYBER THREAT INTELLIGENCE~",
+        "course_code": "SC4172",
+        "title": "INTERNET OF THINGS: TINY MACHINE LEARNING~",
         "academic_units": "3.0 AU",
         "school_category": "Computer Engineering And Economics Year 5",
         "exam": null,
         "indexes": [
             {
-                "index_number": "10527",
+                "index_number": "10521",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "SCL4",
-                        "day": "MON",
+                        "day": "TUE",
                         "time": "1030-1220",
-                        "venue": "LT1",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
-                    {
-                        "type": "TUT",
-                        "group": "SCEL",
-                        "day": "MON",
-                        "time": "1230-1320",
-                        "venue": "LT1",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "SC4017",
-        "title": "DATA PRIVACY & SECURITY~",
-        "academic_units": "3.0 AU",
-        "school_category": "Computer Engineering And Economics Year 5",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "10539",
-                "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "SCL4",
                         "day": "TUE",
-                        "time": "1330-1520",
-                        "venue": "LT6",
-                        "remark": ""
+                        "time": "1030-1220",
+                        "venue": "LT19",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "SCEL",
-                        "day": "TUE",
-                        "time": "1530-1620",
-                        "venue": "LT6",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "SC4020",
-        "title": "DATA ANALYTICS & MINING~",
-        "academic_units": "3.0 AU",
-        "school_category": "Computer Engineering And Economics Year 5",
-        "exam": {
-            "date": "2 December 2026",
-            "day": "Wednesday",
-            "time": "9.00 am",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "10528",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL4",
+                        "group": "TEL1",
                         "day": "MON",
-                        "time": "1330-1520",
-                        "venue": "LT2A",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "SCEL",
-                        "day": "THU",
-                        "time": "1530-1620",
-                        "venue": "LT2A",
-                        "remark": "Teaching Wk2-4,6-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "SCEL",
-                        "day": "THU",
-                        "time": "1530-1620",
-                        "venue": "LT1A",
-                        "remark": "Teaching Wk5"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "SC4030",
-        "title": "WIRELESS & MOBILE NETWORKS~",
-        "academic_units": "3.0 AU",
-        "school_category": "Computer Engineering And Economics Year 5",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "10532",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL4",
-                        "day": "THU",
-                        "time": "1230-1420",
-                        "venue": "LT27",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "SCEL",
-                        "day": "THU",
                         "time": "1430-1520",
-                        "venue": "LT27",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "SC4040",
-        "title": "ADVANCED TOPICS IN ALGORITHMS~",
-        "academic_units": "3.0 AU",
-        "school_category": "Computer Engineering And Economics Year 5",
-        "exam": {
-            "date": "1 December 2026",
-            "day": "Tuesday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "10533",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL4",
-                        "day": "MON",
-                        "time": "0930-1120",
-                        "venue": "LT22",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "SCEL",
-                        "day": "MON",
-                        "time": "1130-1220",
-                        "venue": "LT22",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "SC4050",
-        "title": "PARALLEL COMPUTING~",
-        "academic_units": "3.0 AU",
-        "school_category": "Computer Engineering And Economics Year 5",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "10534",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL4",
-                        "day": "WED",
-                        "time": "1430-1620",
-                        "venue": "LT6",
+                        "venue": "SWLAB1",
                         "remark": ""
                     },
                     {
                         "type": "LAB",
                         "group": "TEL1",
                         "day": "MON",
-                        "time": "0830-1120",
-                        "venue": "HWLAB1",
-                        "remark": "Teaching Wk1,3,5,7,9,11,13"
+                        "time": "1530-1620",
+                        "venue": "SWLAB1",
+                        "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "10544",
+                "index_number": "10522",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "SCL4",
-                        "day": "WED",
-                        "time": "1430-1620",
-                        "venue": "LT6",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL4",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "LT19",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TEL2",
+                        "day": "MON",
+                        "time": "1430-1520",
+                        "venue": "SWLAB1",
                         "remark": ""
                     },
                     {
                         "type": "LAB",
                         "group": "TEL2",
                         "day": "MON",
-                        "time": "0830-1120",
-                        "venue": "HWLAB1",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "SC4053",
-        "title": "BLOCKCHAIN TECHNOLOGY~",
-        "academic_units": "3.0 AU",
-        "school_category": "Computer Engineering And Economics Year 5",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "10535",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL4",
-                        "day": "WED",
-                        "time": "1230-1320",
-                        "venue": "LT25",
+                        "time": "1530-1620",
+                        "venue": "SWLAB1",
                         "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "SCEL",
-                        "day": "WED",
-                        "time": "1330-1420",
-                        "venue": "LT25",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "SC4055",
-        "title": "INTRODUCTION TO QUANTUM COMPUTING~",
-        "academic_units": "3.0 AU",
-        "school_category": "Computer Engineering And Economics Year 5",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "10538",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL4",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "LT19",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "SCEL",
-                        "day": "THU",
-                        "time": "1130-1220",
-                        "venue": "LT19",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "SC4061",
-        "title": "COMPUTER VISION~",
-        "academic_units": "3.0 AU",
-        "school_category": "Computer Engineering And Economics Year 5",
-        "exam": {
-            "date": "2 December 2026",
-            "day": "Wednesday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "10536",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "SCL4",
-                        "day": "TUE",
-                        "time": "1430-1620",
-                        "venue": "LT19",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "SCEL",
-                        "day": "TUE",
-                        "time": "1630-1720",
-                        "venue": "LT19",
-                        "remark": "Teaching Wk2-13"
                     }
                 ]
             }

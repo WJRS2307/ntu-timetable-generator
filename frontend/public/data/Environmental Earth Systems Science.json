@@ -1,66 +1,28 @@
 [
     {
-        "course_code": "ES1001",
-        "title": "E2S2: ENVIRONMENT & SOCIETY*~#",
-        "academic_units": "4.0 AU",
+        "course_code": "ES0001",
+        "title": "THE PHYSICAL ENVIRONMENTS OF SINGAPORE*~",
+        "academic_units": "3.0 AU",
         "school_category": "Environmental Earth Systems Science",
         "exam": null,
         "indexes": [
             {
-                "index_number": "79013",
+                "index_number": "79200",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "LT16",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "THU",
+                        "day": "TUE",
                         "time": "1230-1420",
-                        "venue": "LT16",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ES2001",
-        "title": "COMPUTATIONAL EARTH SYSTEMS SCIENCE*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Environmental Earth Systems Science",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "79014",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LHN-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "WED",
-                        "time": "1130-1220",
-                        "venue": "LHN-LT",
+                        "venue": "LT13",
                         "remark": ""
                     },
                     {
                         "type": "LAB",
-                        "group": "LA1",
-                        "day": "FRI",
+                        "group": "LA",
+                        "day": "THU",
                         "time": "1330-1620",
-                        "venue": "N1.1-B2-1C",
+                        "venue": "LT11",
                         "remark": ""
                     }
                 ]
@@ -68,59 +30,29 @@
         ]
     },
     {
-        "course_code": "ES3003",
-        "title": "INTRODUCTION TO GEOCHEMISTRY*~",
+        "course_code": "ES0002",
+        "title": "FUNDAMENTALS OF DATA SCIENCE FOR EESS*~",
         "academic_units": "3.0 AU",
         "school_category": "Environmental Earth Systems Science",
         "exam": null,
         "indexes": [
             {
-                "index_number": "79016",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1430-1620",
-                        "venue": "N1.1-B2-1B",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "MON",
-                        "time": "1630-1720",
-                        "venue": "N1.1-B2-1B",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ES3006",
-        "title": "SPACE GEODESY~",
-        "academic_units": "3.0 AU",
-        "school_category": "Environmental Earth Systems Science",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "79017",
+                "index_number": "79201",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "TUE",
-                        "time": "1330-1520",
-                        "venue": "N1.1-B2-1C",
+                        "time": "1130-1320",
+                        "venue": "LT10",
                         "remark": ""
                     },
                     {
                         "type": "TUT",
                         "group": "T",
                         "day": "TUE",
-                        "time": "1530-1620",
-                        "venue": "N1.1-B2-1C",
+                        "time": "1330-1420",
+                        "venue": "LT10",
                         "remark": ""
                     }
                 ]
@@ -128,143 +60,67 @@
         ]
     },
     {
-        "course_code": "ES3202",
-        "title": "NATURE-BASED SOLUTIONS FOR URBAN SYSTEM*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Environmental Earth Systems Science",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "79018",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1520",
-                        "venue": "N1.1-B2-1C",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "THU",
-                        "time": "1530-1720",
-                        "venue": "N1.1-B2-1C",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ES3203",
-        "title": "THE GENOME & SOCIETY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Environmental Earth Systems Science",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "79032",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk13"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LHN-TR+36",
-                        "remark": "Teaching Wk1-12"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "WED",
-                        "time": "1130-1220",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "WED",
-                        "time": "1130-1220",
-                        "venue": "LHN-TR+36",
-                        "remark": "Teaching Wk1-12"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ES3306",
-        "title": "GLOBAL CHANGE ECOLOGY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Environmental Earth Systems Science",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "79019",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "0930-1120",
-                        "venue": "N1.1-B2-1B",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "MON",
-                        "time": "1130-1220",
-                        "venue": "N1.1-B2-1B",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ES3307",
-        "title": "EXPERIMENTAL DESIGN & ANALYSIS FOR ECOLOGY*~",
+        "course_code": "ES1003",
+        "title": "E2S2: SOLID EARTH*~#",
         "academic_units": "4.0 AU",
         "school_category": "Environmental Earth Systems Science",
         "exam": null,
         "indexes": [
             {
-                "index_number": "79020",
+                "index_number": "79204",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "TUE",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk13"
+                        "day": "MON",
+                        "time": "1330-1520",
+                        "venue": "LT7",
+                        "remark": ""
                     },
+                    {
+                        "type": "LAB",
+                        "group": "LA",
+                        "day": "FRI",
+                        "time": "1230-1420",
+                        "venue": "LT19",
+                        "remark": ""
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "LT5",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES1007",
+        "title": "CLIMATE CHANGE*~#",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79205",
+                "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "TUE",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+36",
-                        "remark": "Teaching Wk1-12"
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "LT6",
+                        "remark": ""
                     },
                     {
                         "type": "TUT",
                         "group": "T",
                         "day": "THU",
-                        "time": "1130-1320",
-                        "venue": "LHN-TR+03",
+                        "time": "1330-1420",
+                        "venue": "LT3",
                         "remark": ""
                     }
                 ]
@@ -272,29 +128,29 @@
         ]
     },
     {
-        "course_code": "ES3801",
-        "title": "BIOGEOCHEMISTRY*~",
+        "course_code": "ES2002",
+        "title": "EARTH MATERIALS*~",
         "academic_units": "3.0 AU",
         "school_category": "Environmental Earth Systems Science",
         "exam": null,
         "indexes": [
             {
-                "index_number": "79021",
+                "index_number": "79207",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "MON",
                         "time": "1430-1620",
-                        "venue": "LHN-TR+34",
+                        "venue": "N1.1-B2-1E",
                         "remark": ""
                     },
                     {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "MON",
-                        "time": "1630-1720",
-                        "venue": "LHN-TR+34",
+                        "type": "LAB",
+                        "group": "LA",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "N1.1-B2-1E",
                         "remark": ""
                     }
                 ]
@@ -302,27 +158,250 @@
         ]
     },
     {
-        "course_code": "ES4201",
-        "title": "ENVIRONMENTAL MANAGEMENT & VALUATION*~",
+        "course_code": "ES2004",
+        "title": "SEDIMENTARY GEOLOGY*~",
         "academic_units": "3.0 AU",
         "school_category": "Environmental Earth Systems Science",
         "exam": null,
         "indexes": [
             {
-                "index_number": "79022",
+                "index_number": "79209",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "TUE",
-                        "time": "0930-1020",
+                        "day": "FRI",
+                        "time": "1330-1520",
+                        "venue": "N1.1-B2-1E",
+                        "remark": ""
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA",
+                        "day": "FRI",
+                        "time": "1530-1820",
+                        "venue": "N1.1-B2-1E",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES2203",
+        "title": "GLOBAL ENVIRONMENTAL POLITICS & GOVERNANCE*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79210",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "N1.1-B2-1E",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "N1.1-B2-1E",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES2301",
+        "title": "PRINCIPLES OF HEREDITY & ECOLOGICAL GENETICS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79211",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "N1.1-B2-1B",
+                        "remark": ""
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "N1.1-B2-1B",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES2303",
+        "title": "INTRODUCTION TO ECOLOGY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79212",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "LT10",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "LT10",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "79701",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "LT10",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "LT10",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES2305",
+        "title": "INTRODUCTORY STATISTICS & NUMERICAL THINKING~",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79222",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "N1.1-B2-1B",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "MON",
+                        "time": "1430-1520",
+                        "venue": "N1.1-B2-1B",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES3004",
+        "title": "INTRODUCTION TO GEOPHYSICS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79214",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "0930-1120",
                         "venue": "N1.1-B2-1C",
                         "remark": ""
                     },
                     {
                         "type": "TUT",
                         "group": "T",
-                        "day": "TUE",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "N1.1-B2-1C",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES3201",
+        "title": "COUPLED HUMAN & NATURAL SYSTEMS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79215",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+33",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES3301",
+        "title": "PLANT  &  ANIMAL PHYSIOLOGY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79216",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "N1.1-B2-1C",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "WED",
                         "time": "1030-1220",
                         "venue": "N1.1-B2-1C",
                         "remark": ""
@@ -332,102 +411,34 @@
         ]
     },
     {
-        "course_code": "ES4301",
-        "title": "CONSERVATION BIOLOGY & BIODIVERSITY*~",
+        "course_code": "ES3802",
+        "title": "THE URBAN ENVIRONMENT: ISSUES, ASSESSMENT, & MANAGEMENT*~",
         "academic_units": "3.0 AU",
         "school_category": "Environmental Earth Systems Science",
         "exam": null,
         "indexes": [
             {
-                "index_number": "79023",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "LT4",
-                        "remark": "Teaching Wk13"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "LT16",
-                        "remark": "Teaching Wk1-12"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ES4303",
-        "title": "MARINE & AQUATIC ECOLOGY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Environmental Earth Systems Science",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "79024",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "N1.1-B2-1C",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ES4304",
-        "title": "EYES ON EARTH - SATELLITE REMOTE SENSING~",
-        "academic_units": "3.0 AU",
-        "school_category": "Environmental Earth Systems Science",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "79025",
+                "index_number": "79218",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "THU",
-                        "time": "1330-1520",
-                        "venue": "N1.1-B2-1B",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "THU",
-                        "time": "1530-1620",
-                        "venue": "N1.1-B2-1B",
+                        "time": "1230-1520",
+                        "venue": "LHN-LT",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "79501",
+                "index_number": "79702",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "THU",
-                        "time": "1330-1520",
-                        "venue": "N1.1-B2-1B",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "THU",
-                        "time": "1530-1620",
-                        "venue": "N1.1-B2-1B",
+                        "time": "1230-1520",
+                        "venue": "LHN-LT",
                         "remark": ""
                     }
                 ]
@@ -435,27 +446,27 @@
         ]
     },
     {
-        "course_code": "ES4906",
-        "title": "ENVIRONMENTAL HYDROLOGY~",
+        "course_code": "ES4901",
+        "title": "OCEANOGRAPHY*~",
         "academic_units": "3.0 AU",
         "school_category": "Environmental Earth Systems Science",
         "exam": null,
         "indexes": [
             {
-                "index_number": "79026",
+                "index_number": "79219",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "TUE",
-                        "time": "0930-1120",
+                        "time": "1430-1620",
                         "venue": "N1.1-B2-1B",
                         "remark": ""
                     },
                     {
                         "type": "TUT",
                         "group": "T",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1130-1220",
                         "venue": "N1.1-B2-1B",
                         "remark": ""
@@ -465,109 +476,50 @@
         ]
     },
     {
-        "course_code": "ES5001",
-        "title": "NATURAL HAZARDS & SOCIETY*~#",
-        "academic_units": "3.0 AU",
-        "school_category": "Environmental Earth Systems Science",
-        "exam": {
-            "date": "26 November 2026",
-            "day": "Thursday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "79027",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "LT19",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "79502",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "LT19",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ES5003",
-        "title": "BLUE PLANET: HOW THE OCEAN WORKS*~",
+        "course_code": "ES4905",
+        "title": "ENVIRONMENTAL SCIENCE & POLICY*~",
         "academic_units": "3.0 AU",
         "school_category": "Environmental Earth Systems Science",
         "exam": null,
         "indexes": [
             {
-                "index_number": "79028",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "LT19",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "79503",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "LT19",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ES5005",
-        "title": "ENVIRONMENTAL EARTH SYSTEMS SCIENCE*~#",
-        "academic_units": "3.0 AU",
-        "school_category": "Environmental Earth Systems Science",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "79029",
+                "index_number": "79220",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "LT19",
+                        "time": "0930-1120",
+                        "venue": "LT15",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "LT15",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "79504",
+                "index_number": "79703",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "LT19",
+                        "time": "0930-1120",
+                        "venue": "LT15",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "LT15",
                         "remark": ""
                     }
                 ]
@@ -575,34 +527,69 @@
         ]
     },
     {
-        "course_code": "ES5008",
-        "title": "BIODIVERSITY & NATURAL HISTORY OF SINGAPORE~",
+        "course_code": "ES5006",
+        "title": "ENVIRONMENTAL SUSTAINABILITY*~#",
         "academic_units": "3.0 AU",
         "school_category": "Environmental Earth Systems Science",
         "exam": null,
         "indexes": [
             {
-                "index_number": "79030",
+                "index_number": "79221",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "LT7",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "LT22",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "79505",
+                "index_number": "79704",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "LT22",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES5007",
+        "title": "CLIMATE & CLIMATE CHANGE*~#",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79223",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
                         "time": "0930-1220",
-                        "venue": "LT7",
+                        "venue": "TCT-LT",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "79705",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "TCT-LT",
                         "remark": ""
                     }
                 ]
@@ -617,15 +604,15 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "79031",
+                "index_number": "79224",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LHN-TR+01",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "LHN-TR+13",
+                        "remark": "Teaching Wk1-7"
                     }
                 ]
             }

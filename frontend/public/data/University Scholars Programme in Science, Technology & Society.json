@@ -1,20 +1,20 @@
 [
     {
-        "course_code": "SP0051",
-        "title": "ASTRONOMY",
+        "course_code": "SP0057",
+        "title": "DRESS TO EXPRESS? STYLE-FASHION-DRESS IN GLOBAL CONTEXTS",
         "academic_units": "3.0 AU",
         "school_category": "University Scholars Programme in Science, Technology & Society",
         "exam": null,
         "indexes": [
             {
-                "index_number": "22111",
+                "index_number": "22136",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "S1",
-                        "day": "THU",
-                        "time": "1330-1620",
-                        "venue": "LHS-TR+26",
+                        "day": "MON",
+                        "time": "1630-1920",
+                        "venue": "LHN-TR+50",
                         "remark": ""
                     }
                 ]
@@ -22,21 +22,43 @@
         ]
     },
     {
-        "course_code": "SP0054",
-        "title": "A LIFE: BETWEEN CARE, SUFFERING, & RESILIENCE",
+        "course_code": "SP0059",
+        "title": "OUR-MORE-THAN-HUMAN WORLD",
         "academic_units": "3.0 AU",
         "school_category": "University Scholars Programme in Science, Technology & Society",
         "exam": null,
         "indexes": [
             {
-                "index_number": "22135",
+                "index_number": "22137",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "S1",
                         "day": "WED",
                         "time": "1630-1920",
-                        "venue": "LHN-TR+34",
+                        "venue": "LHN-TR+50",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "SP0060",
+        "title": "AI & THE MAKING OF TOMORROW'S SOCIETY: GLOBAL LESSONS",
+        "academic_units": "3.0 AU",
+        "school_category": "University Scholars Programme in Science, Technology & Society",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "22138",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "LHS-TR+26",
                         "remark": ""
                     }
                 ]

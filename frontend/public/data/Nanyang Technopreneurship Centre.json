@@ -1,5 +1,236 @@
 [
     {
+        "course_code": "ET5001",
+        "title": "FOUNDATIONS OF INNOVATION & ENTREPRENEURSHIP*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Nanyang Technopreneurship Centre",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39001",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "LHS-TR+47",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "39002",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "S2",
+                        "day": "SAT",
+                        "time": "0830-1820",
+                        "venue": "LHS-TR+56",
+                        "remark": "Teaching Wk2,3,5-7"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ET5003",
+        "title": "LEADING & MANAGING GROWING ENTERPRISES~",
+        "academic_units": "3.0 AU",
+        "school_category": "Nanyang Technopreneurship Centre",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39003",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "TBC",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ET5053",
+        "title": "ENTREPRENEURSHIP SIMULATION~",
+        "academic_units": "3.0 AU",
+        "school_category": "Nanyang Technopreneurship Centre",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39004",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "MON",
+                        "time": "0830-1750",
+                        "venue": "RTP FRM",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "TUE",
+                        "time": "0830-1750",
+                        "venue": "RTP FRM",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "FRI",
+                        "time": "0830-1750",
+                        "venue": "RTP FRM",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "THU",
+                        "time": "0830-1750",
+                        "venue": "RTP FRM",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "WED",
+                        "time": "0830-1750",
+                        "venue": "RTP FRM",
+                        "remark": "Not conducted during Teaching Weeks"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ET5054",
+        "title": "RETHINKING INNOVATION & ENTREPRENEURSHIP FOR SUSTAINABILITY~",
+        "academic_units": "3.0 AU",
+        "school_category": "Nanyang Technopreneurship Centre",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39005",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "MON",
+                        "time": "0830-1750",
+                        "venue": "RTP HVD",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "TUE",
+                        "time": "0830-1750",
+                        "venue": "RTP HVD",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "FRI",
+                        "time": "0830-1750",
+                        "venue": "RTP HVD",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "THU",
+                        "time": "0830-1750",
+                        "venue": "RTP HVD",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "WED",
+                        "time": "0830-1750",
+                        "venue": "RTP HVD",
+                        "remark": "Not conducted during Teaching Weeks"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ET5056",
+        "title": "ENTREPRENEURIAL SALES & MARKETING~",
+        "academic_units": "3.0 AU",
+        "school_category": "Nanyang Technopreneurship Centre",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39007",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "TUE",
+                        "time": "1730-2020",
+                        "venue": "LHS-TR+56",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ET5090",
+        "title": "TURNING IDEAS INTO COMPELLING PITCHES~",
+        "academic_units": "1.0 AU",
+        "school_category": "Nanyang Technopreneurship Centre",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39016",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "S2",
+                        "day": "SAT",
+                        "time": "0830-1620",
+                        "venue": "RTP TRM",
+                        "remark": "Teaching Wk8,9"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ET5092",
+        "title": "EXPERIENCING ENTREPRENEURSHIP~",
+        "academic_units": "1.0 AU",
+        "school_category": "Nanyang Technopreneurship Centre",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39009",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "SAT",
+                        "time": "0830-1620",
+                        "venue": "RTP TRM",
+                        "remark": "Teaching Wk5,6"
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "ET5122",
         "title": "E-STARTUPS & SOCIAL MEDIA STRATEGIES*~",
         "academic_units": "3.0 AU",
@@ -7,7 +238,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39011",
+                "index_number": "39010",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -20,7 +251,7 @@
                 ]
             },
             {
-                "index_number": "39012",
+                "index_number": "39011",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -35,28 +266,6 @@
         ]
     },
     {
-        "course_code": "ET5131",
-        "title": "VENTURING INTO ENTREPRENEURSHIP*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Nanyang Technopreneurship Centre",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39005",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "S5",
-                        "day": "SAT",
-                        "time": "0830-1750",
-                        "venue": "RTP 02-04H",
-                        "remark": "Teaching Wk1-5"
-                    }
-                ]
-            }
-        ]
-    },
-    {
         "course_code": "ET5132",
         "title": "NEW VENTURE FINANCING*~",
         "academic_units": "3.0 AU",
@@ -64,69 +273,28 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39014",
+                "index_number": "39012",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "LHS-TR+56",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "39013",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "S2",
                         "day": "SAT",
                         "time": "0830-1750",
-                        "venue": "RTP 02-04H",
+                        "venue": "RTP FRM",
                         "remark": "Teaching Wk8-12"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ET5134",
-        "title": "ENTERPRISE STRATEGY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Nanyang Technopreneurship Centre",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39007",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "S1",
-                        "day": "MON",
-                        "time": "0830-1750",
-                        "venue": "RTP 02-04G",
-                        "remark": "Not conducted during Teaching Weeks"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "S1",
-                        "day": "TUE",
-                        "time": "0830-1750",
-                        "venue": "RTP 02-04G",
-                        "remark": "Not conducted during Teaching Weeks"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "S1",
-                        "day": "FRI",
-                        "time": "0830-1750",
-                        "venue": "RTP 02-04G",
-                        "remark": "Not conducted during Teaching Weeks"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "S1",
-                        "day": "THU",
-                        "time": "0830-1750",
-                        "venue": "RTP 02-04G",
-                        "remark": "Not conducted during Teaching Weeks"
-                    },
-                    {
-                        "type": "SEM",
-                        "group": "S1",
-                        "day": "WED",
-                        "time": "0830-1750",
-                        "venue": "RTP 02-04G",
-                        "remark": "Not conducted during Teaching Weeks"
                     }
                 ]
             }
@@ -147,8 +315,8 @@
                         "group": "S1",
                         "day": "SAT",
                         "time": "0830-1650",
-                        "venue": "RTP 02-04G",
-                        "remark": "Teaching Wk2-6"
+                        "venue": "LHS-TR+53",
+                        "remark": "Teaching Wk2,3,5-7"
                     },
                     {
                         "type": "SEM",
@@ -157,72 +325,6 @@
                         "time": "1830-2220",
                         "venue": "ABS-03-018",
                         "remark": "Teaching Wk12"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ET5211",
-        "title": "ENTREPRENEURIAL MINDSET & TECHNOLOGY INNOVATION~",
-        "academic_units": "3.0 AU",
-        "school_category": "Nanyang Technopreneurship Centre",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39001",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "S1",
-                        "day": "TUE",
-                        "time": "1030-1320",
-                        "venue": "RTP 02-04H",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ET5216",
-        "title": "VENTURE CAPITAL INVESTMENT & PRACTICES*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Nanyang Technopreneurship Centre",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39016",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "S1",
-                        "day": "TUE",
-                        "time": "1730-2120",
-                        "venue": "RTP 02-04G",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ET5218",
-        "title": "INNOVATION & COMMERCIALIZATION OF TECHNOLOGIES*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Nanyang Technopreneurship Centre",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "39017",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "S1",
-                        "day": "THU",
-                        "time": "1830-2120",
-                        "venue": "RTP 02-04G",
-                        "remark": ""
                     }
                 ]
             }

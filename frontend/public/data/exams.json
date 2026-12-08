@@ -11,13 +11,7 @@
         "time": "9.00 am",
         "duration": "3 hr"
     },
-    "BF3204": {
-        "date": "23 November 2026",
-        "day": "Monday",
-        "time": "9.00 am",
-        "duration": "2 hr"
-    },
-    "BF3218": {
+    "BF3218+": {
         "date": "23 November 2026",
         "day": "Monday",
         "time": "9.00 am",
@@ -29,7 +23,7 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "CY1308": {
+    "CY1308+": {
         "date": "23 November 2026",
         "day": "Monday",
         "time": "9.00 am",
@@ -47,7 +41,7 @@
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
-    "MA3701": {
+    "MA3701*": {
         "date": "23 November 2026",
         "day": "Monday",
         "time": "9.00 am",
@@ -58,6 +52,12 @@
         "day": "Monday",
         "time": "9.00 am",
         "duration": "2 hr"
+    },
+    "MS4014": {
+        "date": "23 November 2026",
+        "day": "Monday",
+        "time": "9.00 am",
+        "duration": "1 hr 30 min"
     },
     "SC2104": {
         "date": "23 November 2026",
@@ -95,7 +95,7 @@
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "BG4341": {
+    "BG4341+": {
         "date": "23 November 2026",
         "day": "Monday",
         "time": "1.00 pm",
@@ -113,7 +113,7 @@
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "CH4341": {
+    "CH4341+": {
         "date": "23 November 2026",
         "day": "Monday",
         "time": "1.00 pm",
@@ -125,7 +125,7 @@
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "HL2007": {
+    "HL2007+": {
         "date": "23 November 2026",
         "day": "Monday",
         "time": "1.00 pm",
@@ -143,7 +143,7 @@
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "MS4660": {
+    "MS4660+": {
         "date": "23 November 2026",
         "day": "Monday",
         "time": "1.00 pm",
@@ -155,7 +155,7 @@
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "PH4408": {
+    "PH4408+": {
         "date": "23 November 2026",
         "day": "Monday",
         "time": "1.00 pm",
@@ -227,25 +227,31 @@
         "time": "5.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MA4884": {
+    "MA4884+": {
         "date": "23 November 2026",
         "day": "Monday",
         "time": "5.00 pm",
         "duration": "2 hr 30 min"
     },
-    "PH2104": {
+    "PH2104+": {
         "date": "23 November 2026",
         "day": "Monday",
         "time": "5.00 pm",
         "duration": "2 hr"
     },
-    "SC1004": {
+    "SC1004+": {
         "date": "23 November 2026",
         "day": "Monday",
         "time": "5.00 pm",
         "duration": "2 hr"
     },
-    "AC3102": {
+    "AB1211": {
+        "date": "24 November 2026",
+        "day": "Tuesday",
+        "time": "9.00 am",
+        "duration": "2 hr"
+    },
+    "AC3102*": {
         "date": "24 November 2026",
         "day": "Tuesday",
         "time": "9.00 am",
@@ -281,7 +287,7 @@
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
-    "MH1802": {
+    "MH1802+": {
         "date": "24 November 2026",
         "day": "Tuesday",
         "time": "9.00 am",
@@ -293,31 +299,25 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "PH3102": {
+    "PH3102+": {
         "date": "24 November 2026",
         "day": "Tuesday",
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
-    "SC2006": {
+    "SC2006*": {
         "date": "24 November 2026",
         "day": "Tuesday",
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "BF3207": {
-        "date": "24 November 2026",
-        "day": "Tuesday",
-        "time": "1.00 pm",
-        "duration": "2 hr"
-    },
-    "BF3219": {
-        "date": "24 November 2026",
-        "day": "Tuesday",
-        "time": "1.00 pm",
-        "duration": "2 hr"
-    },
     "BS4015": {
+        "date": "24 November 2026",
+        "day": "Tuesday",
+        "time": "1.00 pm",
+        "duration": "2 hr"
+    },
+    "CV2012+": {
         "date": "24 November 2026",
         "day": "Tuesday",
         "time": "1.00 pm",
@@ -347,25 +347,25 @@
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "MA4702": {
+    "MA4702*": {
         "date": "24 November 2026",
         "day": "Tuesday",
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MA4856": {
+    "MA4856+": {
         "date": "24 November 2026",
         "day": "Tuesday",
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MH2500": {
+    "MH2500+": {
         "date": "24 November 2026",
         "day": "Tuesday",
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "MH4930": {
+    "MH4930+": {
         "date": "24 November 2026",
         "day": "Tuesday",
         "time": "1.00 pm",
@@ -383,19 +383,25 @@
         "time": "1.00 pm",
         "duration": "2 hr"
     },
+    "MT2004": {
+        "date": "24 November 2026",
+        "day": "Tuesday",
+        "time": "1.00 pm",
+        "duration": "2 hr"
+    },
     "SC1005": {
         "date": "24 November 2026",
         "day": "Tuesday",
         "time": "1.00 pm",
         "duration": "1 hr 30 min"
     },
-    "AB0403": {
+    "AB0403+": {
         "date": "24 November 2026",
         "day": "Tuesday",
         "time": "5.00 pm",
         "duration": "1 hr 30 min"
     },
-    "BG1141": {
+    "BG1141+": {
         "date": "24 November 2026",
         "day": "Tuesday",
         "time": "5.00 pm",
@@ -413,13 +419,13 @@
         "time": "5.00 pm",
         "duration": "2 hr"
     },
-    "CH3104": {
+    "CH3104+": {
         "date": "24 November 2026",
         "day": "Tuesday",
         "time": "5.00 pm",
         "duration": "2 hr"
     },
-    "CM3011": {
+    "CM3011*": {
         "date": "24 November 2026",
         "day": "Tuesday",
         "time": "5.00 pm",
@@ -443,7 +449,7 @@
         "time": "5.00 pm",
         "duration": "2 hr"
     },
-    "HL1002": {
+    "HL1002+": {
         "date": "24 November 2026",
         "day": "Tuesday",
         "time": "5.00 pm",
@@ -455,7 +461,7 @@
         "time": "5.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MH4521": {
+    "MH4521+": {
         "date": "24 November 2026",
         "day": "Tuesday",
         "time": "5.00 pm",
@@ -491,13 +497,7 @@
         "time": "9.00 am",
         "duration": "3 hr"
     },
-    "BF3203": {
-        "date": "25 November 2026",
-        "day": "Wednesday",
-        "time": "9.00 am",
-        "duration": "2 hr 30 min"
-    },
-    "BF3217": {
+    "BF3217*": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "9.00 am",
@@ -509,13 +509,19 @@
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
+    "CB1117": {
+        "date": "25 November 2026",
+        "day": "Wednesday",
+        "time": "9.00 am",
+        "duration": "2 hr"
+    },
     "CM2021": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "CV3011": {
+    "CV3011+": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "9.00 am",
@@ -533,7 +539,7 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "EE4647": {
+    "EE4647+": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "9.00 am",
@@ -551,7 +557,7 @@
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
-    "MA4804": {
+    "MA4804*": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "9.00 am",
@@ -575,7 +581,7 @@
         "time": "9.00 am",
         "duration": "1 hr 30 min"
     },
-    "AC2104": {
+    "AC2104*": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "1.00 pm",
@@ -587,7 +593,7 @@
         "time": "1.00 pm",
         "duration": "3 hr"
     },
-    "BG2142": {
+    "BG2142+": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "1.00 pm",
@@ -605,13 +611,19 @@
         "time": "1.00 pm",
         "duration": "2 hr"
     },
+    "CH2123*": {
+        "date": "25 November 2026",
+        "day": "Wednesday",
+        "time": "1.00 pm",
+        "duration": "2 hr"
+    },
     "EE2103": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "HC1001": {
+    "HC1001+": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "1.00 pm",
@@ -623,7 +635,7 @@
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "HH3019": {
+    "HH3019*": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "1.00 pm",
@@ -641,31 +653,31 @@
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "HP4108": {
+    "HP4108*": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MA3004": {
+    "MA3004+": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MA4705": {
+    "MA4705+": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MH3220": {
+    "MH3220+": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "MH4931": {
+    "MH4931+": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "1.00 pm",
@@ -683,7 +695,7 @@
         "time": "1.00 pm",
         "duration": "1 hr"
     },
-    "PH3601": {
+    "PH3601+": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "1.00 pm",
@@ -695,19 +707,19 @@
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "SC4000": {
+    "SC4000*": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "BE1401": {
+    "BE1401*": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "5.00 pm",
         "duration": "2 hr"
     },
-    "BE1402": {
+    "BE1402*": {
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "5.00 pm",
@@ -729,7 +741,7 @@
         "date": "25 November 2026",
         "day": "Wednesday",
         "time": "5.00 pm",
-        "duration": "2 hr 30 min"
+        "duration": "2 hr"
     },
     "PH1011": {
         "date": "25 November 2026",
@@ -749,7 +761,7 @@
         "time": "5.00 pm",
         "duration": "2 hr"
     },
-    "AB1301": {
+    "AB1301*": {
         "date": "26 November 2026",
         "day": "Thursday",
         "time": "9.00 am",
@@ -767,7 +779,7 @@
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
-    "HC4035": {
+    "HC4035*": {
         "date": "26 November 2026",
         "day": "Thursday",
         "time": "9.00 am",
@@ -779,7 +791,7 @@
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
-    "HL3012": {
+    "HL3012*": {
         "date": "26 November 2026",
         "day": "Thursday",
         "time": "9.00 am",
@@ -791,19 +803,19 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "MA3005": {
+    "MA3005+": {
         "date": "26 November 2026",
         "day": "Thursday",
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
-    "MA3705": {
+    "MA3705+": {
         "date": "26 November 2026",
         "day": "Thursday",
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
-    "MT3001": {
+    "MT3001*": {
         "date": "26 November 2026",
         "day": "Thursday",
         "time": "9.00 am",
@@ -821,7 +833,7 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "AC3103": {
+    "AC3103*": {
         "date": "26 November 2026",
         "day": "Thursday",
         "time": "1.00 pm",
@@ -881,13 +893,13 @@
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MA2024": {
+    "MA2024+": {
         "date": "26 November 2026",
         "day": "Thursday",
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MH2100": {
+    "MH2100+": {
         "date": "26 November 2026",
         "day": "Thursday",
         "time": "1.00 pm",
@@ -900,12 +912,6 @@
         "duration": "2 hr"
     },
     "MS4013": {
-        "date": "26 November 2026",
-        "day": "Thursday",
-        "time": "1.00 pm",
-        "duration": "1 hr"
-    },
-    "SC1006": {
         "date": "26 November 2026",
         "day": "Thursday",
         "time": "1.00 pm",
@@ -947,13 +953,13 @@
         "time": "5.00 pm",
         "duration": "2 hr 30 min"
     },
-    "HN5010": {
+    "HN5010+": {
         "date": "26 November 2026",
         "day": "Thursday",
         "time": "5.00 pm",
         "duration": "1 hr 30 min"
     },
-    "IE4476": {
+    "IE4476+": {
         "date": "26 November 2026",
         "day": "Thursday",
         "time": "5.00 pm",
@@ -989,13 +995,13 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "CH2103": {
+    "CH2103*": {
         "date": "27 November 2026",
         "day": "Friday",
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
-    "CM3041": {
+    "CM3041+": {
         "date": "27 November 2026",
         "day": "Friday",
         "time": "9.00 am",
@@ -1013,13 +1019,13 @@
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
-    "EE4523": {
+    "EE4523*": {
         "date": "27 November 2026",
         "day": "Friday",
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "EG2810": {
+    "EG2810+": {
         "date": "27 November 2026",
         "day": "Friday",
         "time": "9.00 am",
@@ -1043,7 +1049,7 @@
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
-    "MA2701": {
+    "MA2701+": {
         "date": "27 November 2026",
         "day": "Friday",
         "time": "9.00 am",
@@ -1067,7 +1073,13 @@
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
-    "AC3104": {
+    "SC3271+": {
+        "date": "27 November 2026",
+        "day": "Friday",
+        "time": "9.00 am",
+        "duration": "2 hr"
+    },
+    "AC3104*": {
         "date": "27 November 2026",
         "day": "Friday",
         "time": "2.30 pm",
@@ -1085,7 +1097,7 @@
         "time": "2.30 pm",
         "duration": "2 hr 30 min"
     },
-    "CH3121": {
+    "CH3121*": {
         "date": "27 November 2026",
         "day": "Friday",
         "time": "2.30 pm",
@@ -1103,7 +1115,7 @@
         "time": "2.30 pm",
         "duration": "2 hr 30 min"
     },
-    "HC2040": {
+    "HC2040*": {
         "date": "27 November 2026",
         "day": "Friday",
         "time": "2.30 pm",
@@ -1127,13 +1139,13 @@
         "time": "2.30 pm",
         "duration": "2 hr"
     },
-    "MA3002": {
+    "MA3002+": {
         "date": "27 November 2026",
         "day": "Friday",
         "time": "2.30 pm",
         "duration": "2 hr 30 min"
     },
-    "MA4881": {
+    "MA4881+": {
         "date": "27 November 2026",
         "day": "Friday",
         "time": "2.30 pm",
@@ -1157,25 +1169,19 @@
         "time": "2.30 pm",
         "duration": "2 hr"
     },
-    "PH3101": {
+    "PH3101+": {
         "date": "27 November 2026",
         "day": "Friday",
         "time": "2.30 pm",
         "duration": "2 hr 30 min"
     },
-    "AC2105": {
+    "AC2105*": {
         "date": "28 November 2026",
         "day": "Saturday",
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
-    "BF2216": {
-        "date": "28 November 2026",
-        "day": "Saturday",
-        "time": "9.00 am",
-        "duration": "2 hr 30 min"
-    },
-    "BF2226": {
+    "BF2226*": {
         "date": "28 November 2026",
         "day": "Saturday",
         "time": "9.00 am",
@@ -1187,7 +1193,7 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "CV4111": {
+    "CV4111+": {
         "date": "28 November 2026",
         "day": "Saturday",
         "time": "9.00 am",
@@ -1223,19 +1229,13 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "BF2209": {
+    "BF2221+": {
         "date": "28 November 2026",
         "day": "Saturday",
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "BF2221": {
-        "date": "28 November 2026",
-        "day": "Saturday",
-        "time": "1.00 pm",
-        "duration": "2 hr 30 min"
-    },
-    "CV4102": {
+    "CV4102*": {
         "date": "28 November 2026",
         "day": "Saturday",
         "time": "1.00 pm",
@@ -1251,7 +1251,7 @@
         "date": "28 November 2026",
         "day": "Saturday",
         "time": "1.00 pm",
-        "duration": "2 hr 30 min"
+        "duration": "2 hr"
     },
     "HP3901": {
         "date": "28 November 2026",
@@ -1271,25 +1271,25 @@
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "MA3702": {
+    "MA3702+": {
         "date": "28 November 2026",
         "day": "Saturday",
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MA4002": {
+    "MA4002*": {
         "date": "28 November 2026",
         "day": "Saturday",
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "SC4001": {
+    "SC4001*": {
         "date": "28 November 2026",
         "day": "Saturday",
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "AC2301": {
+    "AC2301+": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "9.00 am",
@@ -1300,18 +1300,6 @@
         "day": "Monday",
         "time": "9.00 am",
         "duration": "2 hr"
-    },
-    "BR3208": {
-        "date": "30 November 2026",
-        "day": "Monday",
-        "time": "9.00 am",
-        "duration": "2 hr 30 min"
-    },
-    "BR3211": {
-        "date": "30 November 2026",
-        "day": "Monday",
-        "time": "9.00 am",
-        "duration": "2 hr 30 min"
     },
     "BS2024": {
         "date": "30 November 2026",
@@ -1343,7 +1331,7 @@
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
-    "IE4483": {
+    "IE4483+": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "9.00 am",
@@ -1373,7 +1361,7 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "PH1105": {
+    "PH1105+": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "9.00 am",
@@ -1385,37 +1373,31 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "PH4603": {
-        "date": "30 November 2026",
-        "day": "Monday",
-        "time": "9.00 am",
-        "duration": "2 hr"
-    },
     "SC3061": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "SC3102": {
+    "SC3102+": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "AC1103": {
+    "AC1103*": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "AC2401": {
+    "AC2401*": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "BF3123": {
+    "BF3123*": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "1.00 pm",
@@ -1439,7 +1421,7 @@
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "CM3031": {
+    "CM3031*": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "1.00 pm",
@@ -1463,7 +1445,7 @@
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "HH1004": {
+    "HH1004*": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "1.00 pm",
@@ -1487,7 +1469,7 @@
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "IE4497": {
+    "IE4497+": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "1.00 pm",
@@ -1499,13 +1481,13 @@
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MA4849": {
+    "MA4849+": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MH1300": {
+    "MH1300+": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "1.00 pm",
@@ -1523,13 +1505,13 @@
         "time": "1.00 pm",
         "duration": "1 hr"
     },
-    "PH3103": {
+    "PH3103+": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "BG2119": {
+    "BG2119+": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "5.00 pm",
@@ -1541,7 +1523,7 @@
         "time": "5.00 pm",
         "duration": "2 hr"
     },
-    "BU5501": {
+    "BU5501*": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "5.00 pm",
@@ -1595,19 +1577,19 @@
         "time": "5.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MA3001": {
+    "MA3001*": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "5.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MH2814": {
+    "MH2814+": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "5.00 pm",
         "duration": "2 hr"
     },
-    "MH4514": {
+    "MH4514+": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "5.00 pm",
@@ -1619,7 +1601,7 @@
         "time": "5.00 pm",
         "duration": "2 hr"
     },
-    "PH3602": {
+    "PH3602+": {
         "date": "30 November 2026",
         "day": "Monday",
         "time": "5.00 pm",
@@ -1637,7 +1619,7 @@
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
-    "CH2010": {
+    "CH2010*": {
         "date": "1 December 2026",
         "day": "Tuesday",
         "time": "9.00 am",
@@ -1665,9 +1647,9 @@
         "date": "1 December 2026",
         "day": "Tuesday",
         "time": "9.00 am",
-        "duration": "2 hr 30 min"
+        "duration": "2 hr"
     },
-    "HL3037": {
+    "HL3037+": {
         "date": "1 December 2026",
         "day": "Tuesday",
         "time": "9.00 am",
@@ -1679,7 +1661,7 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "MA2002": {
+    "MA2002+": {
         "date": "1 December 2026",
         "day": "Tuesday",
         "time": "9.00 am",
@@ -1709,7 +1691,7 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "SC3040": {
+    "SC3040*": {
         "date": "1 December 2026",
         "day": "Tuesday",
         "time": "9.00 am",
@@ -1745,7 +1727,7 @@
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "HL1001": {
+    "HL1001*": {
         "date": "1 December 2026",
         "day": "Tuesday",
         "time": "1.00 pm",
@@ -1763,13 +1745,13 @@
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MA2011": {
+    "MA2011+": {
         "date": "1 December 2026",
         "day": "Tuesday",
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MA3703": {
+    "MA3703+": {
         "date": "1 December 2026",
         "day": "Tuesday",
         "time": "1.00 pm",
@@ -1811,7 +1793,7 @@
         "time": "5.00 pm",
         "duration": "2 hr"
     },
-    "CH3111": {
+    "CH3111*": {
         "date": "1 December 2026",
         "day": "Tuesday",
         "time": "5.00 pm",
@@ -1823,7 +1805,7 @@
         "time": "5.00 pm",
         "duration": "2 hr"
     },
-    "EE2102": {
+    "EE2102+": {
         "date": "1 December 2026",
         "day": "Tuesday",
         "time": "5.00 pm",
@@ -1841,7 +1823,7 @@
         "time": "5.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MA4832": {
+    "MA4832*": {
         "date": "1 December 2026",
         "day": "Tuesday",
         "time": "5.00 pm",
@@ -1877,19 +1859,13 @@
         "time": "5.00 pm",
         "duration": "2 hr"
     },
-    "AC2302": {
+    "AC2302*": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
-    "BF3201": {
-        "date": "2 December 2026",
-        "day": "Wednesday",
-        "time": "9.00 am",
-        "duration": "2 hr 30 min"
-    },
-    "BF3215": {
+    "BF3215+": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "9.00 am",
@@ -1907,7 +1883,7 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "CH2108": {
+    "CH2108*": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "9.00 am",
@@ -1949,7 +1925,7 @@
         "time": "9.00 am",
         "duration": "2 hr 30 min"
     },
-    "MH1811": {
+    "MH1811+": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "9.00 am",
@@ -1967,7 +1943,7 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "PH2103": {
+    "PH2103+": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "9.00 am",
@@ -1985,25 +1961,19 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "AC2101": {
+    "AC2101*": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "BF3202": {
+    "BF3216+": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "BF3216": {
-        "date": "2 December 2026",
-        "day": "Wednesday",
-        "time": "1.00 pm",
-        "duration": "2 hr 30 min"
-    },
-    "BS2023": {
+    "BS2023*": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "1.00 pm",
@@ -2021,7 +1991,7 @@
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "HS3002": {
+    "HS3002+": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "1.00 pm",
@@ -2033,7 +2003,7 @@
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "MA3003": {
+    "MA3003*": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "1.00 pm",
@@ -2075,25 +2045,25 @@
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "AC1104": {
+    "AC1104*": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "5.00 pm",
         "duration": "2 hr 30 min"
     },
-    "CH3140": {
+    "CH3140*": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "5.00 pm",
         "duration": "2 hr"
     },
-    "EE5081": {
+    "EE5081*": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "5.00 pm",
         "duration": "2 hr"
     },
-    "EN4104": {
+    "EN4104+": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "5.00 pm",
@@ -2105,7 +2075,7 @@
         "time": "5.00 pm",
         "duration": "2 hr 30 min"
     },
-    "HH1001": {
+    "HH1001*": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "5.00 pm",
@@ -2117,25 +2087,25 @@
         "time": "5.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MA1001": {
+    "MA1001+": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "5.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MA4704": {
+    "MA4704*": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "5.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MH4311": {
+    "MH4311*": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "5.00 pm",
         "duration": "2 hr"
     },
-    "MH4513": {
+    "MH4513+": {
         "date": "2 December 2026",
         "day": "Wednesday",
         "time": "5.00 pm",
@@ -2159,7 +2129,7 @@
         "time": "5.00 pm",
         "duration": "2 hr"
     },
-    "BL5305": {
+    "BL5305*": {
         "date": "3 December 2026",
         "day": "Thursday",
         "time": "9.00 am",
@@ -2183,7 +2153,7 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "EE4323": {
+    "EE4323*": {
         "date": "3 December 2026",
         "day": "Thursday",
         "time": "9.00 am",
@@ -2219,7 +2189,7 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "MA4825": {
+    "MA4825*": {
         "date": "3 December 2026",
         "day": "Thursday",
         "time": "9.00 am",
@@ -2231,13 +2201,13 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "MH3510": {
+    "MH3510+": {
         "date": "3 December 2026",
         "day": "Thursday",
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "MH3520": {
+    "MH3520+": {
         "date": "3 December 2026",
         "day": "Thursday",
         "time": "9.00 am",
@@ -2255,13 +2225,7 @@
         "time": "9.00 am",
         "duration": "2 hr"
     },
-    "BF2201": {
-        "date": "3 December 2026",
-        "day": "Thursday",
-        "time": "1.00 pm",
-        "duration": "2 hr"
-    },
-    "BF2219": {
+    "BF2219*": {
         "date": "3 December 2026",
         "day": "Thursday",
         "time": "1.00 pm",
@@ -2273,7 +2237,7 @@
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "CV2013": {
+    "CV2013+": {
         "date": "3 December 2026",
         "day": "Thursday",
         "time": "1.00 pm",
@@ -2285,7 +2249,7 @@
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "EN2004": {
+    "EN2004+": {
         "date": "3 December 2026",
         "day": "Thursday",
         "time": "1.00 pm",
@@ -2303,31 +2267,31 @@
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MA4811": {
+    "MA4811*": {
         "date": "3 December 2026",
         "day": "Thursday",
         "time": "1.00 pm",
         "duration": "2 hr 30 min"
     },
-    "MA4880": {
+    "MA4880+": {
         "date": "3 December 2026",
         "day": "Thursday",
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "MH3300": {
+    "MH3300+": {
         "date": "3 December 2026",
         "day": "Thursday",
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "MH4511": {
+    "MH4511+": {
         "date": "3 December 2026",
         "day": "Thursday",
         "time": "1.00 pm",
         "duration": "2 hr"
     },
-    "MH4932": {
+    "MH4932+": {
         "date": "3 December 2026",
         "day": "Thursday",
         "time": "1.00 pm",

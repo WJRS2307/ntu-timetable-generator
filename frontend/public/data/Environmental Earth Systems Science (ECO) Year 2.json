@@ -1,186 +1,5 @@
 [
     {
-        "course_code": "BS1001",
-        "title": "INTRODUCTORY BIOLOGY*~#",
-        "academic_units": "3.0 AU",
-        "school_category": "Environmental Earth Systems Science (ECO) Year 2",
-        "exam": {
-            "date": "23 November 2026",
-            "day": "Monday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "08504",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "TUE",
-                        "time": "1230-1520",
-                        "venue": "LT19A",
-                        "remark": "Teaching Wk8"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "TUE",
-                        "time": "1330-1420",
-                        "venue": "LT19A",
-                        "remark": "Teaching Wk1-7,9-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "08505",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "TUE",
-                        "time": "1230-1520",
-                        "venue": "LT19A",
-                        "remark": "Teaching Wk8"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "TUE",
-                        "time": "1330-1420",
-                        "venue": "LT19A",
-                        "remark": "Teaching Wk1-7,9-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BS2002",
-        "title": "MICROBIOLOGY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Environmental Earth Systems Science (ECO) Year 2",
-        "exam": {
-            "date": "24 November 2026",
-            "day": "Tuesday",
-            "time": "9.00 am",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "08721",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LKC-LT",
-                        "remark": "Teaching Wk8"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LT23",
-                        "remark": "Teaching Wk1-7,9-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T7",
-                        "day": "FRI",
-                        "time": "1730-1820",
-                        "venue": "LHN-TR+20",
-                        "remark": "Teaching Wk1-7,9,12"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P2",
-                        "day": "FRI",
-                        "time": "1230-1520",
-                        "venue": "WET LAB",
-                        "remark": "Teaching Wk10,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "08722",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LKC-LT",
-                        "remark": "Teaching Wk8"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LT23",
-                        "remark": "Teaching Wk1-7,9-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T8",
-                        "day": "FRI",
-                        "time": "1730-1820",
-                        "venue": "LHN-TR+21",
-                        "remark": "Teaching Wk1-7,9,12"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P2",
-                        "day": "FRI",
-                        "time": "1230-1520",
-                        "venue": "WET LAB",
-                        "remark": "Teaching Wk10,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "08725",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LKC-LT",
-                        "remark": "Teaching Wk8"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LT23",
-                        "remark": "Teaching Wk1-7,9-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T11",
-                        "day": "FRI",
-                        "time": "1630-1720",
-                        "venue": "LHN-TR+21",
-                        "remark": "Teaching Wk1-7,9,12"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P2",
-                        "day": "FRI",
-                        "time": "1230-1520",
-                        "venue": "WET LAB",
-                        "remark": "Teaching Wk10,11"
-                    }
-                ]
-            }
-        ]
-    },
-    {
         "course_code": "CC0003",
         "title": "ETHICS & CIVICS IN A MULTICULTURAL WORLD",
         "academic_units": "2.0 AU",
@@ -209,7 +28,15 @@
                         "day": "MON",
                         "time": "1030-1220",
                         "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T002",
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -220,8 +47,8 @@
                         "type": "TUT",
                         "group": "T003",
                         "day": "MON",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+11",
+                        "time": "1230-1420",
+                        "venue": "LHN-TR+05",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
                 ]
@@ -233,9 +60,17 @@
                         "type": "TUT",
                         "group": "T004",
                         "day": "MON",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "time": "1230-1420",
+                        "venue": "LHN-TR+06",
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T004",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -246,8 +81,8 @@
                         "type": "TUT",
                         "group": "T005",
                         "day": "MON",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+43",
+                        "time": "1230-1420",
+                        "venue": "LHN-TR+11",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
                 ]
@@ -259,9 +94,17 @@
                         "type": "TUT",
                         "group": "T006",
                         "day": "MON",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+53",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "time": "1430-1620",
+                        "venue": "LHN-TR+06",
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T006",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -272,7 +115,7 @@
                         "type": "TUT",
                         "group": "T007",
                         "day": "MON",
-                        "time": "1230-1420",
+                        "time": "1430-1620",
                         "venue": "LHN-TR+05",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
@@ -285,9 +128,17 @@
                         "type": "TUT",
                         "group": "T008",
                         "day": "MON",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "time": "1430-1620",
+                        "venue": "LHN-TR+10",
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T008",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -298,8 +149,8 @@
                         "type": "TUT",
                         "group": "T009",
                         "day": "MON",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+11",
+                        "time": "1630-1820",
+                        "venue": "LHN-TR+05",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
                 ]
@@ -311,9 +162,17 @@
                         "type": "TUT",
                         "group": "T010",
                         "day": "MON",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "time": "1630-1820",
+                        "venue": "LHN-TR+06",
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T010",
+                        "day": "MON",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -323,9 +182,9 @@
                     {
                         "type": "TUT",
                         "group": "T011",
-                        "day": "MON",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+43",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+05",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
                 ]
@@ -336,10 +195,18 @@
                     {
                         "type": "TUT",
                         "group": "T012",
-                        "day": "MON",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+53",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+06",
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T012",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -349,8 +216,8 @@
                     {
                         "type": "TUT",
                         "group": "T013",
-                        "day": "MON",
-                        "time": "1430-1620",
+                        "day": "TUE",
+                        "time": "1230-1420",
                         "venue": "LHN-TR+05",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
@@ -362,10 +229,18 @@
                     {
                         "type": "TUT",
                         "group": "T014",
-                        "day": "MON",
-                        "time": "1430-1620",
+                        "day": "TUE",
+                        "time": "1230-1420",
                         "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T014",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -375,8 +250,8 @@
                     {
                         "type": "TUT",
                         "group": "T015",
-                        "day": "MON",
-                        "time": "1430-1620",
+                        "day": "TUE",
+                        "time": "1230-1420",
                         "venue": "LHN-TR+11",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
@@ -388,10 +263,18 @@
                     {
                         "type": "TUT",
                         "group": "T016",
-                        "day": "MON",
+                        "day": "TUE",
                         "time": "1430-1620",
-                        "venue": "LHN-TR+10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "venue": "LHN-TR+06",
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T016",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -401,9 +284,9 @@
                     {
                         "type": "TUT",
                         "group": "T017",
-                        "day": "MON",
+                        "day": "TUE",
                         "time": "1430-1620",
-                        "venue": "LHN-TR+43",
+                        "venue": "LHN-TR+05",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
                 ]
@@ -414,10 +297,18 @@
                     {
                         "type": "TUT",
                         "group": "T018",
-                        "day": "MON",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "LHN-TR+10",
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T018",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -427,9 +318,9 @@
                     {
                         "type": "TUT",
                         "group": "T019",
-                        "day": "MON",
+                        "day": "TUE",
                         "time": "1630-1820",
-                        "venue": "LHN-TR+11",
+                        "venue": "LHN-TR+05",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
                 ]
@@ -440,10 +331,18 @@
                     {
                         "type": "TUT",
                         "group": "T020",
-                        "day": "MON",
+                        "day": "TUE",
                         "time": "1630-1820",
-                        "venue": "LHN-TR+10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "venue": "LHN-TR+06",
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T020",
+                        "day": "TUE",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -453,9 +352,9 @@
                     {
                         "type": "TUT",
                         "group": "T021",
-                        "day": "MON",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+43",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+05",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
                 ]
@@ -466,10 +365,18 @@
                     {
                         "type": "TUT",
                         "group": "T022",
-                        "day": "TUE",
+                        "day": "WED",
                         "time": "1030-1220",
                         "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T022",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -479,8 +386,8 @@
                     {
                         "type": "TUT",
                         "group": "T023",
-                        "day": "TUE",
-                        "time": "1030-1220",
+                        "day": "WED",
+                        "time": "1230-1420",
                         "venue": "LHN-TR+05",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
@@ -492,10 +399,18 @@
                     {
                         "type": "TUT",
                         "group": "T024",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "day": "WED",
+                        "time": "1230-1420",
+                        "venue": "LHN-TR+06",
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T024",
+                        "day": "WED",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -505,8 +420,8 @@
                     {
                         "type": "TUT",
                         "group": "T025",
-                        "day": "TUE",
-                        "time": "1030-1220",
+                        "day": "WED",
+                        "time": "1230-1420",
                         "venue": "LHN-TR+11",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
@@ -518,10 +433,18 @@
                     {
                         "type": "TUT",
                         "group": "T026",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+53",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "LHN-TR+06",
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T026",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -531,9 +454,9 @@
                     {
                         "type": "TUT",
                         "group": "T027",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+43",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "LHN-TR+05",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
                 ]
@@ -544,10 +467,18 @@
                     {
                         "type": "TUT",
                         "group": "T028",
-                        "day": "TUE",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "LHN-TR+10",
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T028",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -557,8 +488,8 @@
                     {
                         "type": "TUT",
                         "group": "T029",
-                        "day": "TUE",
-                        "time": "1230-1420",
+                        "day": "WED",
+                        "time": "1630-1820",
                         "venue": "LHN-TR+05",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
@@ -570,10 +501,18 @@
                     {
                         "type": "TUT",
                         "group": "T030",
-                        "day": "TUE",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "LHN-TR+06",
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T030",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -583,9 +522,9 @@
                     {
                         "type": "TUT",
                         "group": "T031",
-                        "day": "TUE",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+11",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+05",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
                 ]
@@ -596,10 +535,18 @@
                     {
                         "type": "TUT",
                         "group": "T032",
-                        "day": "TUE",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+53",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+06",
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T032",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -609,9 +556,9 @@
                     {
                         "type": "TUT",
                         "group": "T033",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1230-1420",
-                        "venue": "LHN-TR+43",
+                        "venue": "LHN-TR+05",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
                 ]
@@ -622,10 +569,18 @@
                     {
                         "type": "TUT",
                         "group": "T034",
-                        "day": "TUE",
-                        "time": "1430-1620",
+                        "day": "THU",
+                        "time": "1230-1420",
                         "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T034",
+                        "day": "THU",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -635,9 +590,9 @@
                     {
                         "type": "TUT",
                         "group": "T035",
-                        "day": "TUE",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+05",
+                        "day": "THU",
+                        "time": "1230-1420",
+                        "venue": "LHN-TR+11",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
                 ]
@@ -648,10 +603,18 @@
                     {
                         "type": "TUT",
                         "group": "T036",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1430-1620",
-                        "venue": "LHN-TR+10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "venue": "LHN-TR+06",
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T036",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -661,9 +624,9 @@
                     {
                         "type": "TUT",
                         "group": "T037",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1430-1620",
-                        "venue": "LHN-TR+11",
+                        "venue": "LHN-TR+05",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
                 ]
@@ -674,10 +637,18 @@
                     {
                         "type": "TUT",
                         "group": "T038",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1430-1620",
-                        "venue": "LHN-TR+53",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "venue": "LHN-TR+10",
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T038",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -687,7 +658,7 @@
                     {
                         "type": "TUT",
                         "group": "T039",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1630-1820",
                         "venue": "LHN-TR+05",
                         "remark": "Teaching Wk1,3,5,7,9,11"
@@ -700,10 +671,18 @@
                     {
                         "type": "TUT",
                         "group": "T040",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1630-1820",
                         "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T040",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -713,9 +692,9 @@
                     {
                         "type": "TUT",
                         "group": "T041",
-                        "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+11",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+05",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
                 ]
@@ -726,10 +705,18 @@
                     {
                         "type": "TUT",
                         "group": "T042",
-                        "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+06",
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T042",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -739,9 +726,9 @@
                     {
                         "type": "TUT",
                         "group": "T043",
-                        "day": "WED",
+                        "day": "FRI",
                         "time": "1030-1220",
-                        "venue": "LHN-TR+05",
+                        "venue": "LHN-TR+11",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
                 ]
@@ -752,10 +739,18 @@
                     {
                         "type": "TUT",
                         "group": "T044",
-                        "day": "WED",
-                        "time": "1030-1220",
+                        "day": "FRI",
+                        "time": "1230-1420",
                         "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T044",
+                        "day": "FRI",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -765,9 +760,9 @@
                     {
                         "type": "TUT",
                         "group": "T045",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+11",
+                        "day": "FRI",
+                        "time": "1230-1420",
+                        "venue": "LHN-TR+05",
                         "remark": "Teaching Wk1,3,5,7,9,11"
                     }
                 ]
@@ -778,690 +773,278 @@
                     {
                         "type": "TUT",
                         "group": "T046",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82547",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T047",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+43",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82548",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T048",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+53",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82549",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T049",
-                        "day": "WED",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+05",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82550",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T050",
-                        "day": "WED",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82551",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T051",
-                        "day": "WED",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+11",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82552",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T052",
-                        "day": "WED",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82553",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T053",
-                        "day": "WED",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+43",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82554",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T054",
-                        "day": "WED",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+53",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82555",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T055",
-                        "day": "WED",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+05",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82556",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T056",
-                        "day": "WED",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82557",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T057",
-                        "day": "WED",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+11",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82558",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T058",
-                        "day": "WED",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82559",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T059",
-                        "day": "WED",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+43",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82560",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T060",
-                        "day": "WED",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82561",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T061",
-                        "day": "WED",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+11",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82562",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T062",
-                        "day": "WED",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82563",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T063",
-                        "day": "WED",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+43",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82564",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T064",
-                        "day": "THU",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82565",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T065",
-                        "day": "THU",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+05",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82566",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T066",
-                        "day": "THU",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82567",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T067",
-                        "day": "THU",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+11",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82568",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T068",
-                        "day": "THU",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+53",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82569",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T069",
-                        "day": "THU",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+43",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82570",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T070",
-                        "day": "THU",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82571",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T071",
-                        "day": "THU",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+05",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82572",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T072",
-                        "day": "THU",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82573",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T073",
-                        "day": "THU",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+11",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82574",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T074",
-                        "day": "THU",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+53",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82575",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T075",
-                        "day": "THU",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+43",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82576",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T076",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82577",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T077",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+11",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82578",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T078",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82579",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T079",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+43",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82580",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T080",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+53",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82581",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T081",
-                        "day": "THU",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+11",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82582",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T082",
-                        "day": "THU",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82583",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T083",
-                        "day": "THU",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+43",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82584",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T084",
-                        "day": "THU",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82585",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T085",
-                        "day": "FRI",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+05",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82586",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T086",
-                        "day": "FRI",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82587",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T087",
-                        "day": "FRI",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+11",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82588",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T088",
-                        "day": "FRI",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+06",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "82589",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T089",
-                        "day": "FRI",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+05",
-                        "remark": "Teaching Wk1,3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "82590",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T090",
                         "day": "FRI",
                         "time": "1230-1420",
                         "venue": "LHN-TR+10",
-                        "remark": "Teaching Wk2,4,6,8,10,12"
+                        "remark": "Teaching Wk2,4,6,8,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T046",
+                        "day": "FRI",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "CM1001",
-        "title": "FOUNDATIONS OF CHEMISTRY I*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Environmental Earth Systems Science (ECO) Year 2",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "59011",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1020",
-                        "venue": "LT2A",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "LKC-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "MON",
-                        "time": "1430-1520",
-                        "venue": "SPMS-TR+13",
-                        "remark": "Teaching Wk3,5,7,9,11"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "LA6",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "CBC LAB",
-                        "remark": "Teaching Wk3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "59012",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1020",
-                        "venue": "LT2A",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "LKC-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "TUE",
-                        "time": "0930-1020",
-                        "venue": "SPMS-TR+13",
-                        "remark": "Teaching Wk3,5,7,9,11"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "LA2",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "CBC LAB",
-                        "remark": "Teaching Wk3,5,7,9,12"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ES2802",
-        "title": "GIS & THE EARTH SYSTEM",
+        "course_code": "ES0001",
+        "title": "THE PHYSICAL ENVIRONMENTS OF SINGAPORE*~",
         "academic_units": "3.0 AU",
         "school_category": "Environmental Earth Systems Science (ECO) Year 2",
         "exam": null,
         "indexes": [
             {
-                "index_number": "79015",
+                "index_number": "79200",
                 "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "LT13",
+                        "remark": ""
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "LT11",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES2002",
+        "title": "EARTH MATERIALS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science (ECO) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79207",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "N1.1-B2-1E",
+                        "remark": ""
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "N1.1-B2-1E",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES2003",
+        "title": "E2S2 BIOSPHERE",
+        "academic_units": "4.0 AU",
+        "school_category": "Environmental Earth Systems Science (ECO) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79208",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "LT5",
+                        "remark": ""
+                    },
                     {
                         "type": "TUT",
                         "group": "T",
-                        "day": "TUE",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "LT13",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES2004",
+        "title": "SEDIMENTARY GEOLOGY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science (ECO) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79209",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1330-1520",
+                        "venue": "N1.1-B2-1E",
+                        "remark": ""
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA",
+                        "day": "FRI",
+                        "time": "1530-1820",
+                        "venue": "N1.1-B2-1E",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES2203",
+        "title": "GLOBAL ENVIRONMENTAL POLITICS & GOVERNANCE*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science (ECO) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79210",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "N1.1-B2-1E",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "N1.1-B2-1E",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES2301",
+        "title": "PRINCIPLES OF HEREDITY & ECOLOGICAL GENETICS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science (ECO) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79211",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "0930-1120",
+                        "venue": "N1.1-B2-1B",
+                        "remark": ""
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA",
+                        "day": "WED",
                         "time": "0930-1220",
+                        "venue": "N1.1-B2-1B",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES2303",
+        "title": "INTRODUCTION TO ECOLOGY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science (ECO) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79701",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "LT10",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "LT10",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES2305",
+        "title": "INTRODUCTORY STATISTICS & NUMERICAL THINKING~",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science (ECO) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79222",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "N1.1-B2-1B",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "MON",
+                        "time": "1430-1520",
+                        "venue": "N1.1-B2-1B",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES3802",
+        "title": "THE URBAN ENVIRONMENT: ISSUES, ASSESSMENT, & MANAGEMENT*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science (ECO) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79702",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1230-1520",
                         "venue": "LHN-LT",
                         "remark": ""
                     }
@@ -1470,21 +1053,154 @@
         ]
     },
     {
-        "course_code": "HY0001",
-        "title": "ETHICS & MORAL REASONING",
-        "academic_units": "1.0 AU",
+        "course_code": "HH3048",
+        "title": "POLITICAL GEOLOGY~",
+        "academic_units": "3.0 AU",
         "school_category": "Environmental Earth Systems Science (ECO) Year 2",
         "exam": null,
         "indexes": [
             {
-                "index_number": "17991",
+                "index_number": "17627",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "1230-1520",
+                        "venue": "TR+80",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "1230-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MH3511",
+        "title": "DATA ANALYSIS WITH COMPUTER*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science (ECO) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "70621",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "SAT",
-                        "time": "1130-1220",
-                        "venue": "",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1530-1720",
+                        "venue": "SPMS-LT1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "MAS1",
+                        "day": "MON",
+                        "time": "1630-1820",
+                        "venue": "COMP LAB 3",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "70622",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1530-1720",
+                        "venue": "SPMS-LT1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "MAS2",
+                        "day": "TUE",
+                        "time": "1630-1820",
+                        "venue": "COMP LAB 3",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "70623",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1530-1720",
+                        "venue": "SPMS-LT1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "MAS3",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "COMP LAB 2",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "70624",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1530-1720",
+                        "venue": "SPMS-LT1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "MAS4",
+                        "day": "FRI",
+                        "time": "1330-1520",
+                        "venue": "COMP LAB 1",
                         "remark": ""
                     }
                 ]
@@ -1507,7 +1223,7 @@
                         "day": "MON",
                         "time": "1030-1220",
                         "venue": "LHN-TR+12",
-                        "remark": "Teaching Wk1-10"
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1520,7 +1236,7 @@
                         "day": "MON",
                         "time": "1030-1220",
                         "venue": "LHN-TR+14",
-                        "remark": "Teaching Wk1-10"
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1533,7 +1249,7 @@
                         "day": "MON",
                         "time": "1030-1220",
                         "venue": "LHN-TR+15",
-                        "remark": "Teaching Wk1-10"
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1544,9 +1260,9 @@
                         "type": "TUT",
                         "group": "T004",
                         "day": "MON",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+04",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1557,9 +1273,9 @@
                         "type": "TUT",
                         "group": "T005",
                         "day": "MON",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+12",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1030-1220",
+                        "venue": "ABS-04-019",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1571,8 +1287,8 @@
                         "group": "T006",
                         "day": "MON",
                         "time": "1230-1420",
-                        "venue": "LHN-TR+14",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+04",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1584,8 +1300,8 @@
                         "group": "T007",
                         "day": "MON",
                         "time": "1230-1420",
-                        "venue": "LHN-TR+15",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+12",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1597,8 +1313,8 @@
                         "group": "T008",
                         "day": "MON",
                         "time": "1230-1420",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+14",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1610,8 +1326,8 @@
                         "group": "T009",
                         "day": "MON",
                         "time": "1230-1420",
-                        "venue": "ABS-04-019",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1622,9 +1338,9 @@
                         "type": "TUT",
                         "group": "T010",
                         "day": "MON",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+04",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1230-1420",
+                        "venue": "LHN-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1635,9 +1351,9 @@
                         "type": "TUT",
                         "group": "T011",
                         "day": "MON",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1230-1420",
+                        "venue": "ABS-04-019",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1649,8 +1365,8 @@
                         "group": "T012",
                         "day": "MON",
                         "time": "1430-1620",
-                        "venue": "ABS-04-019",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+04",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1660,10 +1376,10 @@
                     {
                         "type": "TUT",
                         "group": "T013",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+04",
-                        "remark": "Teaching Wk1-10"
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "LHN-TR+14",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1673,10 +1389,10 @@
                     {
                         "type": "TUT",
                         "group": "T014",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+12",
-                        "remark": "Teaching Wk1-10"
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1686,10 +1402,10 @@
                     {
                         "type": "TUT",
                         "group": "T015",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+14",
-                        "remark": "Teaching Wk1-10"
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "LHN-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1699,10 +1415,10 @@
                     {
                         "type": "TUT",
                         "group": "T016",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+15",
-                        "remark": "Teaching Wk1-10"
+                        "day": "MON",
+                        "time": "1630-1820",
+                        "venue": "LHN-TR+14",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1712,10 +1428,10 @@
                     {
                         "type": "TUT",
                         "group": "T017",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk1-10"
+                        "day": "MON",
+                        "time": "1630-1820",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1725,10 +1441,10 @@
                     {
                         "type": "TUT",
                         "group": "T018",
-                        "day": "TUE",
-                        "time": "1030-1220",
+                        "day": "MON",
+                        "time": "1630-1820",
                         "venue": "ABS-04-019",
-                        "remark": "Teaching Wk1-10"
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1739,9 +1455,9 @@
                         "type": "TUT",
                         "group": "T019",
                         "day": "TUE",
-                        "time": "1230-1420",
+                        "time": "1030-1220",
                         "venue": "LHN-TR+04",
-                        "remark": "Teaching Wk1-10"
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1752,9 +1468,9 @@
                         "type": "TUT",
                         "group": "T020",
                         "day": "TUE",
-                        "time": "1230-1420",
+                        "time": "1030-1220",
                         "venue": "LHN-TR+12",
-                        "remark": "Teaching Wk1-10"
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1765,9 +1481,9 @@
                         "type": "TUT",
                         "group": "T021",
                         "day": "TUE",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+14",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1778,9 +1494,9 @@
                         "type": "TUT",
                         "group": "T022",
                         "day": "TUE",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+15",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1791,9 +1507,9 @@
                         "type": "TUT",
                         "group": "T023",
                         "day": "TUE",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1030-1220",
+                        "venue": "ABS-04-019",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1805,8 +1521,8 @@
                         "group": "T024",
                         "day": "TUE",
                         "time": "1230-1420",
-                        "venue": "ABS-04-019",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+04",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1817,9 +1533,9 @@
                         "type": "TUT",
                         "group": "T025",
                         "day": "TUE",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+04",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1230-1420",
+                        "venue": "LHN-TR+12",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1830,9 +1546,9 @@
                         "type": "TUT",
                         "group": "T026",
                         "day": "TUE",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+12",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1230-1420",
+                        "venue": "LHN-TR+14",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1843,9 +1559,9 @@
                         "type": "TUT",
                         "group": "T027",
                         "day": "TUE",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+14",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1230-1420",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1856,9 +1572,9 @@
                         "type": "TUT",
                         "group": "T028",
                         "day": "TUE",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+15",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1230-1420",
+                        "venue": "LHN-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1869,9 +1585,9 @@
                         "type": "TUT",
                         "group": "T029",
                         "day": "TUE",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1230-1420",
+                        "venue": "ABS-04-019",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1883,8 +1599,8 @@
                         "group": "T030",
                         "day": "TUE",
                         "time": "1430-1620",
-                        "venue": "ABS-04-019",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+04",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1895,9 +1611,9 @@
                         "type": "TUT",
                         "group": "T031",
                         "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+04",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1430-1620",
+                        "venue": "LHN-TR+12",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1908,9 +1624,9 @@
                         "type": "TUT",
                         "group": "T032",
                         "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+12",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1430-1620",
+                        "venue": "LHN-TR+14",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1921,9 +1637,9 @@
                         "type": "TUT",
                         "group": "T033",
                         "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+14",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1430-1620",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1935,8 +1651,8 @@
                         "group": "T034",
                         "day": "TUE",
                         "time": "1630-1820",
-                        "venue": "LHN-TR+15",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+04",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1948,8 +1664,8 @@
                         "group": "T035",
                         "day": "TUE",
                         "time": "1630-1820",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+12",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1961,8 +1677,8 @@
                         "group": "T036",
                         "day": "TUE",
                         "time": "1630-1820",
-                        "venue": "ABS-04-019",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+14",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1972,10 +1688,10 @@
                     {
                         "type": "TUT",
                         "group": "T037",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+04",
-                        "remark": "Teaching Wk1-10"
+                        "day": "TUE",
+                        "time": "1630-1820",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -1985,10 +1701,10 @@
                     {
                         "type": "TUT",
                         "group": "T038",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+12",
-                        "remark": "Teaching Wk1-10"
+                        "day": "TUE",
+                        "time": "1630-1820",
+                        "venue": "ABS-04-019",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2000,8 +1716,8 @@
                         "group": "T039",
                         "day": "WED",
                         "time": "1030-1220",
-                        "venue": "LHN-TR+14",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+04",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2013,8 +1729,8 @@
                         "group": "T040",
                         "day": "WED",
                         "time": "1030-1220",
-                        "venue": "LHN-TR+15",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+12",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2026,8 +1742,8 @@
                         "group": "T041",
                         "day": "WED",
                         "time": "1030-1220",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+14",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2039,8 +1755,8 @@
                         "group": "T042",
                         "day": "WED",
                         "time": "1030-1220",
-                        "venue": "ABS-04-019",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2051,9 +1767,9 @@
                         "type": "TUT",
                         "group": "T043",
                         "day": "WED",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+04",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2064,9 +1780,9 @@
                         "type": "TUT",
                         "group": "T044",
                         "day": "WED",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+12",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1030-1220",
+                        "venue": "ABS-04-019",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2078,8 +1794,8 @@
                         "group": "T045",
                         "day": "WED",
                         "time": "1230-1420",
-                        "venue": "LHN-TR+14",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+04",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2091,8 +1807,8 @@
                         "group": "T046",
                         "day": "WED",
                         "time": "1230-1420",
-                        "venue": "LHN-TR+15",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+12",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2104,8 +1820,8 @@
                         "group": "T047",
                         "day": "WED",
                         "time": "1230-1420",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+14",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2117,8 +1833,8 @@
                         "group": "T048",
                         "day": "WED",
                         "time": "1230-1420",
-                        "venue": "ABS-04-019",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2129,9 +1845,9 @@
                         "type": "TUT",
                         "group": "T049",
                         "day": "WED",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+12",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1230-1420",
+                        "venue": "LHN-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2142,9 +1858,9 @@
                         "type": "TUT",
                         "group": "T050",
                         "day": "WED",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+14",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1230-1420",
+                        "venue": "ABS-04-019",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2156,8 +1872,8 @@
                         "group": "T051",
                         "day": "WED",
                         "time": "1430-1620",
-                        "venue": "LHN-TR+15",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+04",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2169,8 +1885,8 @@
                         "group": "T052",
                         "day": "WED",
                         "time": "1430-1620",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+12",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2182,8 +1898,8 @@
                         "group": "T053",
                         "day": "WED",
                         "time": "1430-1620",
-                        "venue": "ABS-04-019",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+14",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2194,9 +1910,9 @@
                         "type": "TUT",
                         "group": "T054",
                         "day": "WED",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+12",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1430-1620",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2207,9 +1923,9 @@
                         "type": "TUT",
                         "group": "T055",
                         "day": "WED",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+14",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1430-1620",
+                        "venue": "LHN-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2221,8 +1937,8 @@
                         "group": "T056",
                         "day": "WED",
                         "time": "1630-1820",
-                        "venue": "LHN-TR+15",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+12",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2234,8 +1950,8 @@
                         "group": "T057",
                         "day": "WED",
                         "time": "1630-1820",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+14",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2247,8 +1963,8 @@
                         "group": "T058",
                         "day": "WED",
                         "time": "1630-1820",
-                        "venue": "ABS-04-019",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2258,10 +1974,10 @@
                     {
                         "type": "TUT",
                         "group": "T059",
-                        "day": "THU",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+04",
-                        "remark": "Teaching Wk1-10"
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "LHN-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2271,10 +1987,10 @@
                     {
                         "type": "TUT",
                         "group": "T060",
-                        "day": "THU",
-                        "time": "1030-1220",
-                        "venue": "LHN-TR+12",
-                        "remark": "Teaching Wk1-10"
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ABS-04-019",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2286,8 +2002,8 @@
                         "group": "T061",
                         "day": "THU",
                         "time": "1030-1220",
-                        "venue": "LHN-TR+14",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+04",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2299,8 +2015,8 @@
                         "group": "T062",
                         "day": "THU",
                         "time": "1030-1220",
-                        "venue": "LHN-TR+15",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+12",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2312,8 +2028,8 @@
                         "group": "T063",
                         "day": "THU",
                         "time": "1030-1220",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+14",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2325,8 +2041,8 @@
                         "group": "T064",
                         "day": "THU",
                         "time": "1030-1220",
-                        "venue": "ABS-04-019",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2337,9 +2053,9 @@
                         "type": "TUT",
                         "group": "T065",
                         "day": "THU",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+04",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2350,9 +2066,9 @@
                         "type": "TUT",
                         "group": "T066",
                         "day": "THU",
-                        "time": "1230-1420",
-                        "venue": "LHN-TR+12",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1030-1220",
+                        "venue": "ABS-04-019",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2364,8 +2080,8 @@
                         "group": "T067",
                         "day": "THU",
                         "time": "1230-1420",
-                        "venue": "LHN-TR+14",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+04",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2377,8 +2093,8 @@
                         "group": "T068",
                         "day": "THU",
                         "time": "1230-1420",
-                        "venue": "LHN-TR+15",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+12",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2390,8 +2106,8 @@
                         "group": "T069",
                         "day": "THU",
                         "time": "1230-1420",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+14",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2403,8 +2119,8 @@
                         "group": "T070",
                         "day": "THU",
                         "time": "1230-1420",
-                        "venue": "ABS-04-019",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2415,9 +2131,9 @@
                         "type": "TUT",
                         "group": "T071",
                         "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+04",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1230-1420",
+                        "venue": "LHN-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2428,9 +2144,9 @@
                         "type": "TUT",
                         "group": "T072",
                         "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "LHN-TR+12",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1230-1420",
+                        "venue": "ABS-04-019",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2442,8 +2158,8 @@
                         "group": "T073",
                         "day": "THU",
                         "time": "1430-1620",
-                        "venue": "LHN-TR+14",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+04",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2455,8 +2171,8 @@
                         "group": "T074",
                         "day": "THU",
                         "time": "1430-1620",
-                        "venue": "LHN-TR+15",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+12",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2468,8 +2184,8 @@
                         "group": "T075",
                         "day": "THU",
                         "time": "1430-1620",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+14",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2481,8 +2197,8 @@
                         "group": "T076",
                         "day": "THU",
                         "time": "1430-1620",
-                        "venue": "ABS-04-019",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2495,7 +2211,7 @@
                         "day": "THU",
                         "time": "1630-1820",
                         "venue": "LHN-TR+04",
-                        "remark": "Teaching Wk1-10"
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2507,8 +2223,8 @@
                         "group": "T078",
                         "day": "THU",
                         "time": "1630-1820",
-                        "venue": "LHN-TR+12",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+14",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2520,8 +2236,8 @@
                         "group": "T079",
                         "day": "THU",
                         "time": "1630-1820",
-                        "venue": "LHN-TR+14",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2533,8 +2249,8 @@
                         "group": "T080",
                         "day": "THU",
                         "time": "1630-1820",
-                        "venue": "LHN-TR+15",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "ABS-04-019",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2544,10 +2260,10 @@
                     {
                         "type": "TUT",
                         "group": "T081",
-                        "day": "THU",
-                        "time": "1630-1820",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk1-10"
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+12",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2557,10 +2273,10 @@
                     {
                         "type": "TUT",
                         "group": "T082",
-                        "day": "THU",
-                        "time": "1630-1820",
-                        "venue": "ABS-04-019",
-                        "remark": "Teaching Wk1-10"
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "LHN-TR+14",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2572,8 +2288,8 @@
                         "group": "T083",
                         "day": "FRI",
                         "time": "1030-1220",
-                        "venue": "LHN-TR+14",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2585,8 +2301,8 @@
                         "group": "T084",
                         "day": "FRI",
                         "time": "1030-1220",
-                        "venue": "LHN-TR+15",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "LHN-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2598,8 +2314,8 @@
                         "group": "T085",
                         "day": "FRI",
                         "time": "1030-1220",
-                        "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk1-10"
+                        "venue": "ABS-04-019",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2610,9 +2326,9 @@
                         "type": "TUT",
                         "group": "T086",
                         "day": "FRI",
-                        "time": "1030-1220",
-                        "venue": "ABS-04-019",
-                        "remark": "Teaching Wk1-10"
+                        "time": "1230-1420",
+                        "venue": "LHN-TR+12",
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2625,7 +2341,7 @@
                         "day": "FRI",
                         "time": "1230-1420",
                         "venue": "LHN-TR+14",
-                        "remark": "Teaching Wk1-10"
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2638,7 +2354,7 @@
                         "day": "FRI",
                         "time": "1230-1420",
                         "venue": "LHN-TR+15",
-                        "remark": "Teaching Wk1-10"
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2651,7 +2367,7 @@
                         "day": "FRI",
                         "time": "1230-1420",
                         "venue": "LHN-TR+37",
-                        "remark": "Teaching Wk1-10"
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             },
@@ -2664,230 +2380,68 @@
                         "day": "FRI",
                         "time": "1230-1420",
                         "venue": "ABS-04-019",
-                        "remark": "Teaching Wk1-10"
+                        "remark": "Teaching Wk1-4,6,7,9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "PH1104",
-        "title": "MECHANICS*~",
+        "course_code": "NH0001",
+        "title": "TECH-FOR-GOOD SERVICE LEARNING",
         "academic_units": "3.0 AU",
         "school_category": "Environmental Earth Systems Science (ECO) Year 2",
-        "exam": {
-            "date": "2 December 2026",
-            "day": "Wednesday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "70371",
+                "index_number": "46001",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "1130-1220",
-                        "venue": "SPMS-LT3",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
+                        "type": "SEM",
+                        "group": "S1",
                         "day": "MON",
-                        "time": "1230-1420",
-                        "venue": "SPMS-LT2",
+                        "time": "1830-2120",
+                        "venue": "COLLAB 1",
                         "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1530-1820",
-                        "venue": "SPMS-LT1",
-                        "remark": "Teaching Wk5,7,9,12"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "TUE",
-                        "time": "1330-1420",
-                        "venue": "SPMS-TR+6",
-                        "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "70372",
+                "index_number": "46002",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "1130-1220",
-                        "venue": "SPMS-LT3",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1230-1420",
-                        "venue": "SPMS-LT2",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
+                        "type": "SEM",
+                        "group": "S2",
                         "day": "TUE",
-                        "time": "1530-1820",
-                        "venue": "SPMS-LT1",
-                        "remark": "Teaching Wk5,7,9,12"
-                    },
+                        "time": "1830-2120",
+                        "venue": "LHN-TR+12",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "46003",
+                "lessons": [
                     {
-                        "type": "TUT",
-                        "group": "T2",
+                        "type": "SEM",
+                        "group": "S3",
                         "day": "WED",
-                        "time": "1330-1420",
-                        "venue": "SPMS-TR+7",
-                        "remark": "Teaching Wk2-13"
+                        "time": "1830-2120",
+                        "venue": "COLLAB 1",
+                        "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "70373",
+                "index_number": "46004",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
+                        "type": "SEM",
+                        "group": "S4",
                         "day": "THU",
-                        "time": "1130-1220",
-                        "venue": "SPMS-LT3",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1230-1420",
-                        "venue": "SPMS-LT2",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1530-1820",
-                        "venue": "SPMS-LT1",
-                        "remark": "Teaching Wk5,7,9,12"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "WED",
-                        "time": "1430-1520",
-                        "venue": "SPMS-TR+12",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "PH1105",
-        "title": "OPTICS, VIBRATIONS & WAVES*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Environmental Earth Systems Science (ECO) Year 2",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "9.00 am",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "70381",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "SPMS-LT1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "MON",
-                        "time": "0930-1020",
-                        "venue": "SPMS-TR+7",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "70382",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "SPMS-LT1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "MON",
-                        "time": "1530-1620",
-                        "venue": "SPMS-TR+7",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "70383",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "SPMS-LT1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "WED",
-                        "time": "1130-1220",
-                        "venue": "SPMS-TR+12",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "70384",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "0930-1120",
-                        "venue": "SPMS-LT1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T4",
-                        "day": "FRI",
-                        "time": "1430-1520",
-                        "venue": "SPMS-TR+13",
-                        "remark": "Teaching Wk2-13"
+                        "time": "1830-2120",
+                        "venue": "LHN-TR+12",
+                        "remark": "Teaching Wk1-3,5,7,9,13"
                     }
                 ]
             }

@@ -1,7 +1,7 @@
 [
     {
-        "course_code": "HY1001",
-        "title": "INTRODUCTION TO PHILOSOPHY*~",
+        "course_code": "HY2005",
+        "title": "POLITICAL PHILOSOPHY*~",
         "academic_units": "3.0 AU",
         "school_category": "Philosophy",
         "exam": null,
@@ -12,18 +12,34 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1030-1220",
-                        "venue": "LHS-LT",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "LT29",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "FRI",
-                        "time": "1230-1320",
-                        "venue": "LHS-TR+31",
-                        "remark": "Teaching Wk2-13"
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "LHS-TR+54",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -33,18 +49,34 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1030-1220",
-                        "venue": "LHS-LT",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "LT29",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "T2",
-                        "day": "FRI",
-                        "time": "1430-1520",
-                        "venue": "LHS-TR+46",
-                        "remark": "Teaching Wk2-13"
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "LHS-TR+54",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -54,18 +86,34 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1030-1220",
-                        "venue": "LHS-LT",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "LT29",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "T3",
                         "day": "FRI",
-                        "time": "1530-1620",
-                        "venue": "LHS-TR+31",
-                        "remark": "Teaching Wk2-13"
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "FRI",
+                        "time": "1030-1120",
+                        "venue": "LHS-TR+54",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
@@ -75,26 +123,42 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "FRI",
-                        "time": "1030-1220",
-                        "venue": "LHS-LT",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "LT29",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "T4",
                         "day": "FRI",
-                        "time": "1630-1720",
-                        "venue": "LHS-TR+31",
-                        "remark": "Teaching Wk2-13"
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "LHS-TR+54",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HY1002",
-        "title": "SYMBOLIC LOGIC*~",
+        "course_code": "HY2012",
+        "title": "EARLY MODERN PHILOSOPHY*~",
         "academic_units": "3.0 AU",
         "school_category": "Philosophy",
         "exam": null,
@@ -105,18 +169,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "LHS-TR+49",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "1230-1520",
+                        "venue": "HSSSEMRM7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1230-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HY3010",
-        "title": "PHILOSOPHY OF SCIENCE*~",
+        "course_code": "HY2025",
+        "title": "MEDICAL ETHICS*~",
         "academic_units": "3.0 AU",
         "school_category": "Philosophy",
         "exam": null,
@@ -127,18 +199,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "WED",
-                        "time": "1330-1620",
-                        "venue": "HSSSEMRM8",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "TR+112",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HY3012",
-        "title": "PHILOSOPHY OF TECHNOLOGY*~",
+        "course_code": "HY2905",
+        "title": "POLITICAL PHILOSOPHY*~",
         "academic_units": "3.0 AU",
         "school_category": "Philosophy",
         "exam": null,
@@ -147,87 +227,156 @@
                 "index_number": "17807",
                 "lessons": [
                     {
-                        "type": "SEM",
-                        "group": "SEM1",
-                        "day": "FRI",
-                        "time": "1530-1820",
-                        "venue": "LHS-TR+50",
-                        "remark": ""
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "SEE HY2005",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "SEE HY2005",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            }
-        ]
-    },
-    {
-        "course_code": "HY3024",
-        "title": "VIRTUE ETHICS*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Philosophy",
-        "exam": null,
-        "indexes": [
+            },
             {
                 "index_number": "17808",
                 "lessons": [
                     {
-                        "type": "SEM",
-                        "group": "SEM1",
-                        "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "LHS-TR+46",
-                        "remark": ""
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "SEE HY2005",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "SEE HY2005",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            }
-        ]
-    },
-    {
-        "course_code": "HY3910",
-        "title": "PHILOSOPHY OF SCIENCE*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Philosophy",
-        "exam": null,
-        "indexes": [
+            },
             {
                 "index_number": "17809",
                 "lessons": [
                     {
-                        "type": "SEM",
-                        "group": "SEM1",
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
                         "day": "WED",
-                        "time": "1330-1620",
-                        "venue": "SEE HY3010",
-                        "remark": ""
+                        "time": "1330-1520",
+                        "venue": "SEE HY2005",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "FRI",
+                        "time": "1030-1120",
+                        "venue": "SEE HY2005",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "FRI",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            }
-        ]
-    },
-    {
-        "course_code": "HY3912",
-        "title": "PHILOSOPHY OF TECHNOLOGY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Philosophy",
-        "exam": null,
-        "indexes": [
+            },
             {
                 "index_number": "17810",
                 "lessons": [
                     {
-                        "type": "SEM",
-                        "group": "SEM1",
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "SEE HY2005",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
                         "day": "FRI",
-                        "time": "1530-1820",
-                        "venue": "SEE HY3012",
-                        "remark": ""
+                        "time": "1130-1220",
+                        "venue": "SEE HY2005",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HY4005",
-        "title": "HISTORY OF ANALYTIC PHILOSOPHY*~",
-        "academic_units": "4.0 AU",
+        "course_code": "HY2912",
+        "title": "EARLY MODERN PHILOSOPHY*~",
+        "academic_units": "3.0 AU",
         "school_category": "Philosophy",
         "exam": null,
         "indexes": [
@@ -237,19 +386,27 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "TR+91",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "1230-1520",
+                        "venue": "SEE HY2012",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1230-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HY4015",
-        "title": "PHILOSOPHICAL METHODOLOGIES*~",
-        "academic_units": "4.0 AU",
+        "course_code": "HY3004",
+        "title": "PHILOSOPHY OF RELIGION*~",
+        "academic_units": "3.0 AU",
         "school_category": "Philosophy",
         "exam": null,
         "indexes": [
@@ -260,18 +417,26 @@
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "FRI",
-                        "time": "1330-1620",
-                        "venue": "LHS-TR+41",
-                        "remark": ""
+                        "time": "1030-1320",
+                        "venue": "HSSSEMRM6",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HY4021",
-        "title": "PRACTICAL RATIONALITY*~",
-        "academic_units": "4.0 AU",
+        "course_code": "HY3018",
+        "title": "EPISTEMOLOGY*~",
+        "academic_units": "3.0 AU",
         "school_category": "Philosophy",
         "exam": null,
         "indexes": [
@@ -281,19 +446,27 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "LHS-TR+45",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "1530-1820",
+                        "venue": "LHS-TR+44",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1530-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HY4046",
-        "title": "HISTORY & PHILOSOPHY OF SPACE & TIME~",
-        "academic_units": "4.0 AU",
+        "course_code": "HY3022",
+        "title": "COMPARATIVE PHILOSOPHY: EAST & WEST*~",
+        "academic_units": "3.0 AU",
         "school_category": "Philosophy",
         "exam": null,
         "indexes": [
@@ -304,18 +477,26 @@
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "HSSSEMRM6",
-                        "remark": ""
+                        "time": "0930-1220",
+                        "venue": "HSSSEMRM3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HY4110",
-        "title": "SPECIAL TOPICS IN PHILOSOPHY OF SCIENCE*~",
-        "academic_units": "4.0 AU",
+        "course_code": "HY3918",
+        "title": "EPISTEMOLOGY*~",
+        "academic_units": "3.0 AU",
         "school_category": "Philosophy",
         "exam": null,
         "indexes": [
@@ -325,18 +506,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "TR+109",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "1530-1820",
+                        "venue": "SEE HY3018",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1530-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HY4113",
-        "title": "SPECIAL TOPICS IN CHINESE PHILOSOPHY*~",
+        "course_code": "HY4010",
+        "title": "NEO-CONFUCIANISM*~",
         "academic_units": "4.0 AU",
         "school_category": "Philosophy",
         "exam": null,
@@ -347,18 +536,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "THU",
+                        "day": "TUE",
                         "time": "1330-1620",
-                        "venue": "LHS-TR+45",
-                        "remark": ""
+                        "venue": "HSS-TR+2",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HY4116",
-        "title": "PHENOMENOLOGY*~",
+        "course_code": "HY4013",
+        "title": "PHILOSOPHY OF LANGUAGE*~",
         "academic_units": "4.0 AU",
         "school_category": "Philosophy",
         "exam": null,
@@ -369,10 +566,108 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "WED",
+                        "day": "MON",
                         "time": "1330-1620",
-                        "venue": "TR+109",
-                        "remark": ""
+                        "venue": "LHS-TR+45",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HY4038",
+        "title": "SCIENCE, TECHNOLOGY, & LIFEWORLD*~",
+        "academic_units": "4.0 AU",
+        "school_category": "Philosophy",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "17818",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1330-1620",
+                        "venue": "LHS-TR+46",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HY4044",
+        "title": "INTERCULTURAL PHILOSOPHY: CHINESE & CONTINENTAL*~",
+        "academic_units": "4.0 AU",
+        "school_category": "Philosophy",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "17819",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "LHS-TR+54",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HY4132",
+        "title": "SPECIAL TOPICS IN PHILOSOPHY III*~",
+        "academic_units": "4.0 AU",
+        "school_category": "Philosophy",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "17820",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "HSSSEMRM3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

@@ -1,92 +1,21 @@
 [
     {
-        "course_code": "CS0209",
-        "title": "MEDIA LAW, ETHICS & POLICY*~",
+        "course_code": "CS2031",
+        "title": "CREATIVE STRATEGIES*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Strategic Communication",
         "exam": null,
         "indexes": [
             {
-                "index_number": "06019",
+                "index_number": "06041",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "FRI",
-                        "time": "1430-1620",
-                        "venue": "LF-LT",
+                        "time": "1030-1320",
+                        "venue": "CS-TR+7",
                         "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "MON",
-                        "time": "1430-1550",
-                        "venue": "SCI-EXSR",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "06020",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "1430-1620",
-                        "venue": "LF-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "MON",
-                        "time": "1630-1750",
-                        "venue": "SCI-EXSR",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "06021",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "1430-1620",
-                        "venue": "LF-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "TUE",
-                        "time": "1430-1550",
-                        "venue": "SCI-EXSR",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "06022",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "1430-1620",
-                        "venue": "LF-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T4",
-                        "day": "TUE",
-                        "time": "1630-1750",
-                        "venue": "SCI-EXSR",
-                        "remark": "Teaching Wk2-13"
                     }
                 ]
             }
@@ -100,13 +29,13 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "06048",
+                "index_number": "06046",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "WED",
-                        "time": "1330-1620",
+                        "time": "1430-1720",
                         "venue": "CS-TR+7",
                         "remark": ""
                     }
@@ -122,26 +51,13 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "06071",
+                "index_number": "06062",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "TUE",
+                        "group": "LE",
+                        "day": "MON",
                         "time": "1030-1320",
-                        "venue": "CS-TR+7",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "06072",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE2",
-                        "day": "WED",
-                        "time": "0930-1220",
                         "venue": "CS-TR+7",
                         "remark": ""
                     }
@@ -150,19 +66,41 @@
         ]
     },
     {
-        "course_code": "CS4031",
-        "title": "MEDIA PLANNING & STRATEGIES*~",
+        "course_code": "CS4060",
+        "title": "PERSUASION &  SOCIAL INFLUENCE*~",
         "academic_units": "4.0 AU",
         "school_category": "Minor in Strategic Communication",
         "exam": null,
         "indexes": [
             {
-                "index_number": "06073",
+                "index_number": "06067",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "TUE",
+                        "time": "1030-1320",
+                        "venue": "SCI-SR2",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CS4262",
+        "title": "BRANDED CONTENT MARKETING FOR SOCIAL MEDIA CAMPAIGNS*~",
+        "academic_units": "4.0 AU",
+        "school_category": "Minor in Strategic Communication",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "06071",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
                         "time": "1430-1720",
                         "venue": "CS-TR+8",
                         "remark": ""
@@ -172,8 +110,8 @@
         ]
     },
     {
-        "course_code": "CS4058",
-        "title": "INTERCULTURAL COMMUNICATION*~",
+        "course_code": "CS4323",
+        "title": "PERSUASIVE TECHNOLOGY FOR STRATEGIC COMMUNICATION*~",
         "academic_units": "4.0 AU",
         "school_category": "Minor in Strategic Communication",
         "exam": null,
@@ -184,31 +122,9 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "CS-TR+7",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "CS4059",
-        "title": "PUBLIC OPINION*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Minor in Strategic Communication",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "06049",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "1030-1320",
-                        "venue": "SCI-SR1",
+                        "day": "MON",
+                        "time": "1230-1520",
+                        "venue": "CS-TR+8",
                         "remark": ""
                     }
                 ]

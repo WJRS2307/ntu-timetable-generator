@@ -1,42 +1,40 @@
 [
     {
-        "course_code": "EM5109",
-        "title": "ENVIRONMENTAL ISSUES & SUSTAINABILITY*~",
+        "course_code": "CV5101",
+        "title": "SUSTAINABLE BUILT ENVIRONMENT*~#",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Sustainable Urban Planning",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "28480",
+                "index_number": "28300",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE1",
-                        "day": "WED",
-                        "time": "1530-1820",
-                        "venue": "LT3",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "0830-1120",
+                        "venue": "LT10",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "0830-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "SU3001",
-        "title": "INTEGRATED URBAN MANAGEMENT*~",
+        "course_code": "SU2001",
+        "title": "URBAN PLANNING & DESIGN*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Sustainable Urban Planning",
-        "exam": {
-            "date": "24 November 2026",
-            "day": "Tuesday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
+        "exam": null,
         "indexes": [
             {
                 "index_number": "28460",
@@ -46,16 +44,62 @@
                         "group": "LE1",
                         "day": "THU",
                         "time": "1630-1820",
-                        "venue": "LT16",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "LT13",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "GP1",
+                        "group": "T1",
                         "day": "THU",
                         "time": "1830-1920",
-                        "venue": "LT16",
-                        "remark": ""
+                        "venue": "LT13",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "1830-1920",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "SU4001",
+        "title": "LEADERS IN URBAN SYSTEMS & POLICY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Sustainable Urban Planning",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "28480",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "LT15",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

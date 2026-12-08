@@ -1,154 +1,20 @@
 [
     {
-        "course_code": "DD1102",
-        "title": "GLOBAL PERSPECTIVES ON VISUAL CULTURE~",
+        "course_code": "DA2004",
+        "title": "EXHIBITION DESIGN*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
         "indexes": [
             {
-                "index_number": "64010",
+                "index_number": "64001",
                 "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "ART-02-35",
-                        "remark": ""
-                    },
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "WED",
-                        "time": "0930-1050",
-                        "venue": "ART-B1-02A",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "64011",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "ART-02-35",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "G02",
-                        "day": "WED",
-                        "time": "1130-1250",
-                        "venue": "ART-B1-02A",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "64012",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "ART-02-35",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "G03",
-                        "day": "WED",
-                        "time": "1330-1450",
-                        "venue": "ART-B1-02A",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "64013",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "ART-02-35",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "G04",
-                        "day": "WED",
-                        "time": "1530-1650",
-                        "venue": "ART-B1-02A",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "64014",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "ART-02-35",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "G05",
-                        "day": "FRI",
-                        "time": "0930-1050",
-                        "venue": "ART-B1-02A",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "64015",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "ART-02-35",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "G06",
-                        "day": "FRI",
-                        "time": "1130-1250",
-                        "venue": "ART-B1-02A",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "64016",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "ART-02-35",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "G07",
-                        "day": "FRI",
-                        "time": "1330-1450",
-                        "venue": "ART-B1-02A",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ART-02-23A",
                         "remark": ""
                     }
                 ]
@@ -156,82 +22,21 @@
         ]
     },
     {
-        "course_code": "DD3016",
-        "title": "HISTORY OF DESIGN*~",
+        "course_code": "DF2009",
+        "title": "HISTORY OF WORLD CINEMA*~#",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
         "indexes": [
             {
-                "index_number": "63015",
+                "index_number": "64018",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
-                        "group": "LE01",
-                        "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "ART-B1-02A",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "63016",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE02",
-                        "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "ART-B1-13",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "63017",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE03",
-                        "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "ART-B1-02B",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DF2005",
-        "title": "WRITING FOR FILM*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Art History",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "64020",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "ART-B1-14",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "64021",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G02",
+                        "group": "LE",
                         "day": "WED",
                         "time": "0930-1220",
-                        "venue": "ART-01-08",
+                        "venue": "ART-02-15",
                         "remark": ""
                     }
                 ]
@@ -246,7 +51,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64040",
+                "index_number": "64029",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -261,44 +66,157 @@
         ]
     },
     {
-        "course_code": "DT2007",
-        "title": "HISTORY & CULTURE OF ANIMATION, VFX & GAME*~",
+        "course_code": "HH1125",
+        "title": "HISTORY & ARCHAEOLOGY: AN INTRODUCTION*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
         "indexes": [
             {
-                "index_number": "64051",
+                "index_number": "17610",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "ART-B1-03",
-                        "remark": ""
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "HSSAUDIT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "1230-1320",
+                        "venue": "HSS-TR+2",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
-            }
-        ]
-    },
-    {
-        "course_code": "HH2125",
-        "title": "THE WORLD IN 12 OBJECTS*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Art History",
-        "exam": null,
-        "indexes": [
+            },
             {
-                "index_number": "17619",
+                "index_number": "17611",
                 "lessons": [
                     {
-                        "type": "SEM",
-                        "group": "SEM1",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "LHS-TR+47",
-                        "remark": ""
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "HSSAUDIT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "FRI",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "FRI",
+                        "time": "1330-1420",
+                        "venue": "HSS-TR+2",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "17612",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "HSSAUDIT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "FRI",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "FRI",
+                        "time": "1430-1520",
+                        "venue": "HSS-TR+2",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "17613",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "HSSAUDIT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "HSS-TR+2",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             }
@@ -317,23 +235,31 @@
         },
         "indexes": [
             {
-                "index_number": "17620",
+                "index_number": "17623",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "THU",
-                        "time": "1130-1420",
-                        "venue": "TR+66",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1030-1320",
+                        "venue": "TR+96",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HH4003",
-        "title": "THE SILK ROAD: OLD & NEW*~",
+        "course_code": "HH4015",
+        "title": "FILM: A GLOBAL HISTORY*~",
         "academic_units": "4.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
@@ -346,8 +272,16 @@
                         "group": "SEM1",
                         "day": "WED",
                         "time": "1430-1820",
-                        "venue": "TR+92",
-                        "remark": ""
+                        "venue": "HSSSEMRM9",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1430-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -358,53 +292,94 @@
         "title": "CONTEMPORARY LITERATURE & CULTURE*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Art History",
-        "exam": {
-            "date": "23 November 2026",
-            "day": "Monday",
-            "time": "1.00 pm",
-            "duration": "2 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "17232",
+                "index_number": "17223",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "THU",
                         "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "0930-1220",
                         "venue": "HSSSEMRM7",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HL2009",
-        "title": "SOUTHEAST ASIAN LITERATURE & CULTURE*~",
+        "course_code": "HL2043",
+        "title": "FANTASY LITERATURE*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
         "indexes": [
             {
-                "index_number": "17233",
+                "index_number": "17236",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "MON",
-                        "time": "1030-1320",
-                        "venue": "LHS-TR+29",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "LHS-TR+52",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HL3001",
-        "title": "FILM THEORY*~",
+        "course_code": "HL3003",
+        "title": "FILM & LITERATURE*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Art History",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "17237",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "1030-1320",
+                        "venue": "HSSSEMRM6",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HL3038",
+        "title": "THEATRE OF THE ABSURD*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
@@ -417,44 +392,55 @@
                         "group": "SEM1",
                         "day": "MON",
                         "time": "1030-1320",
-                        "venue": "HSSSEMRM4",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "1030-1320",
+                        "venue": "HSSCSTUDIO",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HL3042",
-        "title": "GOTHIC LITERATURE*~",
+        "course_code": "HL3043",
+        "title": "MODERNIST SOUNDSCAPES*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Art History",
-        "exam": {
-            "date": "26 November 2026",
-            "day": "Thursday",
-            "time": "1.00 pm",
-            "duration": "2 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "17243",
+                "index_number": "17242",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "THU",
                         "time": "1430-1720",
-                        "venue": "TR+79",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "LHS-TR+29",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HL3044",
-        "title": "THE LEGENDS OF KING ARTHUR*~",
-        "academic_units": "3.0 AU",
+        "course_code": "HL4014",
+        "title": "ADVANCED STUDIES IN FILM*~",
+        "academic_units": "4.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
         "indexes": [
@@ -464,67 +450,86 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "THU",
-                        "time": "1430-1720",
-                        "venue": "TR+94",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HL4009",
-        "title": "POPULAR LITERATURE & CULTURE*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Minor in Art History",
-        "exam": {
-            "date": "27 November 2026",
-            "day": "Friday",
-            "time": "9.00 am",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "17246",
-                "lessons": [
+                        "day": "MON",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "HSS-TR+1",
-                        "remark": ""
+                        "time": "1030-1320",
+                        "venue": "LHS-TR+47",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HL4042",
-        "title": "BEING HUMAN IN FILM & LITERATURE*~",
+        "course_code": "HL4040",
+        "title": "LITERATURE & ART*~",
         "academic_units": "4.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
         "indexes": [
             {
-                "index_number": "17255",
+                "index_number": "17248",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "TUE",
-                        "time": "1030-1320",
-                        "venue": "HSSSEMRM7",
-                        "remark": ""
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "HSSSEMRM9",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR1001",
-        "title": "WAYS OF SEEING: EXPLORING VISUAL CULTURE*~",
+        "course_code": "HR1004",
+        "title": "INTRODUCTION TO THE HISTORIES OF ART II*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Art History",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "17285",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "HSSSEMRM3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HR2002",
+        "title": "ISSUES IN ART HISTORY & THEORY*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
@@ -535,31 +540,56 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1030-1320",
                         "venue": "HSSSEMRM3",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "17287",
-                "lessons": [
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
                     {
                         "type": "SEM",
-                        "group": "SEM2",
-                        "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "HSSSEMRM3",
-                        "remark": ""
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR1003",
-        "title": "INTRODUCTION TO THE HISTORIES OF ART I*~",
+        "course_code": "HR2004",
+        "title": "SURVEY OF MODERN ART,1900-1945*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Art History",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "17287",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "HSSSEMRM6",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HR2006",
+        "title": "MODERN & CONTEMPORARY CHINESE ART*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
@@ -570,18 +600,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "WED",
-                        "time": "1330-1620",
-                        "venue": "TR+79",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "1030-1320",
+                        "venue": "LHS-TR+45",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR2001",
-        "title": "INTRODUCTION TO THE HISTORIES OF SOUTHEAST ASIAN ART*~",
+        "course_code": "HR2007",
+        "title": "CONTEMPORARY SOUTHEAST ASIAN ART*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
@@ -592,18 +630,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "TR+79",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "TR+114",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR2003",
-        "title": "THE ART &  ARCHITECTURE OF 'THE LONG CENTURY':1789-1914*~",
+        "course_code": "HR3004",
+        "title": "ART IN THE AGE OF COLONIALISM*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
@@ -614,18 +660,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "THU",
+                        "day": "WED",
                         "time": "1030-1320",
-                        "venue": "LHS-TR+26",
-                        "remark": ""
+                        "venue": "HSSSEMRM3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR2009",
-        "title": "CONTEMPORARY CURATING*~",
+        "course_code": "HR3006",
+        "title": "20TH CENTURY SOUTHEAST ASIAN ART: BEING MODERN*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
@@ -636,18 +690,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "TR+112",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "HSSSEMRM4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR2010",
-        "title": "INTRODUCTION TO MUSEUM STUDIES*~",
+        "course_code": "HR3011",
+        "title": "SHALL WE DANCE?: THE ART OF POPULAR DANCE ON SCREEN*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
@@ -658,18 +720,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "LHS-TR+45",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1230-1520",
+                        "venue": "ADM VENUE",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "1230-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR3005",
-        "title": "FANTASY & THE FANTASTIC IN THE ARTS*~",
+        "course_code": "HR3013",
+        "title": "INTERDISCIPLINARY APPROACHES TO ART HISTORY~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
@@ -680,18 +750,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "TUE",
-                        "time": "1030-1320",
+                        "day": "MON",
+                        "time": "0930-1220",
                         "venue": "LHS-TR+45",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR3010",
-        "title": "WEIRD ART WRITING*~",
+        "course_code": "HR3014",
+        "title": "WAYS OF SEEING: EXPLORING VISUAL CULTURE II~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
@@ -703,18 +781,26 @@
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "TUE",
-                        "time": "1030-1320",
-                        "venue": "HSSSEMRM9",
-                        "remark": ""
+                        "time": "0930-1220",
+                        "venue": "HSSSEMRM3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR3012",
-        "title": "DANCING CULTURES: ART, BODY, & PERFORMANCE*~",
-        "academic_units": "3.0 AU",
+        "course_code": "HR4001",
+        "title": "EXHIBITION HISTORIES: MUSEUMS TO BIENNALES*~",
+        "academic_units": "4.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
         "indexes": [
@@ -724,18 +810,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "HSS-TR+2",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "1330-1620",
+                        "venue": "LHS-TR+45",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR4003",
-        "title": "FROM COLONIALISM  TO TOURISM: EARLY PHOTOGRAPHY IN ASIA*~",
+        "course_code": "HR4002",
+        "title": "BRITISH ART: 1815 -1929*~",
         "academic_units": "4.0 AU",
         "school_category": "Minor in Art History",
         "exam": null,
@@ -746,10 +840,18 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "WED",
-                        "time": "1330-1620",
-                        "venue": "HSS-TR+5",
-                        "remark": ""
+                        "day": "THU",
+                        "time": "1330-1720",
+                        "venue": "LHS-TR+51",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "1330-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

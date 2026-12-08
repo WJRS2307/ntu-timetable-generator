@@ -12,291 +12,484 @@
         },
         "indexes": [
             {
-                "index_number": "28071",
+                "index_number": "28351",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE1",
                         "day": "WED",
                         "time": "1530-1720",
-                        "venue": "LT8",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "WED",
+                        "time": "1530-1720",
+                        "venue": "LT16",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV1",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "TR+30",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV1",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CV2019",
+        "title": "MATRIX ALGEBRA & COMPUTATIONAL METHODS~",
+        "academic_units": "3.0 AU",
+        "school_category": "Civil Engineering",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "28021",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "LT7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV1",
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "TR+35",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV1",
+                        "day": "MON",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "28022",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "LT7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV2",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "TR+35",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV2",
+                        "day": "MON",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "28023",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "LT7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV3",
+                        "day": "MON",
+                        "time": "1430-1520",
+                        "venue": "TR+31",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV3",
+                        "day": "MON",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "28024",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "LT7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV4",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "TR+36",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV4",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "28025",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "LT7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV5",
+                        "day": "THU",
+                        "time": "1330-1420",
+                        "venue": "TR+36",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV5",
+                        "day": "THU",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CV3016",
+        "title": "CONSTRUCTION TECHNOLOGY & PROCESSES*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Civil Engineering",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "28501",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "FRI",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "FRI",
+                        "time": "0830-1020",
+                        "venue": "LT3",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "CV1",
                         "day": "THU",
-                        "time": "1330-1420",
-                        "venue": "TR+34",
-                        "remark": ""
+                        "time": "0830-0920",
+                        "venue": "TR+35",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV1",
+                        "day": "THU",
+                        "time": "0830-0920",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "28072",
+                "index_number": "28502",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE1",
-                        "day": "WED",
-                        "time": "1530-1720",
-                        "venue": "LT8",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "0830-1020",
+                        "venue": "LT3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "FRI",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "CV2",
                         "day": "THU",
-                        "time": "1430-1520",
-                        "venue": "TR+34",
-                        "remark": ""
+                        "time": "1130-1220",
+                        "venue": "TRX44",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV2",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "28073",
+                "index_number": "28503",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE1",
-                        "day": "WED",
-                        "time": "1530-1720",
-                        "venue": "LT8",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "0830-1020",
+                        "venue": "LT3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "FRI",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "CV3",
-                        "day": "WED",
-                        "time": "1430-1520",
-                        "venue": "TR+34",
-                        "remark": ""
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "TRX44",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV3",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "28074",
+                "index_number": "28504",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE1",
-                        "day": "WED",
-                        "time": "1530-1720",
-                        "venue": "LT8",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "FRI",
+                        "time": "0830-1020",
+                        "venue": "LT3",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "CV4",
-                        "day": "MON",
-                        "time": "1230-1320",
-                        "venue": "TR+34",
-                        "remark": ""
+                        "day": "THU",
+                        "time": "1330-1420",
+                        "venue": "TRX44",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV4",
+                        "day": "THU",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "28075",
+                "index_number": "28505",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE1",
-                        "day": "WED",
-                        "time": "1530-1720",
-                        "venue": "LT8",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "FRI",
+                        "time": "0830-1020",
+                        "venue": "LT3",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "CV5",
-                        "day": "MON",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "TR+34",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV5",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CV4116",
+        "title": "COASTAL ENGINEERING*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Civil Engineering",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "28880",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1130-1320",
+                        "venue": "LT16",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
                         "time": "1330-1420",
-                        "venue": "TR+34",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "28076",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "WED",
-                        "time": "1530-1720",
-                        "venue": "LT8",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "CV6",
-                        "day": "FRI",
-                        "time": "1130-1220",
-                        "venue": "TR+34",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "28077",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "WED",
-                        "time": "1530-1720",
-                        "venue": "LT8",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "CV7",
-                        "day": "FRI",
-                        "time": "1230-1320",
-                        "venue": "TR+34",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "CV4102",
-        "title": "ADVANCED STEEL DESIGN*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Civil Engineering",
-        "exam": {
-            "date": "28 November 2026",
-            "day": "Saturday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "28820",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "THU",
-                        "time": "0830-1020",
-                        "venue": "LT14",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "THU",
-                        "time": "1030-1120",
-                        "venue": "LT14",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "CV4107",
-        "title": "SUSTAINABLE PROJECT ECONOMICS & FINANCE*~#",
-        "academic_units": "3.0 AU",
-        "school_category": "Civil Engineering",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "28840",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "TUE",
-                        "time": "1530-1720",
-                        "venue": "LT14",
-                        "remark": ""
+                        "venue": "LT16",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
                         "day": "TUE",
-                        "time": "1730-1820",
-                        "venue": "LT14",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "28841",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "TUE",
-                        "time": "1530-1720",
-                        "venue": "LT14",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "MON",
-                        "time": "1030-1120",
-                        "venue": "LT13",
-                        "remark": ""
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "CV4111",
-        "title": "GROUND ENGINEERING*~",
+        "course_code": "CV4120",
+        "title": "ADVANCED REINFORCED CONCRETE DESIGN*~",
         "academic_units": "3.0 AU",
         "school_category": "Civil Engineering",
-        "exam": {
-            "date": "28 November 2026",
-            "day": "Saturday",
-            "time": "9.00 am",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "28850",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "WED",
-                        "time": "0830-1020",
-                        "venue": "LT3",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "WED",
-                        "time": "1030-1120",
-                        "venue": "LT3",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "CV4112",
-        "title": "TRAFFIC ENGINEERING*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Civil Engineering",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "9.00 am",
-            "duration": "2 hr"
-        },
+        "exam": null,
         "indexes": [
             {
                 "index_number": "28860",
@@ -304,34 +497,75 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE1",
-                        "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "LT15",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "0830-1020",
+                        "venue": "LT13",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "FRI",
-                        "time": "1130-1220",
-                        "venue": "LT15",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "LT13",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "SU3001",
-        "title": "INTEGRATED URBAN MANAGEMENT*~",
+        "course_code": "CV5101",
+        "title": "SUSTAINABLE BUILT ENVIRONMENT*~#",
         "academic_units": "3.0 AU",
         "school_category": "Civil Engineering",
-        "exam": {
-            "date": "24 November 2026",
-            "day": "Tuesday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "28300",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "0830-1120",
+                        "venue": "LT10",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "0830-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "SU2001",
+        "title": "URBAN PLANNING & DESIGN*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Civil Engineering",
+        "exam": null,
         "indexes": [
             {
                 "index_number": "28460",
@@ -341,16 +575,62 @@
                         "group": "LE1",
                         "day": "THU",
                         "time": "1630-1820",
-                        "venue": "LT16",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "LT13",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "GP1",
+                        "group": "T1",
                         "day": "THU",
                         "time": "1830-1920",
-                        "venue": "LT16",
-                        "remark": ""
+                        "venue": "LT13",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "1830-1920",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "SU4001",
+        "title": "LEADERS IN URBAN SYSTEMS & POLICY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Civil Engineering",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "28480",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "LT15",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

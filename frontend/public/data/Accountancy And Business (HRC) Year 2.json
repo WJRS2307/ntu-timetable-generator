@@ -1,226 +1,367 @@
 [
     {
-        "course_code": "BH2601",
-        "title": "STRATEGIC HR MANAGEMENT & CONSULTING*",
+        "course_code": "BH2602",
+        "title": "TOTAL REWARDS MANAGEMENT*",
         "academic_units": "4.0 AU",
         "school_category": "Accountancy And Business (HRC) Year 2",
         "exam": null,
         "indexes": [
             {
-                "index_number": "00762",
+                "index_number": "00925",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
                         "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "S3-SR1",
-                        "remark": ""
+                        "time": "0830-1120",
+                        "venue": "ABS-SR4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0830-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00763",
+                "index_number": "00926",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
                         "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "S3-SR1",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00764",
-                "lessons": [
+                        "time": "1330-1620",
+                        "venue": "ABS-SR4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
                     {
                         "type": "SEM",
-                        "group": "3",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "S4-SR17",
-                        "remark": ""
+                        "group": "2",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BH2603",
-        "title": "TALENT SOURCING & ACQUISITION*",
+        "course_code": "BH2604",
+        "title": "MANAGING & CONSULTING THROUGH RESEARCH*",
         "academic_units": "4.0 AU",
         "school_category": "Accountancy And Business (HRC) Year 2",
         "exam": null,
         "indexes": [
             {
-                "index_number": "00776",
+                "index_number": "00935",
                 "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ITL-SA1",
+                        "remark": "Teaching Wk9,11-13"
+                    },
                     {
                         "type": "SEM",
                         "group": "1",
                         "day": "WED",
                         "time": "0930-1220",
                         "venue": "ABS-SR14",
-                        "remark": ""
+                        "remark": "Teaching Wk1-8"
                     }
                 ]
             },
             {
-                "index_number": "00777",
+                "index_number": "00936",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
                         "day": "WED",
                         "time": "1430-1720",
-                        "venue": "ABS-SR6",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00778",
-                "lessons": [
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
                     {
                         "type": "SEM",
-                        "group": "3",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "S4-SR22",
-                        "remark": ""
+                        "group": "2",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ITL-SA1",
+                        "remark": "Teaching Wk9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "S3-SR6",
+                        "remark": "Teaching Wk1-8"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BH2605",
-        "title": "STRATEGIC HUMAN RESOURCE MANAGEMENT & CONSULTING~",
+        "course_code": "BH2606",
+        "title": "TOTAL REWARDS MANAGEMENT~",
         "academic_units": "3.0 AU",
         "school_category": "Accountancy And Business (HRC) Year 2",
         "exam": null,
         "indexes": [
             {
-                "index_number": "00769",
+                "index_number": "00930",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
                         "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "S3-SR1",
-                        "remark": ""
+                        "time": "0830-1120",
+                        "venue": "ABS-SR4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0830-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00770",
+                "index_number": "00931",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
                         "day": "MON",
-                        "time": "1430-1720",
-                        "venue": "S3-SR1",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00771",
-                "lessons": [
+                        "time": "1330-1620",
+                        "venue": "ABS-SR4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
                     {
                         "type": "SEM",
-                        "group": "3",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "S4-SR17",
-                        "remark": ""
+                        "group": "2",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BH2607",
-        "title": "TALENT SOURCING & ACQUISITION~",
+        "course_code": "BH2608",
+        "title": "MANAGING & CONSULTING THROUGH RESEARCH~",
         "academic_units": "3.0 AU",
         "school_category": "Accountancy And Business (HRC) Year 2",
         "exam": null,
         "indexes": [
             {
-                "index_number": "00783",
+                "index_number": "00940",
                 "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ITL-SA1",
+                        "remark": "Teaching Wk9,11-13"
+                    },
                     {
                         "type": "SEM",
                         "group": "1",
                         "day": "WED",
                         "time": "0930-1220",
                         "venue": "ABS-SR14",
-                        "remark": ""
+                        "remark": "Teaching Wk1-8"
                     }
                 ]
             },
             {
-                "index_number": "00784",
+                "index_number": "00941",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
                         "day": "WED",
                         "time": "1430-1720",
-                        "venue": "ABS-SR6",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "00785",
-                "lessons": [
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
                     {
                         "type": "SEM",
-                        "group": "3",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "S4-SR22",
-                        "remark": ""
+                        "group": "2",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ITL-SA1",
+                        "remark": "Teaching Wk9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "S3-SR6",
+                        "remark": "Teaching Wk1-8"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BH3601",
-        "title": "TALENT DEVELOPMENT & MANAGEMENT*",
+        "course_code": "BH3301",
+        "title": "EMPLOYMENT LAW*",
         "academic_units": "4.0 AU",
         "school_category": "Accountancy And Business (HRC) Year 2",
         "exam": null,
         "indexes": [
             {
-                "index_number": "00791",
+                "index_number": "00465",
                 "lessons": [
                     {
                         "type": "SEM",
-                        "group": "2",
+                        "group": "1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "S3-SR5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BH3302",
+        "title": "EMPLOYMENT LAW~",
+        "academic_units": "3.0 AU",
+        "school_category": "Accountancy And Business (HRC) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00470",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "S3-SR5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BH3602",
+        "title": "HR TECHNOLOGY, METRICS & PERFORMANCE MANAGEMENT*",
+        "academic_units": "4.0 AU",
+        "school_category": "Accountancy And Business (HRC) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00945",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
                         "day": "TUE",
                         "time": "0930-1220",
-                        "venue": "S3-SR10",
-                        "remark": ""
+                        "venue": "S3-SR9",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00792",
+                "index_number": "00946",
                 "lessons": [
                     {
                         "type": "SEM",
-                        "group": "3",
+                        "group": "2",
                         "day": "TUE",
                         "time": "1430-1720",
                         "venue": "S4-SR7",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00947",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "S4-SR21",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -234,102 +375,179 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00804",
+                "index_number": "00955",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "TR+107",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "TR+109",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00805",
+                "index_number": "00956",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
                         "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "TR+108",
-                        "remark": ""
+                        "time": "0930-1220",
+                        "venue": "TR+107",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00806",
+                "index_number": "00957",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "3",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "S3-SR10",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "TR+107",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00807",
+                "index_number": "00958",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "4",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "S3-SR6",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "TR+107",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "4",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00808",
+                "index_number": "00959",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "5",
                         "day": "THU",
-                        "time": "1330-1620",
-                        "venue": "S3-SR6",
-                        "remark": ""
+                        "time": "0930-1220",
+                        "venue": "TR+107",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "5",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BH3605",
-        "title": "TALENT DEVELOPMENT & MANAGEMENT",
+        "course_code": "BH3606",
+        "title": "HR ANALYTICS~",
         "academic_units": "3.0 AU",
         "school_category": "Accountancy And Business (HRC) Year 2",
         "exam": null,
         "indexes": [
             {
-                "index_number": "00798",
+                "index_number": "00950",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "S3-SR9",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00951",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
                         "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "S3-SR10",
-                        "remark": ""
+                        "time": "1430-1720",
+                        "venue": "S4-SR7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00799",
+                "index_number": "00952",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "3",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1430-1720",
-                        "venue": "S4-SR7",
-                        "remark": ""
+                        "venue": "S4-SR21",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -343,15 +561,23 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00830",
+                "index_number": "00981",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "WED",
+                        "day": "THU",
                         "time": "0930-1220",
-                        "venue": "S4-SR22",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "//S3-SR6",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -365,67 +591,107 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00814",
+                "index_number": "00965",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "TR+107",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "TR+109",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00815",
+                "index_number": "00966",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "2",
                         "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "TR+108",
-                        "remark": ""
+                        "time": "0930-1220",
+                        "venue": "TR+107",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00816",
+                "index_number": "00967",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "3",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "S3-SR10",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "TR+107",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00817",
+                "index_number": "00968",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "4",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "S3-SR6",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "TR+107",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "4",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00818",
+                "index_number": "00969",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "5",
                         "day": "THU",
-                        "time": "1330-1620",
-                        "venue": "S3-SR6",
-                        "remark": ""
+                        "time": "0930-1220",
+                        "venue": "TR+107",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "5",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

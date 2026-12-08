@@ -1,0 +1,405 @@
+[
+    {
+        "course_code": "CC0002",
+        "title": "NAVIGATING THE DIGITAL WORLD",
+        "academic_units": "2.0 AU",
+        "school_category": "Mechanical Engineering (ME)(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "26501",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "THU",
+                        "time": "1900-2050",
+                        "venue": "LHS-TR+35",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "THU",
+                        "time": "1900-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CC0006",
+        "title": "SUSTAINABILITY: SOCIETY, ECONOMY & ENVIRONMENT",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME)(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "26502",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "THU",
+                        "time": "1900-2050",
+                        "venue": "TR102",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "THU",
+                        "time": "1900-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CC0007",
+        "title": "SCIENCE & TECHNOLOGY FOR HUMANITY",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME)(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "26503",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "FRI",
+                        "time": "1900-2050",
+                        "venue": "LHS-TR+38",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "FRI",
+                        "time": "1900-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "EG1001",
+        "title": "ENGINEERS IN SOCIETY",
+        "academic_units": "2.0 AU",
+        "school_category": "Mechanical Engineering (ME)(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "26504",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "MPLE",
+                        "day": "SAT",
+                        "time": "2000-2150",
+                        "venue": "RECORDED",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "FRI",
+                        "time": "1900-1950",
+                        "venue": "LHN-TR+16",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MAPT1",
+                        "day": "FRI",
+                        "time": "1900-1950",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA0218",
+        "title": "INTRODUCTION TO DATA SCIENCE & ARTIFICIAL INTELLIGENCE*",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME)(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "26508",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "TUE",
+                        "time": "1900-1950",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1,3-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "TUE",
+                        "time": "1900-1950",
+                        "venue": "TR103",
+                        "remark": "Teaching Wk2"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "TUE",
+                        "time": "1900-1950",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "PT1",
+                        "day": "TUE",
+                        "time": "2000-2150",
+                        "venue": "N3.2-01-34",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "26509",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "TUE",
+                        "time": "1900-1950",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1,3-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "TUE",
+                        "time": "1900-1950",
+                        "venue": "TR103",
+                        "remark": "Teaching Wk2"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "TUE",
+                        "time": "1900-1950",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "PT2",
+                        "day": "TUE",
+                        "time": "2000-2150",
+                        "venue": "N3.2-01-34",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA1001",
+        "title": "DYNAMICS",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME)(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "26510",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "WED",
+                        "time": "1900-1950",
+                        "venue": "RECORDED",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA1008",
+        "title": "INTRODUCTION TO COMPUTATIONAL THINKING",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME)(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "26511",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "SAT",
+                        "time": "1900-1950",
+                        "venue": "RECORDED",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA2002",
+        "title": "THEORY OF MECHANISM*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME)(PartTime) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "26512",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "TUE",
+                        "time": "1900-1950",
+                        "venue": "LT12",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "TUE",
+                        "time": "1900-1950",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "PT1",
+                        "day": "TUE",
+                        "time": "2000-2050",
+                        "venue": "LT12",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "PT1",
+                        "day": "TUE",
+                        "time": "2000-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA2006",
+        "title": "ENGINEERING MATHEMATICS",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME)(PartTime) Year 2",
+        "exam": {
+            "date": "2 December 2026",
+            "day": "Wednesday",
+            "time": "9.00 am",
+            "duration": "2 hr 30 min"
+        },
+        "indexes": [
+            {
+                "index_number": "26514",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "FRI",
+                        "time": "1900-1950",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "FRI",
+                        "time": "1900-1950",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "PT1",
+                        "day": "FRI",
+                        "time": "2000-2050",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "PT1",
+                        "day": "FRI",
+                        "time": "2000-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MA2009",
+        "title": "INTRODUCTION TO ELECTRICAL CIRCUITS & ELECTRONIC DEVICES*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Mechanical Engineering (ME)(PartTime) Year 2",
+        "exam": {
+            "date": "24 November 2026",
+            "day": "Tuesday",
+            "time": "9.00 am",
+            "duration": "2 hr 30 min"
+        },
+        "indexes": [
+            {
+                "index_number": "26515",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "THU",
+                        "time": "1900-1950",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "PLE",
+                        "day": "THU",
+                        "time": "1900-1950",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "PT1",
+                        "day": "THU",
+                        "time": "2000-2050",
+                        "venue": "LHN-TR+15",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "PT1",
+                        "day": "THU",
+                        "time": "2000-2050",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    }
+]

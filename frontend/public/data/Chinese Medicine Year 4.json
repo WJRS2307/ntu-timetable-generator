@@ -1,1 +1,94 @@
-[]
+[
+    {
+        "course_code": "BS3037",
+        "title": "VIROLOGY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Chinese Medicine Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08689",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "LT15",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "SBS-CR3",
+                        "remark": "Teaching Wk1-3,5-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS3355",
+        "title": "UAEB WORKSHOP (SERIES I) - HOW TO MAKE A PEPTIDE?~",
+        "academic_units": "3.0 AU",
+        "school_category": "Chinese Medicine Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08656",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    }
+                ]
+            }
+        ]
+    }
+]

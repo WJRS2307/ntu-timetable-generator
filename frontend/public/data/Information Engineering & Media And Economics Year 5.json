@@ -1,34 +1,29 @@
 [
     {
-        "course_code": "CS2025",
-        "title": "IMAGE & SOUND PRODUCTION*~",
+        "course_code": "CS2024",
+        "title": "WEB DESIGN & TECHNOLOGIES*~",
         "academic_units": "3.0 AU",
         "school_category": "Information Engineering & Media And Economics Year 5",
         "exam": null,
         "indexes": [
             {
-                "index_number": "06033",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "S1",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "LRG TV STU",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
                 "index_number": "06034",
                 "lessons": [
                     {
-                        "type": "SEM",
-                        "group": "S2",
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
                         "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "LRG TV STU",
+                        "time": "1030-1120",
+                        "venue": "SCI-EXSR",
                         "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "SCI-MAC",
+                        "remark": "Teaching Wk2-13"
                     }
                 ]
             },
@@ -36,9 +31,65 @@
                 "index_number": "06035",
                 "lessons": [
                     {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1120",
+                        "venue": "SCI-EXSR",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "SCI-MAC",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CS2025",
+        "title": "IMAGE & SOUND PRODUCTION*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Information Engineering & Media And Economics Year 5",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "06036",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "THU",
+                        "time": "1030-1320",
+                        "venue": "LRG TV STU",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "06037",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "S2",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "LRG TV STU",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "06061",
+                "lessons": [
+                    {
                         "type": "SEM",
                         "group": "S3",
-                        "day": "THU",
+                        "day": "TUE",
                         "time": "1030-1320",
                         "venue": "LRG TV STU",
                         "remark": ""
@@ -55,42 +106,21 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "06038",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1020",
-                        "venue": "SCI-SR2",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "FRI",
-                        "time": "1030-1220",
-                        "venue": "SCI-MAC",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
                 "index_number": "06039",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "FRI",
-                        "time": "0930-1020",
-                        "venue": "SCI-SR2",
+                        "time": "1030-1120",
+                        "venue": "SCI-SR1",
                         "remark": ""
                     },
                     {
                         "type": "TUT",
-                        "group": "T2",
+                        "group": "T1",
                         "day": "FRI",
-                        "time": "1330-1520",
+                        "time": "1130-1320",
                         "venue": "SCI-MAC",
                         "remark": ""
                     }
@@ -103,15 +133,15 @@
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "FRI",
-                        "time": "0930-1020",
-                        "venue": "SCI-SR2",
+                        "time": "1030-1120",
+                        "venue": "SCI-SR1",
                         "remark": ""
                     },
                     {
                         "type": "TUT",
-                        "group": "T3",
+                        "group": "T2",
                         "day": "FRI",
-                        "time": "1530-1720",
+                        "time": "1430-1620",
                         "venue": "SCI-MAC",
                         "remark": ""
                     }

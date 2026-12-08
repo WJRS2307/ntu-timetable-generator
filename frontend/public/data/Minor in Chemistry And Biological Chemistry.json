@@ -1,153 +1,1037 @@
 [
     {
-        "course_code": "CM1001",
-        "title": "FOUNDATIONS OF CHEMISTRY I*~",
+        "course_code": "CM1002",
+        "title": "FOUNDATIONS OF CHEMISTRY II*~",
         "academic_units": "4.0 AU",
         "school_category": "Minor in Chemistry And Biological Chemistry",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "59001",
+                "index_number": "58001",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "FRI",
                         "time": "0930-1020",
-                        "venue": "LT2A",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1620",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
                         "venue": "LKC-LT",
-                        "remark": ""
+                        "remark": "Teaching Wk1-6,8,9,11,12"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "MON",
+                        "day": "THU",
                         "time": "1030-1120",
-                        "venue": "SPMS-TR+13",
-                        "remark": "Teaching Wk3,5,7,9,11"
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
                     },
                     {
                         "type": "LAB",
-                        "group": "LA7",
-                        "day": "TUE",
-                        "time": "1330-1620",
+                        "group": "LA2",
+                        "day": "MON",
+                        "time": "0930-1220",
                         "venue": "CBC LAB",
-                        "remark": "Teaching Wk2,4,6,8,10"
+                        "remark": "Teaching Wk3,6,8,10,12"
                     }
                 ]
             },
             {
-                "index_number": "59002",
+                "index_number": "58002",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "FRI",
                         "time": "0930-1020",
-                        "venue": "LT2A",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1620",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
                         "venue": "LKC-LT",
-                        "remark": ""
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA2",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58003",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA2",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58004",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
                     },
                     {
                         "type": "TUT",
                         "group": "T4",
-                        "day": "TUE",
-                        "time": "0930-1020",
-                        "venue": "SPMS-TR+14",
-                        "remark": "Teaching Wk3,5,7,9,11"
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
                     },
                     {
                         "type": "LAB",
-                        "group": "LA8",
-                        "day": "TUE",
-                        "time": "1330-1620",
+                        "group": "LA2",
+                        "day": "MON",
+                        "time": "0930-1220",
                         "venue": "CBC LAB",
-                        "remark": "Teaching Wk3,5,7,9,11"
+                        "remark": "Teaching Wk3,6,8,10,12"
                     }
                 ]
             },
             {
-                "index_number": "59003",
+                "index_number": "58005",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "FRI",
                         "time": "0930-1020",
-                        "venue": "LT2A",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1620",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
                         "venue": "LKC-LT",
-                        "remark": ""
+                        "remark": "Teaching Wk1-6,8,9,11,12"
                     },
                     {
                         "type": "TUT",
                         "group": "T5",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1430-1520",
-                        "venue": "SPMS-TR+13",
-                        "remark": "Teaching Wk3,5,7,9,11"
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
                     },
                     {
                         "type": "LAB",
-                        "group": "LA5",
-                        "day": "TUE",
+                        "group": "LA2",
+                        "day": "MON",
                         "time": "0930-1220",
                         "venue": "CBC LAB",
-                        "remark": "Teaching Wk2,4,6,8,10"
+                        "remark": "Teaching Wk3,6,8,10,12"
                     }
                 ]
             },
             {
-                "index_number": "59004",
+                "index_number": "58006",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "FRI",
                         "time": "0930-1020",
-                        "venue": "LT2A",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1620",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
                         "venue": "LKC-LT",
-                        "remark": ""
+                        "remark": "Teaching Wk1-6,8,9,11,12"
                     },
                     {
                         "type": "TUT",
                         "group": "T6",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1430-1520",
-                        "venue": "SPMS-TR+14",
-                        "remark": "Teaching Wk3,5,7,9,11"
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA2",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58007",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T7",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA2",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58008",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T8",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA2",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58009",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA3",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk2,4,7,9,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "58010",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA3",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk2,4,7,9,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "58011",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA3",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk2,4,7,9,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "58012",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA3",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk2,4,7,9,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "58013",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T5",
+                        "day": "THU",
+                        "time": "1430-1520",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA3",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk2,4,7,9,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "58014",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T6",
+                        "day": "THU",
+                        "time": "1430-1520",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA3",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk2,4,7,9,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "58015",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T7",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA3",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk2,4,7,9,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "58016",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T8",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA3",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk2,4,7,9,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "58017",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
                     },
                     {
                         "type": "LAB",
@@ -155,36 +1039,487 @@
                         "day": "MON",
                         "time": "1330-1620",
                         "venue": "CBC LAB",
-                        "remark": "Teaching Wk3,5,7,9,12"
+                        "remark": "Teaching Wk3,6,8,10,12"
                     }
                 ]
             },
             {
-                "index_number": "59005",
+                "index_number": "58018",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "FRI",
                         "time": "0930-1020",
-                        "venue": "LT2A",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1620",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
                         "venue": "LKC-LT",
-                        "remark": ""
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA4",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58019",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA4",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58020",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA4",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58021",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T5",
+                        "day": "THU",
+                        "time": "1430-1520",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA4",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58022",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
                     },
                     {
                         "type": "TUT",
                         "group": "T6",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1430-1520",
-                        "venue": "SPMS-TR+14",
-                        "remark": "Teaching Wk3,5,7,9,11"
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA4",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58023",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T7",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA4",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58024",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T8",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA4",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58025",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
                     },
                     {
                         "type": "LAB",
@@ -192,36 +1527,487 @@
                         "day": "TUE",
                         "time": "0930-1220",
                         "venue": "CBC LAB",
-                        "remark": "Teaching Wk2,4,6,8,10"
+                        "remark": "Teaching Wk2,4,7,9,11"
                     }
                 ]
             },
             {
-                "index_number": "59006",
+                "index_number": "58026",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "FRI",
                         "time": "0930-1020",
-                        "venue": "LT2A",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1620",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
                         "venue": "LKC-LT",
-                        "remark": ""
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA5",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk2,4,7,9,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "58027",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA5",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk2,4,7,9,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "58028",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA5",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk2,4,7,9,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "58029",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T5",
+                        "day": "THU",
+                        "time": "1430-1520",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA5",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk2,4,7,9,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "58030",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
                     },
                     {
                         "type": "TUT",
                         "group": "T6",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1430-1520",
-                        "venue": "SPMS-TR+14",
-                        "remark": "Teaching Wk3,5,7,9,11"
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA5",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk2,4,7,9,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "58031",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T7",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA5",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk2,4,7,9,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "58032",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T8",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA5",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk2,4,7,9,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "58033",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
                     },
                     {
                         "type": "LAB",
@@ -229,452 +2015,1382 @@
                         "day": "TUE",
                         "time": "0930-1220",
                         "venue": "CBC LAB",
-                        "remark": "Teaching Wk3,5,7,9,11"
+                        "remark": "Teaching Wk3,6,8,10,12"
                     }
                 ]
             },
             {
-                "index_number": "59007",
+                "index_number": "58034",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "FRI",
                         "time": "0930-1020",
-                        "venue": "LT2A",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1620",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
                         "venue": "LKC-LT",
-                        "remark": ""
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA6",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58035",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA6",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58036",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA6",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58037",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T5",
+                        "day": "THU",
+                        "time": "1430-1520",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA6",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58038",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T6",
+                        "day": "THU",
+                        "time": "1430-1520",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA6",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58039",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T7",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA6",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58040",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T8",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA6",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58041",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA8",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58042",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA8",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58043",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA8",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58044",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA8",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58045",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T5",
+                        "day": "THU",
+                        "time": "1430-1520",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA8",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58046",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T6",
+                        "day": "THU",
+                        "time": "1430-1520",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA8",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58047",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T7",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA8",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "58048",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6,8,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T8",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "SPMS-TR+4",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "LA8",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "CBC LAB",
+                        "remark": "Teaching Wk3,6,8,10,12"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CM2031",
+        "title": "ORGANIC & BIOORGANIC CHEMISTRY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Chemistry And Biological Chemistry",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "58050",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "0930-1020",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    }
+                ]
+            },
+            {
+                "index_number": "58051",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "0930-1020",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    }
+                ]
+            },
+            {
+                "index_number": "58052",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "TUE",
+                        "time": "1030-1120",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    }
+                ]
+            },
+            {
+                "index_number": "58053",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "TUE",
+                        "time": "1230-1320",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    }
+                ]
+            },
+            {
+                "index_number": "58054",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "TUE",
+                        "time": "1330-1420",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    }
+                ]
+            },
+            {
+                "index_number": "58055",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T5",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    }
+                ]
+            },
+            {
+                "index_number": "58056",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T6",
+                        "day": "WED",
+                        "time": "1330-1420",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    }
+                ]
+            },
+            {
+                "index_number": "58057",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "T7",
                         "day": "WED",
-                        "time": "0930-1020",
-                        "venue": "SPMS-TR+13",
-                        "remark": "Teaching Wk3,5,7,9,11"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "LA4",
-                        "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "CBC LAB",
-                        "remark": "Teaching Wk3,5,7,9,12"
+                        "time": "1530-1620",
+                        "venue": "SPMS-TR+3",
+                        "remark": "Teaching Wk3,6,9,11,13"
                     }
                 ]
             },
             {
-                "index_number": "59008",
+                "index_number": "58058",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1020",
-                        "venue": "LT2A",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "LKC-LT",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "LT27",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "T8",
-                        "day": "WED",
-                        "time": "1430-1520",
-                        "venue": "SPMS-TR+13",
-                        "remark": "Teaching Wk3,5,7,9,11"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "LA2",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "CBC LAB",
-                        "remark": "Teaching Wk3,5,7,9,12"
-                    }
-                ]
-            },
-            {
-                "index_number": "59009",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1020",
-                        "venue": "LT2A",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "LKC-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T8",
-                        "day": "WED",
-                        "time": "1430-1520",
-                        "venue": "SPMS-TR+13",
-                        "remark": "Teaching Wk3,5,7,9,11"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "LA7",
-                        "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "CBC LAB",
-                        "remark": "Teaching Wk2,4,6,8,10"
-                    }
-                ]
-            },
-            {
-                "index_number": "59010",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1020",
-                        "venue": "LT2A",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "LKC-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T8",
-                        "day": "WED",
-                        "time": "1430-1520",
-                        "venue": "SPMS-TR+13",
-                        "remark": "Teaching Wk3,5,7,9,11"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "LA8",
-                        "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "CBC LAB",
-                        "remark": "Teaching Wk3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "59011",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1020",
-                        "venue": "LT2A",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "LKC-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "MON",
-                        "time": "1430-1520",
-                        "venue": "SPMS-TR+13",
-                        "remark": "Teaching Wk3,5,7,9,11"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "LA6",
-                        "day": "TUE",
-                        "time": "0930-1220",
-                        "venue": "CBC LAB",
-                        "remark": "Teaching Wk3,5,7,9,11"
-                    }
-                ]
-            },
-            {
-                "index_number": "59012",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1020",
-                        "venue": "LT2A",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "LKC-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "TUE",
-                        "time": "0930-1020",
-                        "venue": "SPMS-TR+13",
-                        "remark": "Teaching Wk3,5,7,9,11"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "LA2",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "CBC LAB",
-                        "remark": "Teaching Wk3,5,7,9,12"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "CM2011",
-        "title": "ANALYTICAL CHEMISTRY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Chemistry And Biological Chemistry",
-        "exam": {
-            "date": "23 November 2026",
-            "day": "Monday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "59013",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1230-1320",
-                        "venue": "LT24",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1330-1520",
-                        "venue": "LT24",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "CM2021",
-        "title": "INORGANIC & BIOINORGANIC CHEMISTRY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Chemistry And Biological Chemistry",
-        "exam": {
-            "date": "25 November 2026",
-            "day": "Wednesday",
-            "time": "9.00 am",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "59014",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1030-1120",
-                        "venue": "LT23",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1330-1520",
-                        "venue": "LT23",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "TUE",
-                        "time": "0930-1020",
-                        "venue": "SPMS-TR+3",
-                        "remark": "Teaching Wk3,5,7,11,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "59015",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1030-1120",
-                        "venue": "LT23",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1330-1520",
-                        "venue": "LT23",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "TUE",
-                        "time": "1130-1220",
-                        "venue": "SPMS-TR+3",
-                        "remark": "Teaching Wk3,5,7,11,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "59016",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1030-1120",
-                        "venue": "LT23",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1330-1520",
-                        "venue": "LT23",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "WED",
-                        "time": "0930-1020",
-                        "venue": "SPMS-TR+3",
-                        "remark": "Teaching Wk3,5,7,11,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "59017",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1030-1120",
-                        "venue": "LT23",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1330-1520",
-                        "venue": "LT23",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T4",
-                        "day": "WED",
-                        "time": "1030-1120",
-                        "venue": "SPMS-TR+3",
-                        "remark": "Teaching Wk3,5,7,11,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "59018",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1030-1120",
-                        "venue": "LT23",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1330-1520",
-                        "venue": "LT23",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T5",
-                        "day": "WED",
-                        "time": "1130-1220",
-                        "venue": "SPMS-TR+3",
-                        "remark": "Teaching Wk3,5,7,11,13"
-                    }
-                ]
-            },
-            {
-                "index_number": "59019",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1030-1120",
-                        "venue": "LT23",
-                        "remark": ""
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
-                        "time": "1330-1520",
-                        "venue": "LT23",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T6",
                         "day": "WED",
                         "time": "1630-1720",
                         "venue": "SPMS-TR+3",
-                        "remark": "Teaching Wk3,5,7,11,13"
+                        "remark": "Teaching Wk3,6,9,11,13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CM2041",
+        "title": "PHYSICAL & BIOPHYSICAL CHEMISTRY 1*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Chemistry And Biological Chemistry",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "58059",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1430-1520",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1530-1720",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -685,31 +3401,42 @@
         "title": "CHEMICAL SPECTROSCOPY & APPLICATIONS*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Chemistry And Biological Chemistry",
-        "exam": {
-            "date": "24 November 2026",
-            "day": "Tuesday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "59023",
+                "index_number": "58062",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "TUE",
-                        "time": "1230-1420",
-                        "venue": "SPMS-LT1",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "0830-1020",
+                        "venue": "SPMS-LT2",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "MON",
-                        "time": "1330-1420",
-                        "venue": "SPMS-LT1",
-                        "remark": ""
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1430-1520",
+                        "venue": "SPMS-LT3",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -728,23 +3455,39 @@
         },
         "indexes": [
             {
-                "index_number": "59024",
+                "index_number": "58063",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "MON",
-                        "time": "1130-1320",
-                        "venue": "SPMS-LT1",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "1030-1120",
+                        "venue": "SPMS-LT2",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "FRI",
-                        "time": "1530-1620",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1530-1720",
                         "venue": "SPMS-LT1",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -755,155 +3498,42 @@
         "title": "ORGANIC REACTION MECHANISMS & SYNTHESIS*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Chemistry And Biological Chemistry",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "59025",
+                "index_number": "58064",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "SPMS-LT1",
-                        "remark": "Teaching Wk1,8-13"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1630-1720",
-                        "venue": "SPMS-LT1",
-                        "remark": "Teaching Wk8-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "TUE",
-                        "time": "1030-1120",
-                        "venue": "SPMS-TR+4",
-                        "remark": "Teaching Wk2-7"
-                    }
-                ]
-            },
-            {
-                "index_number": "59026",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "SPMS-LT1",
-                        "remark": "Teaching Wk1,8-13"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1630-1720",
-                        "venue": "SPMS-LT1",
-                        "remark": "Teaching Wk8-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T2",
-                        "day": "TUE",
-                        "time": "1130-1220",
-                        "venue": "SPMS-TR+4",
-                        "remark": "Teaching Wk2-7"
-                    }
-                ]
-            },
-            {
-                "index_number": "59027",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "SPMS-LT1",
-                        "remark": "Teaching Wk1,8-13"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1630-1720",
-                        "venue": "SPMS-LT1",
-                        "remark": "Teaching Wk8-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T3",
-                        "day": "TUE",
-                        "time": "1430-1520",
-                        "venue": "SPMS-TR+4",
-                        "remark": "Teaching Wk2-7"
-                    }
-                ]
-            },
-            {
-                "index_number": "59028",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "SPMS-LT1",
-                        "remark": "Teaching Wk1,8-13"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1630-1720",
-                        "venue": "SPMS-LT1",
-                        "remark": "Teaching Wk8-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T4",
-                        "day": "TUE",
-                        "time": "1530-1620",
-                        "venue": "SPMS-TR+4",
-                        "remark": "Teaching Wk2-7"
-                    }
-                ]
-            },
-            {
-                "index_number": "59029",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "SPMS-LT1",
-                        "remark": "Teaching Wk1,8-13"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1630-1720",
-                        "venue": "SPMS-LT1",
-                        "remark": "Teaching Wk8-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T5",
                         "day": "WED",
-                        "time": "1530-1620",
-                        "venue": "SPMS-TR+4",
-                        "remark": "Teaching Wk2-7"
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1130-1320",
+                        "venue": "SPMS-LT3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1430-1520",
+                        "venue": "SPMS-LT3",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -914,31 +3544,42 @@
         "title": "PHYSICAL & BIOPHYSICAL CHEMISTRY 2*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Chemistry And Biological Chemistry",
-        "exam": {
-            "date": "27 November 2026",
-            "day": "Friday",
-            "time": "9.00 am",
-            "duration": "2 hr"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "59030",
+                "index_number": "58065",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "MON",
-                        "time": "0930-1120",
-                        "venue": "SPMS-LT3",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "SPMS-LT2",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "WED",
-                        "time": "1230-1320",
-                        "venue": "SPMS-LT3",
-                        "remark": ""
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "SPMS-LT2",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }

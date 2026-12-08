@@ -1,328 +1,538 @@
 [
     {
-        "course_code": "CB4248",
-        "title": "ADVANCED SEMICONDUCTOR PROCESSES~",
-        "academic_units": "3.0 AU",
+        "course_code": "CB2002",
+        "title": "INTRODUCTION TO CHEMICAL & BIOLOGICAL SAFETY~",
+        "academic_units": "1.0 AU",
         "school_category": "Chemical & Biomolecular Engineering",
         "exam": null,
         "indexes": [
             {
-                "index_number": "55167",
+                "index_number": "55052",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "BIE-TR+1",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "CH2010",
-        "title": "ENGINEERING STATISTICS*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Chemical & Biomolecular Engineering",
-        "exam": {
-            "date": "1 December 2026",
-            "day": "Tuesday",
-            "time": "9.00 am",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "55060",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1530-1720",
-                        "venue": "CBE-LT",
-                        "remark": ""
+                        "time": "1730-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
-                        "type": "TUT",
-                        "group": "B21",
-                        "day": "THU",
-                        "time": "1330-1420",
-                        "venue": "CBE-LT",
-                        "remark": "Teaching Wk2-13"
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1730-1820",
+                        "venue": "LT19",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "55061",
+                "index_number": "55053",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "MON",
-                        "time": "1530-1720",
-                        "venue": "CBE-LT",
-                        "remark": ""
+                        "time": "1730-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
-                    {
-                        "type": "TUT",
-                        "group": "C21",
-                        "day": "THU",
-                        "time": "1330-1420",
-                        "venue": "CBE-LT",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "CH3111",
-        "title": "PROCESS CONTROL & DYNAMICS*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Chemical & Biomolecular Engineering",
-        "exam": {
-            "date": "1 December 2026",
-            "day": "Tuesday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "55088",
-                "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "TUE",
-                        "time": "1530-1720",
-                        "venue": "CBE-LT",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "C31",
-                        "day": "TUE",
-                        "time": "1130-1220",
-                        "venue": "CBE-LT",
-                        "remark": "Teaching Wk2-13"
+                        "day": "MON",
+                        "time": "1730-1820",
+                        "venue": "LT19",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "CH4102",
-        "title": "PROJECT MANAGEMENT FOR ENGINEERS*~",
+        "course_code": "CB4001",
+        "title": "MICROFLUIDICS & ITS APPLICATIONS*~",
         "academic_units": "3.0 AU",
         "school_category": "Chemical & Biomolecular Engineering",
         "exam": null,
         "indexes": [
             {
-                "index_number": "55109",
+                "index_number": "55091",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "CBE-SR2",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "CH4106",
-        "title": "FORMULATION OF ACTIVE PHARMACEUTICAL INGREDIENTS DOSAGE FORM*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Chemical & Biomolecular Engineering",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "55110",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "WED",
                         "time": "1330-1620",
-                        "venue": "LHS-TR+52",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "CH4223",
-        "title": "PETROLEUM REFINING*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Chemical & Biomolecular Engineering",
-        "exam": {
-            "date": "1 December 2026",
-            "day": "Tuesday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "55112",
-                "lessons": [
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "THU",
                         "time": "1330-1620",
                         "venue": "CBE-SR1",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "CH4244",
-        "title": "NUMERICAL METHODS & DATA ANALYTICS*~",
+        "course_code": "CB4216",
+        "title": "ENTREPRENEURSHIP IN MEDTECH & BIOTECHNOLOGY*~",
         "academic_units": "3.0 AU",
         "school_category": "Chemical & Biomolecular Engineering",
         "exam": null,
         "indexes": [
             {
-                "index_number": "55113",
+                "index_number": "55092",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "TR+22",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "55093",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "TR+22",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "55094",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "TR+22",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CB4246",
+        "title": "OPTIMISATION USING ARTIFICIAL INTELLIGENCE*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Chemical & Biomolecular Engineering",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "55095",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "WED",
                         "time": "0930-1220",
-                        "venue": "CBE-SR2",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "55114",
-                "lessons": [
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "WED",
                         "time": "0930-1220",
                         "venue": "CBE-SR2",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "55096",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "CBE-SR2",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "CH4303",
-        "title": "BIOSEPARATIONS*~",
+        "course_code": "CB4247",
+        "title": "STATISTICS & COMPUTATIONAL INFERENCE TO BIG DATA*~",
         "academic_units": "3.0 AU",
         "school_category": "Chemical & Biomolecular Engineering",
         "exam": null,
         "indexes": [
             {
-                "index_number": "55115",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "CBE-SR2",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "55116",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "CBE-SR2",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "55117",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "CBE-SR2",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "CH4306",
-        "title": "BIOANALYTICAL TECHNIQUES*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Chemical & Biomolecular Engineering",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "55118",
+                "index_number": "55097",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "CBE-SR3",
-                        "remark": ""
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "LT15",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "LT15",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "55098",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "LT15",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1130-1220",
+                        "venue": "LT15",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "CH4341",
-        "title": "FUNDAMENTALS OF INTELLECTUAL PROPERTY IN CHEMICAL ENG*~",
+        "course_code": "CB4251",
+        "title": "SPECIALTY CHEMICALS - FROM CONCEPT TO COMMERCIALIZATION~",
         "academic_units": "3.0 AU",
         "school_category": "Chemical & Biomolecular Engineering",
-        "exam": {
-            "date": "23 November 2026",
-            "day": "Monday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "55119",
+                "index_number": "55107",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "CBE-SR1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "55108",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "CBE-SR1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CH2151",
+        "title": "UNIT OPERATIONS: FLUID-SOLID SEPARATION*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Chemical & Biomolecular Engineering",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "55068",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "CBE-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "C21",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "C21",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "CBE-LT",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "55069",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "CBE-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "C21",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "C21",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "CBE-LT",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "55070",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "CBE-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "B21",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "B21",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "CBE-LT",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CH4213",
+        "title": "PHARMACOKINETICS & BIOPHARMACEUTICS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Chemical & Biomolecular Engineering",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "55099",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "CBE-SR3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "CH4245",
+        "title": "CASE STUDIES FOR CHEMICAL & BIOMEDICAL ENGINEERS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Chemical & Biomolecular Engineering",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "55100",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "MON",
-                        "time": "1030-1220",
-                        "venue": "LHN-LT",
-                        "remark": ""
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
-                        "type": "TUT",
-                        "group": "T1",
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
                         "day": "MON",
-                        "time": "1430-1520",
-                        "venue": "LHN-LT",
-                        "remark": "Teaching Wk2-13"
+                        "time": "1330-1620",
+                        "venue": "CBE-SR3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "55101",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "CBE-SR3",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -336,15 +546,15 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "55120",
+                "index_number": "55102",
                 "lessons": [
                     {
                         "type": "PRJ",
-                        "group": "IRP",
+                        "group": "CBE",
                         "day": "SAT",
-                        "time": "1230-1320",
+                        "time": "2200-2320",
                         "venue": "LAB",
-                        "remark": "Not conducted during Teaching Weeks"
+                        "remark": ""
                     }
                 ]
             }
@@ -358,50 +568,75 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "55121",
+                "index_number": "55103",
                 "lessons": [
                     {
                         "type": "PRJ",
-                        "group": "IRP",
+                        "group": "CBE",
                         "day": "SAT",
-                        "time": "1230-1320",
+                        "time": "2200-2320",
                         "venue": "LAB",
-                        "remark": "Not conducted during Teaching Weeks"
+                        "remark": ""
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "CH5221",
-        "title": "FOOD INDUSTRY SEMINAR SERIES*~",
+        "course_code": "CH5220",
+        "title": "FOOD STANDARD - FOOD SAFETY & RISK ASSESSMENT*~",
         "academic_units": "3.0 AU",
         "school_category": "Chemical & Biomolecular Engineering",
         "exam": null,
         "indexes": [
             {
-                "index_number": "55132",
+                "index_number": "55105",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "FRI",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
                         "time": "0930-1220",
                         "venue": "CBE-SR2",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "CH5222",
+        "title": "FUTURE FOODS - INTRODUCTION TO ADVANCED MEAT ALTERNATIVES*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Chemical & Biomolecular Engineering",
+        "exam": null,
+        "indexes": [
             {
-                "index_number": "55133",
+                "index_number": "55106",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
                         "day": "FRI",
-                        "time": "0930-1220",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1030-1320",
                         "venue": "CBE-SR2",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }

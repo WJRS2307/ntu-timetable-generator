@@ -1,75 +1,194 @@
 [
     {
-        "course_code": "BR2207",
-        "title": "QUANTITATIVE ANALYSIS*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Risk Analytics",
-        "exam": {
-            "date": "1 December 2026",
-            "day": "Tuesday",
-            "time": "1.00 pm",
-            "duration": "3 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "00314",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "1",
-                        "day": "TUE",
-                        "time": "1730-2020",
-                        "venue": "FTR3",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BR2208",
-        "title": "FOUNDATION OF RISK MANAGEMENT*~",
+        "course_code": "BR2210",
+        "title": "FUTURES, OPTIONS, & FINANCIAL MARKETS*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Risk Analytics",
         "exam": null,
         "indexes": [
             {
-                "index_number": "00319",
+                "index_number": "00375",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "S4-SR21",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00376",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "S4-SR23",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00377",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "3",
                         "day": "THU",
-                        "time": "1430-1720",
-                        "venue": "ABS-SR12",
-                        "remark": ""
+                        "time": "0830-1120",
+                        "venue": "ABS-SR6",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "THU",
+                        "time": "0830-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BR3213",
-        "title": "VALUATION & RISK MODELS*~",
+        "course_code": "BR2211",
+        "title": "FINANCIAL & RISK ANALYTICS I*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Risk Analytics",
-        "exam": {
-            "date": "23 November 2026",
-            "day": "Monday",
-            "time": "5.00 pm",
-            "duration": "2 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "00334",
+                "index_number": "00380",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "S4-SR21",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00381",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ABS-SR6",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00382",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "3",
                         "day": "TUE",
                         "time": "1430-1720",
                         "venue": "ABS-SR6",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BR3214",
+        "title": "FINANCIAL & RISK ANALYTICS II*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Risk Analytics",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00385",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ABS-SR4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00386",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "ABS-SR4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

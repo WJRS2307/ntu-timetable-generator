@@ -1,132 +1,461 @@
 [
     {
-        "course_code": "BS4002",
-        "title": "CURRENT TOPICS IN CELL BIOLOGY~",
+        "course_code": "BS1013",
+        "title": "FOUNDATIONS OF CHEMISTRY II",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences And Psychology Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "08702",
+                "index_number": "08502",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE1",
-                        "day": "WED",
-                        "time": "0830-0920",
-                        "venue": "SBS-TR+6",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-7"
                     },
                     {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "SBS-TR+6",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BS4010",
-        "title": "SYNTHETIC BIOLOGY~",
-        "academic_units": "3.0 AU",
-        "school_category": "Biological Sciences And Psychology Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "08703",
-                "lessons": [
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk8,9,11-13"
+                    },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE1",
-                        "day": "TUE",
+                        "day": "WED",
                         "time": "1030-1220",
-                        "venue": "SBS-CR1",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT20",
+                        "remark": "Teaching Wk9,11-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "T1",
-                        "day": "TUE",
-                        "time": "1230-1320",
-                        "venue": "SBS-CR1",
-                        "remark": ""
+                        "group": "T2",
+                        "day": "MON",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "MON",
+                        "time": "1530-1620",
+                        "venue": "SBS-CR3",
+                        "remark": "Teaching Wk3,6,9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "08503",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-7"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk8,9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT20",
+                        "remark": "Teaching Wk9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "SBS-TR+5",
+                        "remark": "Teaching Wk3,6,9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "08504",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-7"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "LT19A",
+                        "remark": "Teaching Wk8,9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT20",
+                        "remark": "Teaching Wk9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LT2A",
+                        "remark": "Teaching Wk7"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1-6"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "THU",
+                        "time": "1730-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "THU",
+                        "time": "1730-1820",
+                        "venue": "SBS-TR+5",
+                        "remark": "Teaching Wk3,6,9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BS4014",
-        "title": "MOLECULAR BASIS OF DISEASES*~",
+        "course_code": "BS3355",
+        "title": "UAEB WORKSHOP (SERIES I) - HOW TO MAKE A PEPTIDE?~",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences And Psychology Year 4",
-        "exam": {
-            "date": "26 November 2026",
-            "day": "Thursday",
-            "time": "1.00 pm",
-            "duration": "2 hr 30 min"
-        },
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08656",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS3356",
+        "title": "UAEB(SERIES I)-ATOMIC SCALE IMAGING OF BIOMOLECULES USING EM~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences And Psychology Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08657",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS3357",
+        "title": "UAEB SERIES I: REAL-TIME ANALYSIS ON PROTEIN-LIGAND BINDING~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences And Psychology Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08658",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS4206",
+        "title": "MEDICAL DEVICE RELATED REQUIREMENTS & REGULATIONS~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences And Psychology Year 4",
+        "exam": null,
         "indexes": [
             {
                 "index_number": "08705",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
+                        "type": "TUT",
+                        "group": "T1",
                         "day": "MON",
-                        "time": "1430-1620",
-                        "venue": "SBS-CR1",
-                        "remark": "Teaching Wk8"
+                        "time": "0830-1720",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Not conducted during Teaching Weeks"
                     },
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "MON",
-                        "time": "1430-1620",
-                        "venue": "LHS-LT",
-                        "remark": "Teaching Wk1-7,9-13"
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "0830-1720",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "0830-1720",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Not conducted during Teaching Weeks"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
                         "day": "THU",
-                        "time": "1030-1120",
-                        "venue": "SBS-CR1",
-                        "remark": ""
+                        "time": "0830-1720",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "0830-1720",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Not conducted during Teaching Weeks"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "ES4301",
-        "title": "CONSERVATION BIOLOGY & BIODIVERSITY*~",
+        "course_code": "ES2303",
+        "title": "INTRODUCTION TO ECOLOGY*~",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences And Psychology Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "79023",
+                "index_number": "79701",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "LT4",
-                        "remark": "Teaching Wk13"
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "LT10",
+                        "remark": ""
                     },
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "LT16",
-                        "remark": "Teaching Wk1-12"
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "THU",
+                        "time": "1130-1220",
+                        "venue": "LT10",
+                        "remark": ""
                     }
                 ]
             }
@@ -145,23 +474,106 @@
         },
         "indexes": [
             {
+                "index_number": "19707",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "LT6",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "HSSCOMLAB5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19708",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "LT6",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1330-1420",
+                        "venue": "HSSCOMLAB5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HP2100",
+        "title": "RESEARCH DESIGN & DATA ANALYSIS IN PSYCHOLOGY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences And Psychology Year 4",
+        "exam": null,
+        "indexes": [
+            {
                 "index_number": "19709",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
                         "day": "MON",
-                        "time": "0930-1120",
-                        "venue": "LT1A",
-                        "remark": ""
+                        "time": "1130-1420",
+                        "venue": "HSSAUDIT",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
-                        "type": "TUT",
-                        "group": "T1",
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
                         "day": "MON",
-                        "time": "1230-1320",
-                        "venue": "HSSCOMLAB5",
-                        "remark": ""
+                        "time": "1130-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -170,40 +582,65 @@
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
-                        "group": "LEC1",
+                        "group": "LEC2",
                         "day": "MON",
-                        "time": "0930-1120",
-                        "venue": "LT1A",
-                        "remark": ""
+                        "time": "1530-1820",
+                        "venue": "LT8",
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
-                        "type": "TUT",
-                        "group": "T2",
+                        "type": "LEC/STUDIO",
+                        "group": "LEC2",
                         "day": "MON",
-                        "time": "1330-1420",
-                        "venue": "HSSCOMLAB5",
-                        "remark": ""
+                        "time": "1530-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "course_code": "HP2300",
+        "title": "DEVELOPMENTAL PSYCHOLOGY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences And Psychology Year 4",
+        "exam": null,
+        "indexes": [
             {
                 "index_number": "19711",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "0930-1120",
-                        "venue": "LT1A",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1130-1320",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T3",
-                        "day": "MON",
-                        "time": "1430-1520",
-                        "venue": "HSSCOMLAB5",
-                        "remark": ""
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1530-1620",
+                        "venue": "LHS-TR+32",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -213,18 +650,34 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "0930-1120",
-                        "venue": "LT1A",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1130-1320",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T4",
-                        "day": "MON",
-                        "time": "1530-1620",
-                        "venue": "HSSCOMLAB5",
-                        "remark": ""
+                        "group": "T2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LHS-TR+32",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -234,18 +687,34 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "0930-1120",
-                        "venue": "LT1A",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1130-1320",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T5",
-                        "day": "THU",
-                        "time": "1330-1420",
-                        "venue": "HSSCOMLAB5",
-                        "remark": ""
+                        "group": "T3",
+                        "day": "TUE",
+                        "time": "1730-1820",
+                        "venue": "LHS-TR+32",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "TUE",
+                        "time": "1730-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -255,18 +724,34 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "0930-1120",
-                        "venue": "LT1A",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1130-1320",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T6",
-                        "day": "THU",
-                        "time": "1430-1520",
-                        "venue": "HSSCOMLAB5",
-                        "remark": ""
+                        "group": "T4",
+                        "day": "FRI",
+                        "time": "1330-1420",
+                        "venue": "LHS-TR+50",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "FRI",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -276,18 +761,34 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "0930-1120",
-                        "venue": "LT1A",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1130-1320",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T7",
-                        "day": "THU",
-                        "time": "1530-1620",
-                        "venue": "HSSCOMLAB5",
-                        "remark": ""
+                        "group": "T5",
+                        "day": "FRI",
+                        "time": "1430-1520",
+                        "venue": "LHS-TR+50",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T5",
+                        "day": "FRI",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -297,75 +798,273 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "MON",
-                        "time": "0930-1120",
-                        "venue": "LT1A",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1130-1320",
+                        "venue": "LT24",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
-                        "group": "T8",
-                        "day": "THU",
-                        "time": "1630-1720",
-                        "venue": "HSSCOMLAB5",
-                        "remark": ""
+                        "group": "T6",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "LHS-TR+50",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T6",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HP3005",
-        "title": "\"FUN WILL NOW COMMENCE\": THE PSYCHOLOGY OF LEISURE~",
+        "course_code": "HP2400",
+        "title": "SOCIAL PSYCHOLOGY*~",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences And Psychology Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "19738",
+                "index_number": "19717",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "LHS-TR+53",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HP3204",
-        "title": "AN APE'S GUIDE TO HUMAN LANGUAGE*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Biological Sciences And Psychology Year 4",
-        "exam": {
-            "date": "24 November 2026",
-            "day": "Tuesday",
-            "time": "1.00 pm",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "19731",
-                "lessons": [
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
                         "day": "FRI",
-                        "time": "1330-1620",
-                        "venue": "LHS-TR+56",
-                        "remark": ""
+                        "time": "0930-1020",
+                        "venue": "LHS-TR+48",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19718",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "FRI",
+                        "time": "1030-1120",
+                        "venue": "LHS-TR+48",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "FRI",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19719",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "LHS-TR+48",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T3",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19720",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "FRI",
+                        "time": "1330-1420",
+                        "venue": "LHS-TR+31",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T4",
+                        "day": "FRI",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19721",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T5",
+                        "day": "FRI",
+                        "time": "1430-1520",
+                        "venue": "LHS-TR+31",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T5",
+                        "day": "FRI",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19722",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "LT25",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T6",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "LHS-TR+31",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T6",
+                        "day": "FRI",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HP3502",
-        "title": "PSYCHOLOGY OF EMOTION*~",
+        "course_code": "HP3002",
+        "title": "POSITIVE PSYCHOLOGY*~",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences And Psychology Year 4",
         "exam": null,
@@ -376,10 +1075,238 @@
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "WED",
-                        "time": "1530-1820",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "LT28",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HP3101",
+        "title": "APPLIED STATISTICAL METHODS FOR PSYCHOLOGICAL RESEARCH*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences And Psychology Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19745",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "0930-1220",
                         "venue": "LHS-TR+49",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "MON",
+                        "time": "1030-1320",
+                        "venue": "HSSSEMRM8",
                         "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HP3203",
+        "title": "CONSERVATION PSYCHOLOGY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences And Psychology Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19735",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1530-1720",
+                        "venue": "HSSSEMRM7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "HSSSEMRM7",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HP3205",
+        "title": "ANIMAL BEHAVIOR*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences And Psychology Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19737",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "HSSSEMRM8",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "HSSSEMRM8",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HP3206",
+        "title": "ENVIRONMENTAL PSYCHOLOGY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences And Psychology Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19739",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1030-1320",
+                        "venue": "LHS-TR+50",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HP3305",
+        "title": "ADOLESCENCE*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences And Psychology Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19740",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "LHS-TR+53",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HP3402",
+        "title": "SOCIAL COGNITION*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences And Psychology Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19741",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "LT16",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -393,44 +1320,136 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "19734",
+                "index_number": "19742",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
                         "day": "WED",
                         "time": "1030-1220",
-                        "venue": "LT11",
-                        "remark": ""
+                        "venue": "LHS-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "T1",
                         "day": "WED",
                         "time": "1230-1320",
-                        "venue": "LT11",
-                        "remark": ""
+                        "venue": "LHS-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "19735",
+                "index_number": "19743",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
                         "day": "WED",
                         "time": "1030-1220",
-                        "venue": "LT11",
-                        "remark": ""
+                        "venue": "LHS-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "TUT",
                         "group": "T2",
                         "day": "WED",
                         "time": "1330-1420",
-                        "venue": "LT11",
-                        "remark": ""
+                        "venue": "LHS-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "WED",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HP3703",
+        "title": "HEALTH PSYCHOLOGY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences And Psychology Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19744",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1230-1520",
+                        "venue": "LHS-TR+53",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1230-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HP3802",
+        "title": "PERSONNEL PSYCHOLOGY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biological Sciences And Psychology Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19746",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "1330-1620",
+                        "venue": "LT28",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -449,130 +1468,113 @@
         },
         "indexes": [
             {
-                "index_number": "19739",
+                "index_number": "19747",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
                         "day": "FRI",
                         "time": "0930-1220",
-                        "venue": "HSS-TR+2",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HP3901",
-        "title": "CULTURAL PSYCHOLOGY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Biological Sciences And Psychology Year 4",
-        "exam": {
-            "date": "28 November 2026",
-            "day": "Saturday",
-            "time": "1.00 pm",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "19740",
-                "lessons": [
+                        "venue": "HSS-TR+1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
                     {
                         "type": "LEC/STUDIO",
                         "group": "LEC1",
-                        "day": "TUE",
-                        "time": "1530-1820",
-                        "venue": "LT17",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HP3902",
-        "title": "COMMUNITY PSYCHOLOGY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Biological Sciences And Psychology Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "19736",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LEC1",
-                        "day": "THU",
-                        "time": "1230-1520",
-                        "venue": "LHS-TR+56",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HP4012",
-        "title": "APPLIED MULTIVARIATE METHODS FOR PSYCHOLOGICAL RESEARCH*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Biological Sciences And Psychology Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "19732",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "SEM1",
-                        "day": "WED",
+                        "day": "FRI",
                         "time": "0930-1220",
-                        "venue": "HSSSEMRM8",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HP4063",
-        "title": "RESEARCH LAB IN LANGUAGE IN PERCEPTION & THOUGHT*~",
+        "course_code": "HP4002",
+        "title": "QUALITATIVE METHODS IN PSYCHOLOGY*~",
         "academic_units": "4.0 AU",
         "school_category": "Biological Sciences And Psychology Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "19743",
+                "index_number": "19748",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "MON",
-                        "time": "1530-1820",
-                        "venue": "LHS-TR+47",
-                        "remark": ""
+                        "time": "1230-1520",
+                        "venue": "HSSSEMRM9",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "1230-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HP4101",
-        "title": "LEGAL & COURTROOM PSYCHOLOGY*~",
+        "course_code": "HP4021",
+        "title": "LABORATORY IN HUMAN & ANIMAL NEUROSCIENCE*~",
         "academic_units": "4.0 AU",
         "school_category": "Biological Sciences And Psychology Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "19745",
+                "index_number": "19749",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "THU",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "HSS-TR+1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HP4102",
+        "title": "TRAUMA PSYCHOLOGY & CRISIS MANAGEMENT*~",
+        "academic_units": "4.0 AU",
+        "school_category": "Biological Sciences And Psychology Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19753",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
                         "time": "1630-1920",
-                        "venue": "LHS-TR+53",
-                        "remark": ""
+                        "venue": "LHS-TR+49",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "1630-1920",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -591,15 +1593,53 @@
         },
         "indexes": [
             {
-                "index_number": "19747",
+                "index_number": "19754",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "WED",
                         "time": "0930-1220",
-                        "venue": "LHS-TR+47",
-                        "remark": ""
+                        "venue": "LHS-TR+49",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HP4105",
+        "title": "CORRECTIONAL PSYCHOLOGY*~",
+        "academic_units": "4.0 AU",
+        "school_category": "Biological Sciences And Psychology Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "19755",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1630-1920",
+                        "venue": "LHS-TR+56",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1630-1920",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -613,196 +1653,105 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "19749",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "SEM1",
-                        "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "LHS-TR+42",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HP4108",
-        "title": "PSYCHOLOGICAL THERAPIES & COUNSELLING*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Biological Sciences And Psychology Year 4",
-        "exam": {
-            "date": "25 November 2026",
-            "day": "Wednesday",
-            "time": "1.00 pm",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "19750",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "SEM1",
-                        "day": "MON",
-                        "time": "1730-2020",
-                        "venue": "LHS-TR+49",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HP4232",
-        "title": "PSYCHOLOGY OF SELF-REGULATION*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Biological Sciences And Psychology Year 4",
-        "exam": null,
-        "indexes": [
-            {
                 "index_number": "19757",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "FRI",
-                        "time": "1330-1620",
-                        "venue": "LHS-TR+55",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HP4242",
-        "title": "ADVANCED TOPICS IN SOCIAL COGNITION*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Biological Sciences And Psychology Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "19751",
-                "lessons": [
+                        "time": "0930-1220",
+                        "venue": "LHS-TR+53",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "WED",
+                        "day": "FRI",
                         "time": "0930-1220",
-                        "venue": "LHS-TR+32",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HP4251",
-        "title": "HUMAN MOTIVATION*~",
+        "course_code": "HP4109",
+        "title": "CLINICAL INTERVIEWING & COUNSELLING SKILLS*~",
         "academic_units": "4.0 AU",
         "school_category": "Biological Sciences And Psychology Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "19752",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "SEM1",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "LHS-TR+55",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HP4262",
-        "title": "MULTISENSORY INTEGRATION*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Biological Sciences And Psychology Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "19753",
+                "index_number": "19758",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "MON",
-                        "time": "1230-1520",
-                        "venue": "LHS-TR+47",
-                        "remark": ""
+                        "time": "1030-1320",
+                        "venue": "LHS-TR+56",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HP4273",
-        "title": "INTRODUCTION TO FUNCTIONAL NEUROIMAGING*~",
+        "course_code": "HP4202",
+        "title": "CRIMINAL BEHAVIOUR*~",
         "academic_units": "4.0 AU",
         "school_category": "Biological Sciences And Psychology Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "19754",
+                "index_number": "19759",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "THU",
-                        "time": "0930-1220",
-                        "venue": "LHS-TR+52",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HP4274",
-        "title": "THE LAST DANCE: PERSPECTIVES OF DEATH, DYING & BEREAVEMENT*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Biological Sciences And Psychology Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "19755",
-                "lessons": [
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "HSS-TR+1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "THU",
-                        "time": "1330-1620",
-                        "venue": "LT23",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HP4281",
-        "title": "SEMINAR IN SELECTED TOPICS: PSYCHOLOGY OF LEADERSHIP*~",
+        "course_code": "HP4210",
+        "title": "DATA ANALYTICS FOR NEUROIMAGING*~",
         "academic_units": "4.0 AU",
         "school_category": "Biological Sciences And Psychology Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "19756",
+                "index_number": "19761",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "FRI",
                         "time": "1330-1620",
-                        "venue": "LHS-TR+43",
-                        "remark": ""
+                        "venue": "TBC",
+                        "remark": "Teaching Wk10-13"
                     }
                 ]
             }

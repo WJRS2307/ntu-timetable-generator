@@ -1,24 +1,32 @@
 [
     {
-        "course_code": "EE5094",
-        "title": "IMPACT OF ELECTROMAGNETIC RADIATION ON HUMANS*~#",
+        "course_code": "ES5006",
+        "title": "ENVIRONMENTAL SUSTAINABILITY*~#",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Environmental Sustainability",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "5.00 pm",
-            "duration": "2 hr"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "32083",
+                "index_number": "79221",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
-                        "time": "1330-1620",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "LT22",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "79704",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1430-1720",
                         "venue": "LT22",
                         "remark": ""
                     }
@@ -27,74 +35,34 @@
         ]
     },
     {
-        "course_code": "ES5001",
-        "title": "NATURAL HAZARDS & SOCIETY*~#",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Environmental Sustainability",
-        "exam": {
-            "date": "26 November 2026",
-            "day": "Thursday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "79027",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "LT19",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "79502",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "LT19",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "ES5005",
-        "title": "ENVIRONMENTAL EARTH SYSTEMS SCIENCE*~#",
+        "course_code": "ES5007",
+        "title": "CLIMATE & CLIMATE CHANGE*~#",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Environmental Sustainability",
         "exam": null,
         "indexes": [
             {
-                "index_number": "79029",
+                "index_number": "79223",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "FRI",
+                        "day": "TUE",
                         "time": "0930-1220",
-                        "venue": "LT19",
+                        "venue": "TCT-LT",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "79504",
+                "index_number": "79705",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "FRI",
+                        "day": "TUE",
                         "time": "0930-1220",
-                        "venue": "LT19",
+                        "venue": "TCT-LT",
                         "remark": ""
                     }
                 ]
@@ -102,27 +70,113 @@
         ]
     },
     {
-        "course_code": "HE3024",
-        "title": "ENVIRONMENTAL ECONOMICS~",
+        "course_code": "HE3010",
+        "title": "MONEY & BANKING*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Environmental Sustainability",
-        "exam": {
-            "date": "27 November 2026",
-            "day": "Friday",
-            "time": "2.30 pm",
-            "duration": "2 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "19566",
+                "index_number": "19526",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "LHS-TR+56",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "LHS-TR+56",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "1130-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "19527",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "LHS-TR+56",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "FRI",
+                        "time": "1230-1320",
+                        "venue": "LHS-TR+56",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "FRI",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HH4006",
+        "title": "THE GREEN EARTH: ISSUES IN ENVIRONMENTAL HISTORY*~",
+        "academic_units": "4.0 AU",
+        "school_category": "Minor in Environmental Sustainability",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "17629",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "THU",
-                        "time": "1130-1420",
-                        "venue": "HSSSEMRM9",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1430-1820",
+                        "venue": "TR+68",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1430-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

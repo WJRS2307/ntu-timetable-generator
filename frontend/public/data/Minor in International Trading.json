@@ -4,23 +4,26 @@
         "title": "TRADE INCOTERMS & SHIP CHARTERING*",
         "academic_units": "4.0 AU",
         "school_category": "Minor in International Trading",
-        "exam": {
-            "date": "28 November 2026",
-            "day": "Saturday",
-            "time": "9.00 am",
-            "duration": "2 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "00355",
+                "index_number": "00245",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
                         "day": "MON",
                         "time": "0930-1220",
-                        "venue": "ABS LT10",
-                        "remark": ""
+                        "venue": "ABS LT6",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -31,23 +34,26 @@
         "title": "TRADE INCOTERMS & SHIP CHARTERING~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in International Trading",
-        "exam": {
-            "date": "28 November 2026",
-            "day": "Saturday",
-            "time": "9.00 am",
-            "duration": "2 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "00356",
+                "index_number": "00250",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
                         "day": "MON",
                         "time": "0930-1220",
-                        "venue": "ABS LT10",
-                        "remark": ""
+                        "venue": "ABS LT6",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -61,7 +67,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00365",
+                "index_number": "00260",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -69,12 +75,20 @@
                         "day": "TUE",
                         "time": "0930-1220",
                         "venue": "ABS LT10",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00366",
+                "index_number": "00261",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -82,7 +96,15 @@
                         "day": "TUE",
                         "time": "1330-1620",
                         "venue": "ABS LT10",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -96,7 +118,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00452",
+                "index_number": "00460",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -104,12 +126,20 @@
                         "day": "FRI",
                         "time": "1030-1220",
                         "venue": "ABS-SR7",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
             {
-                "index_number": "00453",
+                "index_number": "00461",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -117,7 +147,15 @@
                         "day": "FRI",
                         "time": "1330-1520",
                         "venue": "ABS-SR7",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "FRI",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -131,15 +169,65 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00370",
+                "index_number": "00325",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
                         "day": "WED",
                         "time": "1030-1220",
-                        "venue": "ABS LT6",
-                        "remark": ""
+                        "venue": "ABS-SR13",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00326",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "ABS-SR13",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00327",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "WED",
+                        "time": "1730-1920",
+                        "venue": "ABS-SR13",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "WED",
+                        "time": "1730-1920",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -153,11 +241,40 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00375",
+                "index_number": "00330",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
+                        "day": "WED",
+                        "time": "1230-1520",
+                        "venue": "ABS LT6",
+                        "remark": "Teaching Wk1,5,8,12"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ABS-SR5",
+                        "remark": "Teaching Wk6"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "1230-1520",
+                        "venue": "ABS LT6",
+                        "remark": "Teaching Wk1,5,8,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "00331",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "2",
                         "day": "THU",
                         "time": "1230-1520",
                         "venue": "ABS LT6",
@@ -165,7 +282,7 @@
                     },
                     {
                         "type": "SEM",
-                        "group": "1",
+                        "group": "2",
                         "day": "FRI",
                         "time": "1230-1520",
                         "venue": "ABS LT6",
@@ -173,7 +290,7 @@
                     },
                     {
                         "type": "SEM",
-                        "group": "1",
+                        "group": "2",
                         "day": "THU",
                         "time": "1230-1420",
                         "venue": "ABS LT6",
@@ -191,11 +308,40 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "00380",
+                "index_number": "00335",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
+                        "day": "WED",
+                        "time": "0830-1120",
+                        "venue": "ABS LT6",
+                        "remark": "Teaching Wk1,5,8,12"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0830-1020",
+                        "venue": "ABS LT6",
+                        "remark": "Teaching Wk6"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0830-1120",
+                        "venue": "ABS LT6",
+                        "remark": "Teaching Wk1,5,8,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "00336",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "2",
                         "day": "THU",
                         "time": "0830-1120",
                         "venue": "ABS LT6",
@@ -203,7 +349,7 @@
                     },
                     {
                         "type": "SEM",
-                        "group": "1",
+                        "group": "2",
                         "day": "FRI",
                         "time": "0830-1120",
                         "venue": "ABS LT6",
@@ -211,7 +357,7 @@
                     },
                     {
                         "type": "SEM",
-                        "group": "1",
+                        "group": "2",
                         "day": "THU",
                         "time": "0830-1020",
                         "venue": "ABS LT6",
@@ -229,15 +375,65 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "01190",
+                "index_number": "00340",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "1",
-                        "day": "WED",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "ABS-SR5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00341",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "THU",
                         "time": "1330-1520",
-                        "venue": "ABS LT6",
-                        "remark": ""
+                        "venue": "ABS-SR5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "00342",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "ABS-SR5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

@@ -4,23 +4,42 @@
         "title": "MARKETING FOR THE 21ST CENTURY*~#",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Design And Systems Thinking",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "5.00 pm",
-            "duration": "1 hr 30 min"
-        },
+        "exam": null,
         "indexes": [
             {
-                "index_number": "00971",
+                "index_number": "00780",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "1",
                         "day": "THU",
                         "time": "1630-1750",
-                        "venue": "LT25",
-                        "remark": ""
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "1",
+                        "day": "THU",
+                        "time": "1630-1750",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0830-1020",
+                        "venue": "ITL-SA2",
+                        "remark": "Teaching Wk11"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "0830-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "SEM",
@@ -28,20 +47,44 @@
                         "day": "MON",
                         "time": "0830-1020",
                         "venue": "S3-SR3",
-                        "remark": "Teaching Wk2-13"
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00972",
+                "index_number": "00781",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "1",
                         "day": "THU",
                         "time": "1630-1750",
-                        "venue": "LT25",
-                        "remark": ""
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "1",
+                        "day": "THU",
+                        "time": "1630-1750",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "ITL-SA2",
+                        "remark": "Teaching Wk11"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "SEM",
@@ -49,20 +92,44 @@
                         "day": "MON",
                         "time": "1030-1220",
                         "venue": "S3-SR3",
-                        "remark": "Teaching Wk2-13"
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00973",
+                "index_number": "00782",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "1",
                         "day": "THU",
                         "time": "1630-1750",
-                        "venue": "LT25",
-                        "remark": ""
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "1",
+                        "day": "THU",
+                        "time": "1630-1750",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "MON",
+                        "time": "1530-1720",
+                        "venue": "ITL-SA2",
+                        "remark": "Teaching Wk11"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "3",
+                        "day": "MON",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "SEM",
@@ -70,70 +137,193 @@
                         "day": "MON",
                         "time": "1530-1720",
                         "venue": "S3-SR3",
-                        "remark": "Teaching Wk2-13"
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00974",
+                "index_number": "00783",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "1",
                         "day": "THU",
                         "time": "1630-1750",
-                        "venue": "LT25",
-                        "remark": ""
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "1",
+                        "day": "THU",
+                        "time": "1630-1750",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "SEM",
                         "group": "4",
                         "day": "TUE",
-                        "time": "0830-1020",
-                        "venue": "S3-SR5",
-                        "remark": "Teaching Wk2-13"
+                        "time": "0930-1120",
+                        "venue": "ITL-SA3",
+                        "remark": "Teaching Wk11"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "4",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "4",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "S3-SR2",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00975",
+                "index_number": "00784",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "1",
                         "day": "THU",
                         "time": "1630-1750",
-                        "venue": "LT25",
-                        "remark": ""
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "1",
+                        "day": "THU",
+                        "time": "1630-1750",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "SEM",
                         "group": "5",
                         "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "S3-SR5",
-                        "remark": "Teaching Wk2-13"
+                        "time": "1130-1320",
+                        "venue": "ITL-SA3",
+                        "remark": "Teaching Wk11"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "5",
+                        "day": "TUE",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "5",
+                        "day": "TUE",
+                        "time": "1130-1320",
+                        "venue": "S3-SR2",
+                        "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
             },
             {
-                "index_number": "00976",
+                "index_number": "00785",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "1",
                         "day": "THU",
                         "time": "1630-1750",
-                        "venue": "LT25",
-                        "remark": ""
+                        "venue": "LT26",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "1",
+                        "day": "THU",
+                        "time": "1630-1750",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     },
                     {
                         "type": "SEM",
                         "group": "6",
                         "day": "TUE",
                         "time": "1530-1720",
-                        "venue": "S3-SR9",
-                        "remark": "Teaching Wk2-13"
+                        "venue": "ABS COMR1",
+                        "remark": "Teaching Wk11"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "6",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "6",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ABS-SR8",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BU5545",
+        "title": "CONSUMER NEUROSCIENCE: HOW BRAIN SCIENCE IS INFORMING BUS~#",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Design And Systems Thinking",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00800",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "MON",
+                        "time": "1430-1720",
+                        "venue": "S3-SR10",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "00801",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "2",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "S4-SR18",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
@@ -147,14 +337,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64050",
+                "index_number": "64012",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
                         "day": "WED",
                         "time": "0930-1220",
-                        "venue": "LHN-TR+08",
+                        "venue": "LHN-TR+13",
                         "remark": ""
                     }
                 ]
@@ -162,29 +352,21 @@
         ]
     },
     {
-        "course_code": "EE5083",
-        "title": "FROM PASSION TO ACTION: SIX KEY STEPS TO A START-UP!*~",
+        "course_code": "DR5004",
+        "title": "DESIGN & SYSTEMS THINKING*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Design And Systems Thinking",
         "exam": null,
         "indexes": [
             {
-                "index_number": "32082",
+                "index_number": "64013",
                 "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "1330-1450",
-                        "venue": "LT26",
-                        "remark": ""
-                    },
                     {
                         "type": "TUT",
-                        "group": "T1",
-                        "day": "FRI",
-                        "time": "1530-1650",
-                        "venue": "LT26",
+                        "group": "G01",
+                        "day": "MON",
+                        "time": "1630-1920",
+                        "venue": "ART-B1-17A",
                         "remark": ""
                     }
                 ]
@@ -192,29 +374,29 @@
         ]
     },
     {
-        "course_code": "ES3202",
-        "title": "NATURE-BASED SOLUTIONS FOR URBAN SYSTEM*~",
+        "course_code": "ES2203",
+        "title": "GLOBAL ENVIRONMENTAL POLITICS & GOVERNANCE*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Design And Systems Thinking",
         "exam": null,
         "indexes": [
             {
-                "index_number": "79018",
+                "index_number": "79210",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
-                        "time": "1430-1520",
-                        "venue": "N1.1-B2-1C",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "N1.1-B2-1E",
                         "remark": ""
                     },
                     {
                         "type": "TUT",
                         "group": "T",
-                        "day": "THU",
-                        "time": "1530-1720",
-                        "venue": "N1.1-B2-1C",
+                        "day": "WED",
+                        "time": "1230-1320",
+                        "venue": "N1.1-B2-1E",
                         "remark": ""
                     }
                 ]
@@ -222,50 +404,34 @@
         ]
     },
     {
-        "course_code": "ES4304",
-        "title": "EYES ON EARTH - SATELLITE REMOTE SENSING~",
+        "course_code": "ES5006",
+        "title": "ENVIRONMENTAL SUSTAINABILITY*~#",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Design And Systems Thinking",
         "exam": null,
         "indexes": [
             {
-                "index_number": "79025",
+                "index_number": "79221",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
-                        "time": "1330-1520",
-                        "venue": "N1.1-B2-1B",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "THU",
-                        "time": "1530-1620",
-                        "venue": "N1.1-B2-1B",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "LT22",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "79501",
+                "index_number": "79704",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
                         "group": "LE",
-                        "day": "THU",
-                        "time": "1330-1520",
-                        "venue": "N1.1-B2-1B",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T",
-                        "day": "THU",
-                        "time": "1530-1620",
-                        "venue": "N1.1-B2-1B",
+                        "day": "FRI",
+                        "time": "1430-1720",
+                        "venue": "LT22",
                         "remark": ""
                     }
                 ]
@@ -275,33 +441,63 @@
     {
         "course_code": "PS5886",
         "title": "MAKING & TINKERING (LITE I)*~#",
-        "academic_units": "2.0 AU",
+        "academic_units": "1.0 AU",
         "school_category": "Minor in Design And Systems Thinking",
         "exam": null,
         "indexes": [
             {
-                "index_number": "70705",
+                "index_number": "70910",
                 "lessons": [
                     {
                         "type": "PRJ",
                         "group": "P1",
                         "day": "TUE",
                         "time": "1430-1720",
-                        "venue": "PAP YR1 LA",
+                        "venue": "PAP Y1 LAB",
                         "remark": "Teaching Wk1-8"
                     }
                 ]
             },
             {
-                "index_number": "70706",
+                "index_number": "70911",
                 "lessons": [
                     {
                         "type": "PRJ",
                         "group": "P2",
                         "day": "TUE",
                         "time": "1830-2120",
-                        "venue": "PAP YR1 LA",
+                        "venue": "PAP Y1 LAB",
                         "remark": "Teaching Wk1-8"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "SU4001",
+        "title": "LEADERS IN URBAN SYSTEMS & POLICY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Design And Systems Thinking",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "28480",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "LT15",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

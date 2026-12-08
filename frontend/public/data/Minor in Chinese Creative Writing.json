@@ -7,81 +7,113 @@
         "exam": null,
         "indexes": [
             {
+                "index_number": "17031",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1330-1620",
+                        "venue": "TR+107",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HF5401",
+        "title": "CREATIVE WRITING: CHINESE POETRY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Chinese Creative Writing",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "17032",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "TR+109",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HF5501",
+        "title": "CREATIVE WRITING: CHINESE PLAYWRITING*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Chinese Creative Writing",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "17033",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "1030-1320",
+                        "venue": "HSS-TR+5",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HF5701",
+        "title": "ADVANCED CREATIVE WRITING: CHINESE PROSE*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Chinese Creative Writing",
+        "exam": null,
+        "indexes": [
+            {
                 "index_number": "17034",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "FRI",
-                        "time": "1430-1720",
-                        "venue": "TR+96",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HF5201",
-        "title": "CREATIVE WRITING: CHINESE PROSE*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Chinese Creative Writing",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "17035",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "SEM1",
-                        "day": "WED",
+                        "day": "THU",
                         "time": "1030-1320",
-                        "venue": "LHS-TR+44",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HF5301",
-        "title": "CREATIVE WRITING: CHINESE FICTION*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Chinese Creative Writing",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "17036",
-                "lessons": [
+                        "venue": "LHS-TR+47",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "FRI",
+                        "day": "THU",
                         "time": "1030-1320",
-                        "venue": "LHS-TR+44",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HF5601",
-        "title": "CREATIVE WRITING: CHINESE CROSSMEDIA WRITING*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Chinese Creative Writing",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "17037",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "SEM1",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "LHS-TR+51",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

@@ -1,327 +1,323 @@
 [
     {
-        "course_code": "BS2002",
-        "title": "MICROBIOLOGY*~",
+        "course_code": "BS2021",
+        "title": "RNA STRUCTURES & RNA BASED DRUG DEVELOPMENT*~",
         "academic_units": "3.0 AU",
-        "school_category": "Biomedical Sciences And Biobusiness Year 4",
-        "exam": {
-            "date": "24 November 2026",
-            "day": "Tuesday",
-            "time": "9.00 am",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "08722",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LKC-LT",
-                        "remark": "Teaching Wk8"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "LT23",
-                        "remark": "Teaching Wk1-7,9-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T8",
-                        "day": "FRI",
-                        "time": "1730-1820",
-                        "venue": "LHN-TR+21",
-                        "remark": "Teaching Wk1-7,9,12"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P2",
-                        "day": "FRI",
-                        "time": "1230-1520",
-                        "venue": "WET LAB",
-                        "remark": "Teaching Wk10,11"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BS2003",
-        "title": "BIOCHEMISTRY II",
-        "academic_units": "3.0 AU",
-        "school_category": "Biomedical Sciences And Biobusiness Year 4",
-        "exam": {
-            "date": "25 November 2026",
-            "day": "Wednesday",
-            "time": "9.00 am",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "08613",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "TUE",
-                        "time": "0830-1020",
-                        "venue": "ONLINE",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "FRI",
-                        "time": "0930-1020",
-                        "venue": "LT19A",
-                        "remark": "Teaching Wk5"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "FRI",
-                        "time": "0930-1020",
-                        "venue": "LHS-TR+47",
-                        "remark": "Teaching Wk1-4,6-13"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "P1",
-                        "day": "THU",
-                        "time": "1230-1620",
-                        "venue": "WET LAB",
-                        "remark": "Teaching Wk8,9"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BS2024",
-        "title": "EVOLUTION IN HEALTH & DISEASE*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Biomedical Sciences And Biobusiness Year 4",
-        "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
-            "time": "9.00 am",
-            "duration": "2 hr 30 min"
-        },
-        "indexes": [
-            {
-                "index_number": "08654",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "WED",
-                        "time": "1230-1420",
-                        "venue": "SBS-TR+6",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "WED",
-                        "time": "1430-1520",
-                        "venue": "SBS-TR+6",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BS3027",
-        "title": "LIGHT & BIOMOLECULE BEHAVIOR IN HEALTH & DISEASE*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Biomedical Sciences And Biobusiness Year 4",
-        "exam": {
-            "date": "25 November 2026",
-            "day": "Wednesday",
-            "time": "1.00 pm",
-            "duration": "2 hr"
-        },
-        "indexes": [
-            {
-                "index_number": "08683",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "WED",
-                        "time": "1430-1620",
-                        "venue": "SBS-CR4",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "WED",
-                        "time": "1630-1720",
-                        "venue": "SBS-CR4",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BS3201",
-        "title": "INTELLECTUAL PROPERTY RIGHTS REL TO BIOBUSINESS & THEIR APPN",
-        "academic_units": "5.0 AU",
         "school_category": "Biomedical Sciences And Biobusiness Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "08684",
+                "index_number": "08641",
                 "lessons": [
                     {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "TUE",
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "FRI",
                         "time": "1430-1720",
                         "venue": "SBS-TR+6",
-                        "remark": ""
+                        "remark": "Teaching Wk1-3,5-9,11-13"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BS3202",
-        "title": "COMMERCIALIZATION OF MOLECULAR & CELL BIOLOGY TECHNIQUES~",
+        "course_code": "BS3013",
+        "title": "DRUG DISCOVERY & DEVELOPMENT BIOTECHNOLOGY*~",
         "academic_units": "3.0 AU",
         "school_category": "Biomedical Sciences And Biobusiness Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "08686",
+                "index_number": "08671",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "LT20",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "08672",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "LT20",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "THU",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS3355",
+        "title": "UAEB WORKSHOP (SERIES I) - HOW TO MAKE A PEPTIDE?~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biomedical Sciences And Biobusiness Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08656",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T1",
-                        "day": "FRI",
-                        "time": "1330-1620",
-                        "venue": "LHN-TR+20",
-                        "remark": ""
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "BS3203",
-        "title": "RESHAPING HEALTHCARE WITH ENGINEERING & DIGITAL REVOLUTION~",
+        "course_code": "BS3356",
+        "title": "UAEB(SERIES I)-ATOMIC SCALE IMAGING OF BIOMOLECULES USING EM~",
         "academic_units": "3.0 AU",
         "school_category": "Biomedical Sciences And Biobusiness Year 4",
         "exam": null,
         "indexes": [
             {
-                "index_number": "08715",
+                "index_number": "08657",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS3357",
+        "title": "UAEB SERIES I: REAL-TIME ANALYSIS ON PROTEIN-LIGAND BINDING~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biomedical Sciences And Biobusiness Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08658",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "",
+                        "time": "",
+                        "venue": "",
+                        "remark": "Not conducted during Teaching Weeks"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "BS4206",
+        "title": "MEDICAL DEVICE RELATED REQUIREMENTS & REGULATIONS~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biomedical Sciences And Biobusiness Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "08700",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "MON",
+                        "time": "0830-1720",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "TUE",
+                        "time": "0830-1720",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "FRI",
+                        "time": "0830-1720",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "THU",
+                        "time": "0830-1720",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Not conducted during Teaching Weeks"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T1",
+                        "day": "WED",
+                        "time": "0830-1720",
+                        "venue": "SBS-B1N-18",
+                        "remark": "Not conducted during Teaching Weeks"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ET5001",
+        "title": "FOUNDATIONS OF INNOVATION & ENTREPRENEURSHIP*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Biomedical Sciences And Biobusiness Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39001",
                 "lessons": [
                     {
                         "type": "SEM",
-                        "group": "SEM1",
-                        "day": "WED",
-                        "time": "1430-1720",
-                        "venue": "LHN-TR+20",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BS4002",
-        "title": "CURRENT TOPICS IN CELL BIOLOGY~",
-        "academic_units": "3.0 AU",
-        "school_category": "Biomedical Sciences And Biobusiness Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "08702",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
-                        "day": "WED",
-                        "time": "0830-0920",
-                        "venue": "SBS-TR+6",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "WED",
-                        "time": "0930-1120",
-                        "venue": "SBS-TR+6",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "BS4010",
-        "title": "SYNTHETIC BIOLOGY~",
-        "academic_units": "3.0 AU",
-        "school_category": "Biomedical Sciences And Biobusiness Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "08703",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE1",
+                        "group": "S1",
                         "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "SBS-CR1",
-                        "remark": ""
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "TUE",
-                        "time": "1230-1320",
-                        "venue": "SBS-CR1",
+                        "time": "0930-1220",
+                        "venue": "LHS-TR+47",
                         "remark": ""
                     }
                 ]
-            }
-        ]
-    },
-    {
-        "course_code": "ES4301",
-        "title": "CONSERVATION BIOLOGY & BIODIVERSITY*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Biomedical Sciences And Biobusiness Year 4",
-        "exam": null,
-        "indexes": [
+            },
             {
-                "index_number": "79023",
+                "index_number": "39002",
                 "lessons": [
                     {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "LT4",
-                        "remark": "Teaching Wk13"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1220",
-                        "venue": "LT16",
-                        "remark": "Teaching Wk1-12"
+                        "type": "SEM",
+                        "group": "S2",
+                        "day": "SAT",
+                        "time": "0830-1820",
+                        "venue": "LHS-TR+56",
+                        "remark": "Teaching Wk2,3,5-7"
                     }
                 ]
             }
@@ -335,7 +331,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39011",
+                "index_number": "39010",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -348,7 +344,7 @@
                 ]
             },
             {
-                "index_number": "39012",
+                "index_number": "39011",
                 "lessons": [
                     {
                         "type": "SEM",
@@ -370,14 +366,27 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "39014",
+                "index_number": "39012",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "S1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "LHS-TR+56",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "39013",
                 "lessons": [
                     {
                         "type": "SEM",
                         "group": "S2",
                         "day": "SAT",
                         "time": "0830-1750",
-                        "venue": "RTP 02-04H",
+                        "venue": "RTP FRM",
                         "remark": "Teaching Wk8-12"
                     }
                 ]
@@ -399,8 +408,16 @@
                         "group": "1",
                         "day": "TUE",
                         "time": "0930-1220",
-                        "venue": "S4-SR3",
-                        "remark": ""
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ABS-SR4",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }

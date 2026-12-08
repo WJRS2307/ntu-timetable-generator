@@ -1,18 +1,18 @@
 [
     {
-        "course_code": "DP2001",
-        "title": "DIGITAL PHOTOGRAPHY*~",
+        "course_code": "DC1102",
+        "title": "PHOTOGRAPHY FOR DESIGNERS~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Photography",
         "exam": null,
         "indexes": [
             {
-                "index_number": "64037",
+                "index_number": "63012",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
-                        "day": "TUE",
+                        "day": "MON",
                         "time": "0930-1220",
                         "venue": "ART-02-26",
                         "remark": ""
@@ -20,11 +20,46 @@
                 ]
             },
             {
-                "index_number": "64038",
+                "index_number": "63013",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G02",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ART-02-26",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63014",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G03",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ART-02-26",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DP2001",
+        "title": "DIGITAL PHOTOGRAPHY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Photography",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "64027",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
                         "day": "TUE",
                         "time": "1630-1920",
                         "venue": "ART-02-26",
@@ -33,11 +68,11 @@
                 ]
             },
             {
-                "index_number": "64039",
+                "index_number": "64028",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "G03",
+                        "group": "G02",
                         "day": "THU",
                         "time": "1330-1620",
                         "venue": "ART-02-26",
@@ -55,7 +90,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64040",
+                "index_number": "64029",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -70,6 +105,28 @@
         ]
     },
     {
+        "course_code": "DP2005",
+        "title": "PHOTOGRAPHY: COLOUR & CONTEXT*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Photography",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "64030",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "ART-02-26",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "DP2006",
         "title": "PRINCIPLES OF LIGHTING*~",
         "academic_units": "3.0 AU",
@@ -77,7 +134,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64041",
+                "index_number": "64031",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -90,7 +147,7 @@
                 ]
             },
             {
-                "index_number": "64042",
+                "index_number": "64032",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -112,7 +169,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64043",
+                "index_number": "64033",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -127,14 +184,80 @@
         ]
     },
     {
-        "course_code": "DP3000",
-        "title": "PHOTOGRAPHIC MEDIA & PRESENTATION*~",
+        "course_code": "DP2011",
+        "title": "PHOTOGRAPHY: LIGHT & LOCATION*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Photography",
         "exam": null,
         "indexes": [
             {
-                "index_number": "64044",
+                "index_number": "63120",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ART-02-24B",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DP3008",
+        "title": "LOCATION EXPERIENCES IN PHOTOGRAPHY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Photography",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63121",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "FRI",
+                        "time": "1630-1920",
+                        "venue": "ART-02-26",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DP3011",
+        "title": "DOCUMENTARY PRACTICES*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Photography",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "64034",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "TUE",
+                        "time": "1630-1920",
+                        "venue": "ART-02-30",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DP4001",
+        "title": "EXTENDED PHOTOGRAPHY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Minor in Photography",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63122",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -142,28 +265,6 @@
                         "day": "THU",
                         "time": "1330-1620",
                         "venue": "ART-02-30",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DP3010",
-        "title": "MOVING IMAGE FOR MEDIA ARTISTS*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Minor in Photography",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "64045",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "ART-02-26",
                         "remark": ""
                     }
                 ]
@@ -178,20 +279,20 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64046",
+                "index_number": "64035",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G01",
                         "day": "TUE",
-                        "time": "1330-1620",
+                        "time": "0930-1220",
                         "venue": "ART-02-30",
                         "remark": ""
                     }
                 ]
             },
             {
-                "index_number": "64047",
+                "index_number": "64036",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -204,36 +305,14 @@
                 ]
             },
             {
-                "index_number": "64048",
+                "index_number": "64037",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "G03",
-                        "day": "FRI",
-                        "time": "1330-1620",
-                        "venue": "ART-02-30",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "HR4003",
-        "title": "FROM COLONIALISM  TO TOURISM: EARLY PHOTOGRAPHY IN ASIA*~",
-        "academic_units": "4.0 AU",
-        "school_category": "Minor in Photography",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "17296",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "SEM1",
                         "day": "WED",
                         "time": "1330-1620",
-                        "venue": "HSS-TR+5",
+                        "venue": "ART-02-30",
                         "remark": ""
                     }
                 ]

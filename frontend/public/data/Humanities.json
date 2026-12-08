@@ -1,7 +1,7 @@
 [
     {
-        "course_code": "HD0103",
-        "title": "DIGITAL HUMANITIES: ART, ART HISTORY & CULTURAL HERITAGE*~",
+        "course_code": "HR1004",
+        "title": "INTRODUCTION TO THE HISTORIES OF ART II*~",
         "academic_units": "3.0 AU",
         "school_category": "Humanities",
         "exam": null,
@@ -12,18 +12,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "THU",
-                        "time": "1030-1320",
-                        "venue": "HSSSEMRM8",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "HSSSEMRM3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR1001",
-        "title": "WAYS OF SEEING: EXPLORING VISUAL CULTURE*~",
+        "course_code": "HR2002",
+        "title": "ISSUES IN ART HISTORY & THEORY*~",
         "academic_units": "3.0 AU",
         "school_category": "Humanities",
         "exam": null,
@@ -34,31 +42,56 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1030-1320",
                         "venue": "HSSSEMRM3",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "17287",
-                "lessons": [
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
                     {
                         "type": "SEM",
-                        "group": "SEM2",
-                        "day": "TUE",
-                        "time": "1430-1720",
-                        "venue": "HSSSEMRM3",
-                        "remark": ""
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR1003",
-        "title": "INTRODUCTION TO THE HISTORIES OF ART I*~",
+        "course_code": "HR2004",
+        "title": "SURVEY OF MODERN ART,1900-1945*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Humanities",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "17287",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "HSSSEMRM6",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HR2006",
+        "title": "MODERN & CONTEMPORARY CHINESE ART*~",
         "academic_units": "3.0 AU",
         "school_category": "Humanities",
         "exam": null,
@@ -69,18 +102,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "WED",
-                        "time": "1330-1620",
-                        "venue": "TR+79",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "1030-1320",
+                        "venue": "LHS-TR+45",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR2001",
-        "title": "INTRODUCTION TO THE HISTORIES OF SOUTHEAST ASIAN ART*~",
+        "course_code": "HR2007",
+        "title": "CONTEMPORARY SOUTHEAST ASIAN ART*~",
         "academic_units": "3.0 AU",
         "school_category": "Humanities",
         "exam": null,
@@ -91,18 +132,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "WED",
-                        "time": "0930-1220",
-                        "venue": "TR+79",
-                        "remark": ""
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "TR+114",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR2003",
-        "title": "THE ART &  ARCHITECTURE OF 'THE LONG CENTURY':1789-1914*~",
+        "course_code": "HR3004",
+        "title": "ART IN THE AGE OF COLONIALISM*~",
         "academic_units": "3.0 AU",
         "school_category": "Humanities",
         "exam": null,
@@ -113,18 +162,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "THU",
+                        "day": "WED",
                         "time": "1030-1320",
-                        "venue": "LHS-TR+26",
-                        "remark": ""
+                        "venue": "HSSSEMRM3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "1030-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR2009",
-        "title": "CONTEMPORARY CURATING*~",
+        "course_code": "HR3006",
+        "title": "20TH CENTURY SOUTHEAST ASIAN ART: BEING MODERN*~",
         "academic_units": "3.0 AU",
         "school_category": "Humanities",
         "exam": null,
@@ -135,18 +192,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "TR+112",
-                        "remark": ""
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "HSSSEMRM4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR2010",
-        "title": "INTRODUCTION TO MUSEUM STUDIES*~",
+        "course_code": "HR3011",
+        "title": "SHALL WE DANCE?: THE ART OF POPULAR DANCE ON SCREEN*~",
         "academic_units": "3.0 AU",
         "school_category": "Humanities",
         "exam": null,
@@ -157,18 +222,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "MON",
-                        "time": "1330-1620",
-                        "venue": "LHS-TR+45",
-                        "remark": ""
+                        "day": "TUE",
+                        "time": "1230-1520",
+                        "venue": "ADM VENUE",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "1230-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR3005",
-        "title": "FANTASY & THE FANTASTIC IN THE ARTS*~",
+        "course_code": "HR3013",
+        "title": "INTERDISCIPLINARY APPROACHES TO ART HISTORY~",
         "academic_units": "3.0 AU",
         "school_category": "Humanities",
         "exam": null,
@@ -179,18 +252,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "TUE",
-                        "time": "1030-1320",
+                        "day": "MON",
+                        "time": "0930-1220",
                         "venue": "LHS-TR+45",
-                        "remark": ""
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "MON",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR3010",
-        "title": "WEIRD ART WRITING*~",
+        "course_code": "HR3014",
+        "title": "WAYS OF SEEING: EXPLORING VISUAL CULTURE II~",
         "academic_units": "3.0 AU",
         "school_category": "Humanities",
         "exam": null,
@@ -202,18 +283,26 @@
                         "type": "SEM",
                         "group": "SEM1",
                         "day": "TUE",
-                        "time": "1030-1320",
-                        "venue": "HSSSEMRM9",
-                        "remark": ""
+                        "time": "0930-1220",
+                        "venue": "HSSSEMRM3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR3012",
-        "title": "DANCING CULTURES: ART, BODY, & PERFORMANCE*~",
-        "academic_units": "3.0 AU",
+        "course_code": "HR4001",
+        "title": "EXHIBITION HISTORIES: MUSEUMS TO BIENNALES*~",
+        "academic_units": "4.0 AU",
         "school_category": "Humanities",
         "exam": null,
         "indexes": [
@@ -223,18 +312,26 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "HSS-TR+2",
-                        "remark": ""
+                        "day": "FRI",
+                        "time": "1330-1620",
+                        "venue": "LHS-TR+45",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "FRI",
+                        "time": "1330-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
         ]
     },
     {
-        "course_code": "HR4003",
-        "title": "FROM COLONIALISM  TO TOURISM: EARLY PHOTOGRAPHY IN ASIA*~",
+        "course_code": "HR4002",
+        "title": "BRITISH ART: 1815 -1929*~",
         "academic_units": "4.0 AU",
         "school_category": "Humanities",
         "exam": null,
@@ -245,9 +342,39 @@
                     {
                         "type": "SEM",
                         "group": "SEM1",
-                        "day": "WED",
-                        "time": "1330-1620",
-                        "venue": "HSS-TR+5",
+                        "day": "THU",
+                        "time": "1330-1720",
+                        "venue": "LHS-TR+51",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "THU",
+                        "time": "1330-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "HV7001",
+        "title": "HUMANITIES FOR SUSTAINABLE FUTURES: THEORY & PRACTICE*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Humanities",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "17021",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "SEM1",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "",
                         "remark": ""
                     }
                 ]
@@ -267,17 +394,17 @@
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "WED",
-                        "time": "1030-1150",
-                        "venue": "TR+152",
+                        "day": "THU",
+                        "time": "1230-1350",
+                        "venue": "LHS-TR+29",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "MON",
-                        "time": "1030-1150",
-                        "venue": "TR+152",
+                        "time": "1230-1350",
+                        "venue": "LHS-TR+29",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -290,7 +417,7 @@
                         "group": "T02",
                         "day": "TUE",
                         "time": "1630-1750",
-                        "venue": "TR+151",
+                        "venue": "LHS-TR+28",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -298,7 +425,7 @@
                         "group": "T02",
                         "day": "TUE",
                         "time": "1830-1950",
-                        "venue": "TR+151",
+                        "venue": "LHS-TR+28",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -311,7 +438,7 @@
                         "group": "T03",
                         "day": "WED",
                         "time": "1630-1750",
-                        "venue": "TR+151",
+                        "venue": "LHS-TR+28",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -319,7 +446,7 @@
                         "group": "T03",
                         "day": "WED",
                         "time": "1830-1950",
-                        "venue": "TR+151",
+                        "venue": "LHS-TR+28",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -331,8 +458,8 @@
                         "type": "TUT",
                         "group": "T012",
                         "day": "MON",
-                        "time": "1030-1150",
-                        "venue": "TR+152",
+                        "time": "1230-1350",
+                        "venue": "LHS-TR+29",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -340,7 +467,7 @@
                         "group": "T012",
                         "day": "TUE",
                         "time": "1830-1950",
-                        "venue": "TR+151",
+                        "venue": "LHS-TR+28",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -352,8 +479,8 @@
                         "type": "TUT",
                         "group": "T013",
                         "day": "MON",
-                        "time": "1030-1150",
-                        "venue": "TR+152",
+                        "time": "1230-1350",
+                        "venue": "LHS-TR+29",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -361,7 +488,7 @@
                         "group": "T013",
                         "day": "WED",
                         "time": "1830-1950",
-                        "venue": "TR+151",
+                        "venue": "LHS-TR+28",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -372,9 +499,9 @@
                     {
                         "type": "TUT",
                         "group": "T021",
-                        "day": "WED",
-                        "time": "1030-1150",
-                        "venue": "TR+152",
+                        "day": "THU",
+                        "time": "1230-1350",
+                        "venue": "LHS-TR+29",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -382,7 +509,7 @@
                         "group": "T021",
                         "day": "TUE",
                         "time": "1630-1750",
-                        "venue": "TR+151",
+                        "venue": "LHS-TR+28",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -395,7 +522,7 @@
                         "group": "T023",
                         "day": "TUE",
                         "time": "1630-1750",
-                        "venue": "TR+151",
+                        "venue": "LHS-TR+28",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -403,7 +530,28 @@
                         "group": "T023",
                         "day": "WED",
                         "time": "1830-1950",
-                        "venue": "TR+151",
+                        "venue": "LHS-TR+28",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18008",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T031",
+                        "day": "THU",
+                        "time": "1230-1350",
+                        "venue": "LHS-TR+29",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T031",
+                        "day": "WED",
+                        "time": "1630-1750",
+                        "venue": "LHS-TR+28",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -418,35 +566,35 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18008",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T02",
-                        "day": "TUE",
-                        "time": "1630-1750",
-                        "venue": "TR+153",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T02",
-                        "day": "TUE",
-                        "time": "1830-1950",
-                        "venue": "TR+153",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
                 "index_number": "18009",
                 "lessons": [
                     {
                         "type": "TUT",
+                        "group": "T02",
+                        "day": "TUE",
+                        "time": "1630-1750",
+                        "venue": "LHS-TR+29",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T02",
+                        "day": "TUE",
+                        "time": "1830-1950",
+                        "venue": "LHS-TR+29",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18010",
+                "lessons": [
+                    {
+                        "type": "TUT",
                         "group": "T03",
                         "day": "WED",
                         "time": "1630-1750",
-                        "venue": "TR+152",
+                        "venue": "LHS-TR+41",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -454,20 +602,20 @@
                         "group": "T03",
                         "day": "WED",
                         "time": "1830-1950",
-                        "venue": "TR+152",
+                        "venue": "LHS-TR+41",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18207",
+                "index_number": "18011",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T023",
                         "day": "TUE",
                         "time": "1630-1750",
-                        "venue": "TR+153",
+                        "venue": "LHS-TR+29",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -475,7 +623,112 @@
                         "group": "T023",
                         "day": "WED",
                         "time": "1830-1950",
-                        "venue": "TR+152",
+                        "venue": "LHS-TR+41",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18233",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T01",
+                        "day": "THU",
+                        "time": "1230-1350",
+                        "venue": "LHS-TR+34",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T01",
+                        "day": "MON",
+                        "time": "1230-1350",
+                        "venue": "LHS-TR+34",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18234",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T012",
+                        "day": "MON",
+                        "time": "1230-1350",
+                        "venue": "LHS-TR+34",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T012",
+                        "day": "TUE",
+                        "time": "1830-1950",
+                        "venue": "LHS-TR+29",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18235",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T013",
+                        "day": "MON",
+                        "time": "1230-1350",
+                        "venue": "LHS-TR+34",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T013",
+                        "day": "WED",
+                        "time": "1830-1950",
+                        "venue": "LHS-TR+41",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18237",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T021",
+                        "day": "THU",
+                        "time": "1230-1350",
+                        "venue": "LHS-TR+34",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T021",
+                        "day": "TUE",
+                        "time": "1630-1750",
+                        "venue": "LHS-TR+29",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18238",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T031",
+                        "day": "THU",
+                        "time": "1230-1350",
+                        "venue": "LHS-TR+34",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T031",
+                        "day": "WED",
+                        "time": "1630-1750",
+                        "venue": "LHS-TR+41",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -490,14 +743,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18010",
+                "index_number": "18012",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "WED",
                         "time": "1630-1820",
-                        "venue": "TR+154",
+                        "venue": "LHS-TR+29",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -505,7 +758,7 @@
                         "group": "T01",
                         "day": "MON",
                         "time": "1630-1820",
-                        "venue": "TR+154",
+                        "venue": "LHS-TR+29",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -520,14 +773,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18011",
+                "index_number": "18013",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "THU",
                         "time": "1630-1820",
-                        "venue": "TR+160",
+                        "venue": "LHS-TR+28",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -535,37 +788,7 @@
                         "group": "T01",
                         "day": "WED",
                         "time": "1830-2020",
-                        "venue": "TR+160",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "LA5101",
-        "title": "ADVANCED ARABIC LANGUAGE*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Humanities",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "18012",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T01",
-                        "day": "THU",
-                        "time": "1630-1820",
-                        "venue": "LHS-TR+28",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T01",
-                        "day": "TUE",
-                        "time": "1630-1820",
-                        "venue": "LHS-TR+28",
+                        "venue": "LHS-TR+29",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -580,42 +803,21 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18013",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T01",
-                        "day": "WED",
-                        "time": "1430-1550",
-                        "venue": "TR+160",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T01",
-                        "day": "MON",
-                        "time": "1430-1550",
-                        "venue": "TR+160",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
                 "index_number": "18014",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "T02",
+                        "group": "T01",
                         "day": "WED",
-                        "time": "1630-1750",
+                        "time": "1430-1550",
                         "venue": "TR+160",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "T02",
+                        "group": "T01",
                         "day": "MON",
-                        "time": "1630-1750",
+                        "time": "1430-1550",
                         "venue": "TR+160",
                         "remark": "Teaching Wk2-13"
                     }
@@ -626,18 +828,312 @@
                 "lessons": [
                     {
                         "type": "TUT",
+                        "group": "T02",
+                        "day": "WED",
+                        "time": "1630-1750",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T02",
+                        "day": "MON",
+                        "time": "1630-1750",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18016",
+                "lessons": [
+                    {
+                        "type": "TUT",
                         "group": "T03",
                         "day": "THU",
-                        "time": "1630-1750",
-                        "venue": "TR+165",
+                        "time": "1430-1550",
+                        "venue": "TR+160",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T03",
                         "day": "TUE",
+                        "time": "1430-1550",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18017",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T04",
+                        "day": "THU",
+                        "time": "1830-1950",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T04",
+                        "day": "TUE",
+                        "time": "1830-1950",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18018",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T012",
+                        "day": "MON",
+                        "time": "1430-1550",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T012",
+                        "day": "WED",
                         "time": "1630-1750",
-                        "venue": "TR+165",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18019",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T013",
+                        "day": "THU",
+                        "time": "1430-1550",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T013",
+                        "day": "MON",
+                        "time": "1430-1550",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18020",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T014",
+                        "day": "MON",
+                        "time": "1430-1550",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T014",
+                        "day": "THU",
+                        "time": "1830-1950",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18021",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T021",
+                        "day": "WED",
+                        "time": "1430-1550",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T021",
+                        "day": "MON",
+                        "time": "1630-1750",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18022",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T023",
+                        "day": "THU",
+                        "time": "1430-1550",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T023",
+                        "day": "MON",
+                        "time": "1630-1750",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18023",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T024",
+                        "day": "MON",
+                        "time": "1630-1750",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T024",
+                        "day": "THU",
+                        "time": "1830-1950",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18024",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T031",
+                        "day": "WED",
+                        "time": "1430-1550",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T031",
+                        "day": "TUE",
+                        "time": "1430-1550",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18025",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T032",
+                        "day": "TUE",
+                        "time": "1430-1550",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T032",
+                        "day": "WED",
+                        "time": "1630-1750",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18026",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T034",
+                        "day": "TUE",
+                        "time": "1430-1550",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T034",
+                        "day": "THU",
+                        "time": "1830-1950",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18027",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T041",
+                        "day": "THU",
+                        "time": "1430-1550",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T041",
+                        "day": "TUE",
+                        "time": "1830-1950",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18028",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T042",
+                        "day": "WED",
+                        "time": "1630-1750",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T042",
+                        "day": "TUE",
+                        "time": "1830-1950",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18029",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T043",
+                        "day": "THU",
+                        "time": "1430-1550",
+                        "venue": "TR+160",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T043",
+                        "day": "TUE",
+                        "time": "1830-1950",
+                        "venue": "TR+160",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -652,22 +1148,22 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18016",
+                "index_number": "18030",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "THU",
-                        "time": "1430-1550",
-                        "venue": "TR+165",
+                        "time": "1630-1750",
+                        "venue": "TR+160",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "TUE",
-                        "time": "1430-1550",
-                        "venue": "TR+165",
+                        "time": "1630-1750",
+                        "venue": "TR+160",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -682,7 +1178,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18017",
+                "index_number": "18031",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -695,7 +1191,7 @@
                 ]
             },
             {
-                "index_number": "18018",
+                "index_number": "18032",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -708,20 +1204,33 @@
                 ]
             },
             {
-                "index_number": "18019",
+                "index_number": "18033",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T03",
                         "day": "TUE",
                         "time": "1030-1320",
+                        "venue": "TR+79",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18034",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T04",
+                        "day": "TUE",
+                        "time": "1230-1520",
                         "venue": "CSKL17",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18020",
+                "index_number": "18035",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -734,7 +1243,7 @@
                 ]
             },
             {
-                "index_number": "18021",
+                "index_number": "18036",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -747,7 +1256,7 @@
                 ]
             },
             {
-                "index_number": "18022",
+                "index_number": "18037",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -760,7 +1269,7 @@
                 ]
             },
             {
-                "index_number": "18023",
+                "index_number": "18038",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -773,7 +1282,7 @@
                 ]
             },
             {
-                "index_number": "18024",
+                "index_number": "18039",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -795,7 +1304,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18025",
+                "index_number": "18040",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -808,7 +1317,7 @@
                 ]
             },
             {
-                "index_number": "18026",
+                "index_number": "18041",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -830,7 +1339,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18027",
+                "index_number": "18042",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -860,14 +1369,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18028",
+                "index_number": "18043",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "TUE",
                         "time": "1630-2020",
-                        "venue": "HSS-TR+5",
+                        "venue": "LHS-TR+26",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -882,14 +1391,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18209",
+                "index_number": "18044",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "WED",
                         "time": "1630-2020",
-                        "venue": "LHS-TR+46",
+                        "venue": "HSS-TR+5",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -904,43 +1413,56 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18029",
+                "index_number": "18045",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "WED",
-                        "time": "1730-1920",
-                        "venue": "TR+108",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T01",
                         "day": "MON",
-                        "time": "1730-1920",
-                        "venue": "TR+108",
+                        "time": "1630-2020",
+                        "venue": "TR+152",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18030",
+                "index_number": "18046",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T02",
                         "day": "THU",
-                        "time": "1730-1920",
-                        "venue": "TR+108",
+                        "time": "1030-1220",
+                        "venue": "TR+166",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T02",
                         "day": "TUE",
-                        "time": "1730-1920",
-                        "venue": "TR+108",
+                        "time": "1030-1220",
+                        "venue": "TR+166",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18047",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T03",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "TR+166",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T03",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "TR+166",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -955,7 +1477,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18031",
+                "index_number": "18048",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -976,7 +1498,7 @@
                 ]
             },
             {
-                "index_number": "18032",
+                "index_number": "18049",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -997,7 +1519,7 @@
                 ]
             },
             {
-                "index_number": "18033",
+                "index_number": "18050",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1018,7 +1540,7 @@
                 ]
             },
             {
-                "index_number": "18034",
+                "index_number": "18051",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1039,7 +1561,7 @@
                 ]
             },
             {
-                "index_number": "18035",
+                "index_number": "18052",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1060,7 +1582,7 @@
                 ]
             },
             {
-                "index_number": "18036",
+                "index_number": "18053",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1081,7 +1603,7 @@
                 ]
             },
             {
-                "index_number": "18037",
+                "index_number": "18054",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1102,7 +1624,7 @@
                 ]
             },
             {
-                "index_number": "18038",
+                "index_number": "18055",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1123,11 +1645,32 @@
                 ]
             },
             {
-                "index_number": "18039",
+                "index_number": "18056",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T09",
+                        "day": "THU",
+                        "time": "1630-1750",
+                        "venue": "CSKL11",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T09",
+                        "day": "TUE",
+                        "time": "1630-1750",
+                        "venue": "CSKL11",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18057",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T10",
                         "day": "THU",
                         "time": "1830-1950",
                         "venue": "TR+78",
@@ -1135,7 +1678,7 @@
                     },
                     {
                         "type": "TUT",
-                        "group": "T09",
+                        "group": "T10",
                         "day": "TUE",
                         "time": "1830-1950",
                         "venue": "TR+78",
@@ -1153,7 +1696,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18040",
+                "index_number": "18058",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1174,7 +1717,7 @@
                 ]
             },
             {
-                "index_number": "18041",
+                "index_number": "18059",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1195,7 +1738,28 @@
                 ]
             },
             {
-                "index_number": "18042",
+                "index_number": "18060",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T03",
+                        "day": "WED",
+                        "time": "1830-1950",
+                        "venue": "TR+80",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T03",
+                        "day": "MON",
+                        "time": "1830-1950",
+                        "venue": "TR+80",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18061",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1216,7 +1780,28 @@
                 ]
             },
             {
-                "index_number": "18043",
+                "index_number": "18062",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T013",
+                        "day": "TUE",
+                        "time": "1630-1750",
+                        "venue": "TR+80",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T013",
+                        "day": "WED",
+                        "time": "1830-1950",
+                        "venue": "TR+80",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18063",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1231,6 +1816,69 @@
                         "group": "T021",
                         "day": "TUE",
                         "time": "1630-1750",
+                        "venue": "TR+80",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18064",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T023",
+                        "day": "TUE",
+                        "time": "1630-1750",
+                        "venue": "TR+80",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T023",
+                        "day": "WED",
+                        "time": "1830-1950",
+                        "venue": "TR+80",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18065",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T031",
+                        "day": "WED",
+                        "time": "1630-1750",
+                        "venue": "TR+80",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T031",
+                        "day": "MON",
+                        "time": "1830-1950",
+                        "venue": "TR+80",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18066",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T032",
+                        "day": "THU",
+                        "time": "1630-1750",
+                        "venue": "TR+80",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T032",
+                        "day": "MON",
+                        "time": "1830-1950",
                         "venue": "TR+80",
                         "remark": "Teaching Wk2-13"
                     }
@@ -1246,32 +1894,11 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18044",
+                "index_number": "18067",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "WED",
-                        "time": "1630-1820",
-                        "venue": "CSKL11",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T01",
-                        "day": "MON",
-                        "time": "1630-1820",
-                        "venue": "CSKL11",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18045",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T02",
                         "day": "WED",
                         "time": "1830-2020",
                         "venue": "CSKL11",
@@ -1279,7 +1906,7 @@
                     },
                     {
                         "type": "TUT",
-                        "group": "T02",
+                        "group": "T01",
                         "day": "MON",
                         "time": "1830-2020",
                         "venue": "CSKL11",
@@ -1288,11 +1915,11 @@
                 ]
             },
             {
-                "index_number": "18046",
+                "index_number": "18068",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "T03",
+                        "group": "T02",
                         "day": "THU",
                         "time": "1830-2020",
                         "venue": "CSKL11",
@@ -1300,7 +1927,7 @@
                     },
                     {
                         "type": "TUT",
-                        "group": "T03",
+                        "group": "T02",
                         "day": "TUE",
                         "time": "1830-2020",
                         "venue": "CSKL11",
@@ -1309,74 +1936,11 @@
                 ]
             },
             {
-                "index_number": "18047",
+                "index_number": "18069",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T012",
-                        "day": "MON",
-                        "time": "1630-1820",
-                        "venue": "CSKL11",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T012",
-                        "day": "WED",
-                        "time": "1830-2020",
-                        "venue": "CSKL11",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18048",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T013",
-                        "day": "MON",
-                        "time": "1630-1820",
-                        "venue": "CSKL11",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T013",
-                        "day": "THU",
-                        "time": "1830-2020",
-                        "venue": "CSKL11",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18049",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T021",
-                        "day": "WED",
-                        "time": "1630-1820",
-                        "venue": "CSKL11",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T021",
-                        "day": "MON",
-                        "time": "1830-2020",
-                        "venue": "CSKL11",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18050",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T023",
                         "day": "THU",
                         "time": "1830-2020",
                         "venue": "CSKL11",
@@ -1384,7 +1948,7 @@
                     },
                     {
                         "type": "TUT",
-                        "group": "T023",
+                        "group": "T012",
                         "day": "MON",
                         "time": "1830-2020",
                         "venue": "CSKL11",
@@ -1393,32 +1957,11 @@
                 ]
             },
             {
-                "index_number": "18051",
+                "index_number": "18070",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "T031",
-                        "day": "WED",
-                        "time": "1630-1820",
-                        "venue": "CSKL11",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T031",
-                        "day": "TUE",
-                        "time": "1830-2020",
-                        "venue": "CSKL11",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18052",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T032",
+                        "group": "T021",
                         "day": "WED",
                         "time": "1830-2020",
                         "venue": "CSKL11",
@@ -1426,7 +1969,7 @@
                     },
                     {
                         "type": "TUT",
-                        "group": "T032",
+                        "group": "T021",
                         "day": "TUE",
                         "time": "1830-2020",
                         "venue": "CSKL11",
@@ -1444,14 +1987,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18053",
+                "index_number": "18071",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "WED",
                         "time": "1830-2020",
-                        "venue": "TR+80",
+                        "venue": "TR+77",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -1459,7 +2002,7 @@
                         "group": "T01",
                         "day": "MON",
                         "time": "1830-2020",
-                        "venue": "TR+80",
+                        "venue": "TR+77",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -1474,14 +2017,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18054",
+                "index_number": "18072",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "WED",
                         "time": "1830-2020",
-                        "venue": "HSS-TR+5",
+                        "venue": "HSS-TR+2",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -1489,7 +2032,7 @@
                         "group": "T01",
                         "day": "MON",
                         "time": "1830-2020",
-                        "venue": "HSS-TR+5",
+                        "venue": "HSS-TR+2",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -1504,7 +2047,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18055",
+                "index_number": "18073",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1534,7 +2077,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18056",
+                "index_number": "18074",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1564,7 +2107,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18057",
+                "index_number": "18075",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1594,12 +2137,12 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18058",
+                "index_number": "18076",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "THU",
+                        "day": "WED",
                         "time": "1630-1750",
                         "venue": "TR+77",
                         "remark": "Teaching Wk2-13"
@@ -1607,10 +2150,32 @@
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "THU",
-                        "time": "1830-1950",
+                        "day": "MON",
+                        "time": "1630-1750",
                         "venue": "TR+77",
                         "remark": "Teaching Wk2-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "LF5902",
+        "title": "\"FRENCH TOUCH\" - FRENCH CULTURE & ARTS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Humanities",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "18077",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "S01",
+                        "day": "THU",
+                        "time": "1630-1920",
+                        "venue": "LHS-TR+56",
+                        "remark": ""
                     }
                 ]
             }
@@ -1624,118 +2189,190 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18059",
+                "index_number": "18078",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "MON",
-                        "time": "1030-1350",
+                        "time": "1030-1150",
+                        "venue": "CSKL10A",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T01",
+                        "day": "MON",
+                        "time": "1230-1350",
                         "venue": "CSKL10A",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18060",
+                "index_number": "18079",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T02",
                         "day": "MON",
-                        "time": "1630-1950",
-                        "venue": "CSKL10A",
+                        "time": "1230-1350",
+                        "venue": "TR+107",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T02",
+                        "day": "MON",
+                        "time": "1430-1550",
+                        "venue": "TR+107",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18061",
+                "index_number": "18080",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T03",
-                        "day": "TUE",
-                        "time": "1030-1350",
+                        "day": "MON",
+                        "time": "1630-1750",
+                        "venue": "CSKL10A",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T03",
+                        "day": "MON",
+                        "time": "1830-1950",
                         "venue": "CSKL10A",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18062",
+                "index_number": "18081",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T04",
                         "day": "TUE",
-                        "time": "1630-1950",
+                        "time": "1030-1150",
+                        "venue": "CSKL10A",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T04",
+                        "day": "TUE",
+                        "time": "1230-1350",
                         "venue": "CSKL10A",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18063",
+                "index_number": "18082",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T05",
-                        "day": "WED",
-                        "time": "1030-1350",
-                        "venue": "TR+107",
+                        "day": "TUE",
+                        "time": "1630-1750",
+                        "venue": "TR121",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T05",
+                        "day": "TUE",
+                        "time": "1830-1950",
+                        "venue": "TR121",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18064",
+                "index_number": "18083",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T06",
                         "day": "WED",
-                        "time": "1630-1950",
-                        "venue": "TR+107",
+                        "time": "1030-1150",
+                        "venue": "CSKL10A",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T06",
+                        "day": "WED",
+                        "time": "1230-1350",
+                        "venue": "CSKL10A",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18065",
+                "index_number": "18084",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T07",
-                        "day": "THU",
-                        "time": "1030-1350",
-                        "venue": "TR+108",
+                        "day": "WED",
+                        "time": "1630-1750",
+                        "venue": "TR121",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T07",
+                        "day": "WED",
+                        "time": "1830-1950",
+                        "venue": "TR121",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18066",
+                "index_number": "18085",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T08",
                         "day": "THU",
-                        "time": "1230-1550",
+                        "time": "1230-1350",
+                        "venue": "CSKL10A",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T08",
+                        "day": "THU",
+                        "time": "1430-1550",
                         "venue": "CSKL10A",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18067",
+                "index_number": "18086",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T09",
                         "day": "THU",
-                        "time": "1630-1950",
-                        "venue": "CSKL10A",
+                        "time": "1630-1750",
+                        "venue": "TR121",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T09",
+                        "day": "THU",
+                        "time": "1830-1950",
+                        "venue": "TR121",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -1750,40 +2387,64 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18068",
+                "index_number": "18087",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "MON",
-                        "time": "1630-1950",
-                        "venue": "TR+77",
+                        "time": "1630-1750",
+                        "venue": "TR+107",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T01",
+                        "day": "MON",
+                        "time": "1830-1950",
+                        "venue": "TR+107",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18069",
+                "index_number": "18088",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T02",
                         "day": "TUE",
-                        "time": "1630-1950",
-                        "venue": "TR+77",
+                        "time": "1630-1750",
+                        "venue": "TR+107",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T02",
+                        "day": "TUE",
+                        "time": "1830-1950",
+                        "venue": "TR+107",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18070",
+                "index_number": "18089",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T03",
                         "day": "WED",
-                        "time": "1230-1550",
-                        "venue": "CSKL10A",
+                        "time": "1630-1750",
+                        "venue": "TR+107",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T03",
+                        "day": "WED",
+                        "time": "1830-1950",
+                        "venue": "TR+107",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -1798,13 +2459,21 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18071",
+                "index_number": "18090",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "WED",
-                        "time": "1630-2020",
+                        "day": "TUE",
+                        "time": "1630-1820",
+                        "venue": "CSKL10A",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T01",
+                        "day": "TUE",
+                        "time": "1830-2020",
                         "venue": "CSKL10A",
                         "remark": "Teaching Wk2-13"
                     }
@@ -1820,14 +2489,22 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18072",
+                "index_number": "18091",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "THU",
-                        "time": "1630-2020",
-                        "venue": "TR121",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "CSKL10A",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T01",
+                        "day": "WED",
+                        "time": "1830-2020",
+                        "venue": "CSKL10A",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -1842,14 +2519,52 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18073",
+                "index_number": "18092",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "THU",
-                        "time": "1630-2020",
-                        "venue": "SEE LG5004",
+                        "time": "1630-1820",
+                        "venue": "CSKL10A",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T01",
+                        "day": "THU",
+                        "time": "1830-2020",
+                        "venue": "CSKL10A",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "LG5006",
+        "title": "GERMAN LANGUAGE LEVEL 6*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Humanities",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "18093",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T01",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "SEE LG5005",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T01",
+                        "day": "THU",
+                        "time": "1830-2020",
+                        "venue": "SEE LG5005",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -1864,7 +2579,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18074",
+                "index_number": "18094",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1894,7 +2609,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18075",
+                "index_number": "18095",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1924,7 +2639,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18076",
+                "index_number": "18096",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1945,7 +2660,7 @@
                 ]
             },
             {
-                "index_number": "18077",
+                "index_number": "18097",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -1966,21 +2681,63 @@
                 ]
             },
             {
-                "index_number": "18078",
+                "index_number": "18098",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T03",
-                        "day": "THU",
-                        "time": "1430-1550",
+                        "day": "WED",
+                        "time": "1030-1150",
                         "venue": "TR+152",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T03",
+                        "day": "WED",
+                        "time": "1230-1350",
+                        "venue": "TR+152",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18100",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T013",
                         "day": "TUE",
-                        "time": "1430-1550",
+                        "time": "1030-1150",
+                        "venue": "TR+152",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T013",
+                        "day": "WED",
+                        "time": "1230-1350",
+                        "venue": "TR+152",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18101",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T031",
+                        "day": "THU",
+                        "time": "1030-1150",
+                        "venue": "TR+152",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T031",
+                        "day": "WED",
+                        "time": "1030-1150",
                         "venue": "TR+152",
                         "remark": "Teaching Wk2-13"
                     }
@@ -1996,13 +2753,13 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18079",
+                "index_number": "18099",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "THU",
-                        "time": "1630-1750",
+                        "time": "1430-1550",
                         "venue": "TR+152",
                         "remark": "Teaching Wk2-13"
                     },
@@ -2010,7 +2767,7 @@
                         "type": "TUT",
                         "group": "T01",
                         "day": "TUE",
-                        "time": "1630-1750",
+                        "time": "1430-1550",
                         "venue": "TR+152",
                         "remark": "Teaching Wk2-13"
                     }
@@ -2026,14 +2783,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18080",
+                "index_number": "18102",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "THU",
                         "time": "1030-1150",
-                        "venue": "LHS-TR+25",
+                        "venue": "TR+151",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -2041,19 +2798,19 @@
                         "group": "T01",
                         "day": "MON",
                         "time": "1030-1150",
-                        "venue": "LHS-TR+25",
+                        "venue": "TR+151",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18081",
+                "index_number": "18103",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T02",
                         "day": "THU",
-                        "time": "1230-1350",
+                        "time": "1030-1150",
                         "venue": "LHS-TR+25",
                         "remark": "Teaching Wk2-13"
                     },
@@ -2061,6 +2818,27 @@
                         "type": "TUT",
                         "group": "T02",
                         "day": "MON",
+                        "time": "1030-1150",
+                        "venue": "LHS-TR+25",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18104",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T03",
+                        "day": "THU",
+                        "time": "1230-1350",
+                        "venue": "LHS-TR+25",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T03",
+                        "day": "MON",
                         "time": "1230-1350",
                         "venue": "LHS-TR+25",
                         "remark": "Teaching Wk2-13"
@@ -2068,190 +2846,106 @@
                 ]
             },
             {
-                "index_number": "18082",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T03",
-                        "day": "THU",
-                        "time": "1030-1150",
-                        "venue": "TR+151",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T03",
-                        "day": "MON",
-                        "time": "1030-1150",
-                        "venue": "TR+151",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18083",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T04",
-                        "day": "MON",
-                        "time": "1230-1350",
-                        "venue": "TR+151",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T04",
-                        "day": "THU",
-                        "time": "1230-1350",
-                        "venue": "TR+151",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18084",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T05",
-                        "day": "TUE",
-                        "time": "1230-1350",
-                        "venue": "LHS-TR+42",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T05",
-                        "day": "THU",
-                        "time": "1230-1350",
-                        "venue": "LHS-TR+46",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18085",
+                "index_number": "18107",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T06",
                         "day": "THU",
-                        "time": "1430-1550",
-                        "venue": "LHS-TR+46",
+                        "time": "1030-1150",
+                        "venue": "LHS-TR+45",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T06",
                         "day": "TUE",
-                        "time": "1430-1550",
+                        "time": "1030-1150",
+                        "venue": "LHS-TR+45",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18108",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T07",
+                        "day": "THU",
+                        "time": "1230-1350",
+                        "venue": "LHS-TR+45",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T07",
+                        "day": "TUE",
+                        "time": "1230-1350",
+                        "venue": "LHS-TR+45",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18109",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T08",
+                        "day": "THU",
+                        "time": "1030-1150",
+                        "venue": "LHS-TR+46",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T08",
+                        "day": "TUE",
+                        "time": "1030-1150",
+                        "venue": "LHS-TR+46",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18110",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T09",
+                        "day": "THU",
+                        "time": "1230-1350",
+                        "venue": "LHS-TR+42",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T09",
+                        "day": "TUE",
+                        "time": "1230-1350",
                         "venue": "LHS-TR+42",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18086",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T07",
-                        "day": "THU",
-                        "time": "1030-1150",
-                        "venue": "LHS-TR+34",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T07",
-                        "day": "TUE",
-                        "time": "1030-1150",
-                        "venue": "LHS-TR+26",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18087",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T08",
-                        "day": "THU",
-                        "time": "1230-1350",
-                        "venue": "LHS-TR+34",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T08",
-                        "day": "TUE",
-                        "time": "1230-1350",
-                        "venue": "LHS-TR+26",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18088",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T09",
-                        "day": "THU",
-                        "time": "1430-1550",
-                        "venue": "LHS-TR+34",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T09",
-                        "day": "TUE",
-                        "time": "1430-1550",
-                        "venue": "LHS-TR+26",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18089",
+                "index_number": "18111",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T10",
                         "day": "THU",
-                        "time": "1030-1150",
-                        "venue": "LHS-TR+25",
+                        "time": "1430-1550",
+                        "venue": "LHS-TR+42",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T10",
                         "day": "TUE",
-                        "time": "1030-1150",
-                        "venue": "LHS-TR+25",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18090",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T11",
-                        "day": "THU",
-                        "time": "1230-1350",
-                        "venue": "LHS-TR+25",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T11",
-                        "day": "TUE",
-                        "time": "1230-1350",
-                        "venue": "LHS-TR+25",
+                        "time": "1430-1550",
+                        "venue": "LHS-TR+42",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -2266,12 +2960,12 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18091",
+                "index_number": "18112",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "WED",
+                        "day": "THU",
                         "time": "1130-1250",
                         "venue": "CSKL12",
                         "remark": "Teaching Wk2-13"
@@ -2287,12 +2981,12 @@
                 ]
             },
             {
-                "index_number": "18092",
+                "index_number": "18113",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T02",
-                        "day": "MON",
+                        "day": "THU",
                         "time": "1330-1450",
                         "venue": "CSKL12",
                         "remark": "Teaching Wk2-13"
@@ -2300,7 +2994,7 @@
                     {
                         "type": "TUT",
                         "group": "T02",
-                        "day": "WED",
+                        "day": "MON",
                         "time": "1330-1450",
                         "venue": "CSKL12",
                         "remark": "Teaching Wk2-13"
@@ -2308,12 +3002,12 @@
                 ]
             },
             {
-                "index_number": "18093",
+                "index_number": "18114",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T03",
-                        "day": "MON",
+                        "day": "THU",
                         "time": "1530-1650",
                         "venue": "CSKL12",
                         "remark": "Teaching Wk2-13"
@@ -2321,7 +3015,7 @@
                     {
                         "type": "TUT",
                         "group": "T03",
-                        "day": "WED",
+                        "day": "MON",
                         "time": "1530-1650",
                         "venue": "CSKL12",
                         "remark": "Teaching Wk2-13"
@@ -2329,8 +3023,16 @@
                 ]
             },
             {
-                "index_number": "18094",
+                "index_number": "18115",
                 "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T04",
+                        "day": "FRI",
+                        "time": "1130-1250",
+                        "venue": "CSKL12",
+                        "remark": "Teaching Wk2-13"
+                    },
                     {
                         "type": "TUT",
                         "group": "T04",
@@ -2338,24 +3040,16 @@
                         "time": "1130-1250",
                         "venue": "CSKL12",
                         "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T04",
-                        "day": "THU",
-                        "time": "1130-1250",
-                        "venue": "CSKL12",
-                        "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18095",
+                "index_number": "18116",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T05",
-                        "day": "THU",
+                        "day": "FRI",
                         "time": "1430-1550",
                         "venue": "CSKL12",
                         "remark": "Teaching Wk2-13"
@@ -2371,12 +3065,12 @@
                 ]
             },
             {
-                "index_number": "18096",
+                "index_number": "18117",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T06",
-                        "day": "THU",
+                        "day": "FRI",
                         "time": "1730-1850",
                         "venue": "CSKL12",
                         "remark": "Teaching Wk2-13"
@@ -2401,34 +3095,34 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18097",
+                "index_number": "18118",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "WED",
-                        "time": "1030-1220",
-                        "venue": "LHS-TR+26",
+                        "day": "THU",
+                        "time": "1230-1420",
+                        "venue": "TR+151",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "MON",
-                        "time": "1030-1220",
-                        "venue": "LHS-TR+26",
+                        "time": "1230-1420",
+                        "venue": "TR+151",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18098",
+                "index_number": "18119",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T02",
-                        "day": "WED",
-                        "time": "1430-1620",
+                        "day": "THU",
+                        "time": "1530-1720",
                         "venue": "LHS-TR+26",
                         "remark": "Teaching Wk2-13"
                     },
@@ -2436,42 +3130,42 @@
                         "type": "TUT",
                         "group": "T02",
                         "day": "MON",
-                        "time": "1430-1620",
+                        "time": "1530-1720",
                         "venue": "LHS-TR+26",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18099",
+                "index_number": "18120",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T03",
-                        "day": "THU",
-                        "time": "1430-1620",
-                        "venue": "LHS-TR+25",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "LHS-TR+26",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T03",
                         "day": "TUE",
-                        "time": "1430-1620",
-                        "venue": "LHS-TR+25",
+                        "time": "1030-1220",
+                        "venue": "LHS-TR+26",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18100",
+                "index_number": "18121",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T04",
-                        "day": "THU",
+                        "day": "FRI",
                         "time": "1430-1620",
-                        "venue": "TR+151",
+                        "venue": "LHS-TR+26",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -2479,7 +3173,7 @@
                         "group": "T04",
                         "day": "TUE",
                         "time": "1430-1620",
-                        "venue": "TR+151",
+                        "venue": "LHS-TR+26",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -2494,14 +3188,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18101",
+                "index_number": "18122",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "THU",
                         "time": "1030-1220",
-                        "venue": "TR+154",
+                        "venue": "LHS-TR+43",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -2509,20 +3203,20 @@
                         "group": "T01",
                         "day": "MON",
                         "time": "1030-1220",
-                        "venue": "TR+154",
+                        "venue": "LHS-TR+43",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18102",
+                "index_number": "18123",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T02",
                         "day": "THU",
                         "time": "1430-1620",
-                        "venue": "TR+154",
+                        "venue": "LHS-TR+45",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -2530,20 +3224,20 @@
                         "group": "T02",
                         "day": "MON",
                         "time": "1430-1620",
-                        "venue": "TR+154",
+                        "venue": "LHS-TR+42",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18103",
+                "index_number": "18124",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T03",
                         "day": "FRI",
                         "time": "1030-1220",
-                        "venue": "TR+154",
+                        "venue": "LHS-TR+43",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -2551,7 +3245,7 @@
                         "group": "T03",
                         "day": "TUE",
                         "time": "1030-1220",
-                        "venue": "TR+154",
+                        "venue": "LHS-TR+25",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -2566,14 +3260,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18104",
+                "index_number": "18125",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "THU",
                         "time": "1030-1220",
-                        "venue": "TR+153",
+                        "venue": "TR+154",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -2581,7 +3275,7 @@
                         "group": "T01",
                         "day": "TUE",
                         "time": "1030-1220",
-                        "venue": "TR+153",
+                        "venue": "TR+154",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -2596,14 +3290,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18105",
+                "index_number": "18126",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "THU",
                         "time": "1330-1520",
-                        "venue": "TR+153",
+                        "venue": "TR+154",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -2611,7 +3305,7 @@
                         "group": "T01",
                         "day": "TUE",
                         "time": "1330-1520",
-                        "venue": "TR+153",
+                        "venue": "TR+154",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -2619,22 +3313,60 @@
         ]
     },
     {
-        "course_code": "LJ5901",
-        "title": "JAPANESE CULTURE & SOCIETY 1*~",
+        "course_code": "LJ5007",
+        "title": "JAPANESE LANGUAGE LEVEL 7*~",
         "academic_units": "3.0 AU",
         "school_category": "Humanities",
         "exam": null,
         "indexes": [
             {
-                "index_number": "18106",
+                "index_number": "18127",
                 "lessons": [
                     {
-                        "type": "SEM",
-                        "group": "S01",
-                        "day": "WED",
-                        "time": "1030-1320",
-                        "venue": "TR+153",
-                        "remark": ""
+                        "type": "TUT",
+                        "group": "T01",
+                        "day": "THU",
+                        "time": "1530-1720",
+                        "venue": "TR+154",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T01",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "TR+154",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "LJ5008",
+        "title": "JAPANESE LANGUAGE LEVEL 8*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Humanities",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "18128",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T01",
+                        "day": "THU",
+                        "time": "1530-1720",
+                        "venue": "SEE LJ5007",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T01",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "SEE LJ5007",
+                        "remark": "Teaching Wk2-13"
                     }
                 ]
             }
@@ -2648,14 +3380,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18107",
+                "index_number": "18129",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "WED",
                         "time": "1030-1150",
-                        "venue": "CSKL15",
+                        "venue": "TR+159",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -2663,13 +3395,13 @@
                         "group": "T01",
                         "day": "MON",
                         "time": "1030-1150",
-                        "venue": "CSKL15",
+                        "venue": "TR+159",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18108",
+                "index_number": "18130",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -2690,20 +3422,83 @@
                 ]
             },
             {
-                "index_number": "18109",
+                "index_number": "18131",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T03",
                         "day": "WED",
+                        "time": "1430-1550",
+                        "venue": "CSKL15",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T03",
+                        "day": "MON",
+                        "time": "1430-1550",
+                        "venue": "CSKL15",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18132",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T04",
+                        "day": "WED",
+                        "time": "1530-1650",
+                        "venue": "TR+165",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T04",
+                        "day": "MON",
+                        "time": "1530-1650",
+                        "venue": "TR+165",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18133",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T05",
+                        "day": "THU",
+                        "time": "1030-1150",
+                        "venue": "CSKL15",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T05",
+                        "day": "TUE",
+                        "time": "1030-1150",
+                        "venue": "CSKL15",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18134",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T06",
+                        "day": "THU",
                         "time": "1330-1450",
                         "venue": "CSKL15",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "T03",
-                        "day": "MON",
+                        "group": "T06",
+                        "day": "TUE",
                         "time": "1330-1450",
                         "venue": "CSKL15",
                         "remark": "Teaching Wk2-13"
@@ -2711,77 +3506,14 @@
                 ]
             },
             {
-                "index_number": "18110",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T04",
-                        "day": "WED",
-                        "time": "1430-1550",
-                        "venue": "TR+159",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T04",
-                        "day": "MON",
-                        "time": "1430-1550",
-                        "venue": "TR+159",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18111",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T05",
-                        "day": "WED",
-                        "time": "1530-1650",
-                        "venue": "CSKL15",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T05",
-                        "day": "MON",
-                        "time": "1530-1650",
-                        "venue": "CSKL15",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18112",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T06",
-                        "day": "THU",
-                        "time": "1030-1150",
-                        "venue": "TR+159",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T06",
-                        "day": "TUE",
-                        "time": "1030-1150",
-                        "venue": "TR+159",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18113",
+                "index_number": "18135",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T07",
                         "day": "THU",
                         "time": "1230-1350",
-                        "venue": "TR+159",
+                        "venue": "TR+153",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -2789,20 +3521,20 @@
                         "group": "T07",
                         "day": "TUE",
                         "time": "1230-1350",
-                        "venue": "TR+159",
+                        "venue": "TR+153",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18114",
+                "index_number": "18136",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T08",
                         "day": "THU",
                         "time": "1430-1550",
-                        "venue": "CSKL15",
+                        "venue": "TR+153",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -2810,20 +3542,20 @@
                         "group": "T08",
                         "day": "TUE",
                         "time": "1430-1550",
-                        "venue": "CSKL15",
+                        "venue": "TR+153",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18115",
+                "index_number": "18137",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T09",
                         "day": "THU",
                         "time": "1530-1650",
-                        "venue": "TR+159",
+                        "venue": "CSKL15",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -2831,7 +3563,28 @@
                         "group": "T09",
                         "day": "TUE",
                         "time": "1530-1650",
-                        "venue": "TR+159",
+                        "venue": "CSKL15",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18138",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T10",
+                        "day": "THU",
+                        "time": "1730-1850",
+                        "venue": "CSKL15",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T10",
+                        "day": "TUE",
+                        "time": "1730-1850",
+                        "venue": "CSKL15",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -2846,14 +3599,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18116",
+                "index_number": "18139",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "WED",
                         "time": "1230-1350",
-                        "venue": "TR+165",
+                        "venue": "TR+153",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -2861,20 +3614,20 @@
                         "group": "T01",
                         "day": "MON",
                         "time": "1230-1350",
-                        "venue": "TR+165",
+                        "venue": "TR+153",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18117",
+                "index_number": "18140",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T02",
                         "day": "WED",
                         "time": "1430-1550",
-                        "venue": "TR+165",
+                        "venue": "TR+153",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -2882,20 +3635,20 @@
                         "group": "T02",
                         "day": "MON",
                         "time": "1430-1550",
-                        "venue": "TR+165",
+                        "venue": "TR+153",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18118",
+                "index_number": "18141",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T03",
                         "day": "WED",
                         "time": "1730-1850",
-                        "venue": "TR+159",
+                        "venue": "TR+165",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -2903,38 +3656,17 @@
                         "group": "T03",
                         "day": "MON",
                         "time": "1730-1850",
-                        "venue": "TR+159",
+                        "venue": "TR+165",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18119",
+                "index_number": "18142",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T04",
-                        "day": "THU",
-                        "time": "1030-1150",
-                        "venue": "TR+166",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T04",
-                        "day": "TUE",
-                        "time": "1030-1150",
-                        "venue": "TR+166",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18120",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T05",
                         "day": "THU",
                         "time": "1230-1350",
                         "venue": "TR+165",
@@ -2942,7 +3674,7 @@
                     },
                     {
                         "type": "TUT",
-                        "group": "T05",
+                        "group": "T04",
                         "day": "TUE",
                         "time": "1230-1350",
                         "venue": "TR+165",
@@ -2951,22 +3683,43 @@
                 ]
             },
             {
-                "index_number": "18121",
+                "index_number": "18143",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T05",
+                        "day": "THU",
+                        "time": "1530-1650",
+                        "venue": "TR+165",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T05",
+                        "day": "TUE",
+                        "time": "1530-1650",
+                        "venue": "TR+165",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18144",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T06",
                         "day": "THU",
-                        "time": "1430-1550",
-                        "venue": "TR+166",
+                        "time": "1730-1850",
+                        "venue": "TR+153",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T06",
                         "day": "TUE",
-                        "time": "1430-1550",
-                        "venue": "TR+166",
+                        "time": "1730-1850",
+                        "venue": "TR+153",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -2981,13 +3734,13 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18122",
+                "index_number": "18145",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "WED",
-                        "time": "1430-1620",
+                        "time": "1530-1720",
                         "venue": "TR+166",
                         "remark": "Teaching Wk2-13"
                     },
@@ -2995,39 +3748,18 @@
                         "type": "TUT",
                         "group": "T01",
                         "day": "MON",
-                        "time": "1430-1620",
+                        "time": "1530-1720",
                         "venue": "TR+166",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18123",
+                "index_number": "18146",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T02",
-                        "day": "WED",
-                        "time": "1730-1920",
-                        "venue": "TR+166",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T02",
-                        "day": "MON",
-                        "time": "1730-1920",
-                        "venue": "TR+166",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18124",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T03",
                         "day": "THU",
                         "time": "1230-1420",
                         "venue": "TR+166",
@@ -3035,7 +3767,7 @@
                     },
                     {
                         "type": "TUT",
-                        "group": "T03",
+                        "group": "T02",
                         "day": "TUE",
                         "time": "1230-1420",
                         "venue": "TR+166",
@@ -3044,22 +3776,22 @@
                 ]
             },
             {
-                "index_number": "18125",
+                "index_number": "18147",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "T04",
+                        "group": "T03",
                         "day": "THU",
                         "time": "1730-1920",
-                        "venue": "TR+166",
+                        "venue": "TR+165",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "T04",
+                        "group": "T03",
                         "day": "TUE",
                         "time": "1730-1920",
-                        "venue": "TR+166",
+                        "venue": "TR+165",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -3074,14 +3806,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18126",
+                "index_number": "18148",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "WED",
                         "time": "1730-1920",
-                        "venue": "TR+165",
+                        "venue": "TR+153",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -3089,18 +3821,18 @@
                         "group": "T01",
                         "day": "MON",
                         "time": "1730-1920",
-                        "venue": "TR+165",
+                        "venue": "TR+153",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18127",
+                "index_number": "18149",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T02",
-                        "day": "TUE",
+                        "day": "THU",
                         "time": "1030-1220",
                         "venue": "HSS-TR+2",
                         "remark": "Teaching Wk2-13"
@@ -3108,15 +3840,15 @@
                     {
                         "type": "TUT",
                         "group": "T02",
-                        "day": "THU",
+                        "day": "TUE",
                         "time": "1030-1220",
-                        "venue": "HSSSEMRM3",
+                        "venue": "TR+160",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18128",
+                "index_number": "18150",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -3146,11 +3878,32 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18129",
+                "index_number": "18151",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
+                        "day": "WED",
+                        "time": "1730-1920",
+                        "venue": "CSKL15",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T01",
+                        "day": "MON",
+                        "time": "1730-1920",
+                        "venue": "CSKL15",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18152",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T02",
                         "day": "THU",
                         "time": "1230-1420",
                         "venue": "HSS-TR+2",
@@ -3158,10 +3911,10 @@
                     },
                     {
                         "type": "TUT",
-                        "group": "T01",
+                        "group": "T02",
                         "day": "TUE",
                         "time": "1230-1420",
-                        "venue": "HSS-TR+2",
+                        "venue": "TR+160",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -3176,14 +3929,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18130",
+                "index_number": "18153",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "THU",
                         "time": "1230-1420",
-                        "venue": "CSKL15",
+                        "venue": "TR+159",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -3191,7 +3944,7 @@
                         "group": "T01",
                         "day": "TUE",
                         "time": "1230-1420",
-                        "venue": "CSKL15",
+                        "venue": "TR+159",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -3206,14 +3959,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18131",
+                "index_number": "18154",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "WED",
                         "time": "1730-1920",
-                        "venue": "TR+153",
+                        "venue": "TR+159",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -3221,7 +3974,7 @@
                         "group": "T01",
                         "day": "MON",
                         "time": "1730-1920",
-                        "venue": "TR+153",
+                        "venue": "TR+159",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -3236,13 +3989,13 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18132",
+                "index_number": "18156",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "WED",
-                        "time": "1230-1420",
+                        "time": "1730-1920",
                         "venue": "TR+166",
                         "remark": "Teaching Wk2-13"
                     },
@@ -3250,31 +4003,9 @@
                         "type": "TUT",
                         "group": "T01",
                         "day": "MON",
-                        "time": "1230-1420",
+                        "time": "1730-1920",
                         "venue": "TR+166",
                         "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "LK5901",
-        "title": "KOREAN CULTURE & SOCIETY I*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Humanities",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "18133",
-                "lessons": [
-                    {
-                        "type": "SEM",
-                        "group": "S01",
-                        "day": "TUE",
-                        "time": "1630-1920",
-                        "venue": "LHS-TR+35",
-                        "remark": ""
                     }
                 ]
             }
@@ -3288,39 +4019,52 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18134",
+                "index_number": "18157",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "TUE",
-                        "time": "1830-2120",
-                        "venue": "HSSSEMRM8",
+                        "day": "MON",
+                        "time": "1630-1920",
+                        "venue": "HSSSEMRM9",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18135",
+                "index_number": "18158",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T02",
-                        "day": "THU",
-                        "time": "1830-2120",
+                        "day": "TUE",
+                        "time": "1630-1920",
                         "venue": "HSSSEMRM8",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18136",
+                "index_number": "18159",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T03",
+                        "day": "THU",
+                        "time": "1630-1920",
+                        "venue": "HSSSEMRM8",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18160",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T04",
                         "day": "FRI",
-                        "time": "1830-2120",
+                        "time": "1630-1920",
                         "venue": "HSSSEMRM8",
                         "remark": "Teaching Wk2-13"
                     }
@@ -3336,13 +4080,13 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18137",
+                "index_number": "18161",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "WED",
-                        "time": "1830-2120",
+                        "time": "1630-1920",
                         "venue": "HSSSEMRM8",
                         "remark": "Teaching Wk2-13"
                     }
@@ -3358,14 +4102,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18138",
+                "index_number": "18162",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "WED",
                         "time": "1030-1150",
-                        "venue": "HSSSEMRM3",
+                        "venue": "CSKL10B",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -3373,20 +4117,20 @@
                         "group": "T01",
                         "day": "MON",
                         "time": "1030-1150",
-                        "venue": "HSSSEMRM3",
+                        "venue": "CSKL10B",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18139",
+                "index_number": "18163",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T02",
                         "day": "WED",
                         "time": "1230-1350",
-                        "venue": "HSSSEMRM3",
+                        "venue": "CSKL10B",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -3394,20 +4138,20 @@
                         "group": "T02",
                         "day": "MON",
                         "time": "1230-1350",
-                        "venue": "HSSSEMRM3",
+                        "venue": "CSKL10B",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18140",
+                "index_number": "18164",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T03",
                         "day": "WED",
                         "time": "1430-1550",
-                        "venue": "HSSSEMRM3",
+                        "venue": "CSKL10B",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -3415,20 +4159,20 @@
                         "group": "T03",
                         "day": "MON",
                         "time": "1430-1550",
-                        "venue": "HSSSEMRM3",
+                        "venue": "CSKL10B",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18141",
+                "index_number": "18165",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T04",
                         "day": "WED",
                         "time": "1630-1750",
-                        "venue": "HSSSEMRM3",
+                        "venue": "CSKL10B",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -3436,17 +4180,38 @@
                         "group": "T04",
                         "day": "MON",
                         "time": "1630-1750",
-                        "venue": "HSSSEMRM3",
+                        "venue": "CSKL10B",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18142",
+                "index_number": "18166",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T05",
+                        "day": "THU",
+                        "time": "1030-1150",
+                        "venue": "CSKL10B",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T05",
+                        "day": "TUE",
+                        "time": "1030-1150",
+                        "venue": "CSKL10B",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18167",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T06",
                         "day": "THU",
                         "time": "1230-1350",
                         "venue": "CSKL10B",
@@ -3454,7 +4219,7 @@
                     },
                     {
                         "type": "TUT",
-                        "group": "T05",
+                        "group": "T06",
                         "day": "TUE",
                         "time": "1230-1350",
                         "venue": "CSKL10B",
@@ -3463,11 +4228,11 @@
                 ]
             },
             {
-                "index_number": "18143",
+                "index_number": "18168",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "T06",
+                        "group": "T07",
                         "day": "THU",
                         "time": "1430-1550",
                         "venue": "CSKL10B",
@@ -3475,7 +4240,7 @@
                     },
                     {
                         "type": "TUT",
-                        "group": "T06",
+                        "group": "T07",
                         "day": "TUE",
                         "time": "1430-1550",
                         "venue": "CSKL10B",
@@ -3484,28 +4249,7 @@
                 ]
             },
             {
-                "index_number": "18144",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T07",
-                        "day": "WED",
-                        "time": "1430-1550",
-                        "venue": "HSSSEMRM7",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T07",
-                        "day": "MON",
-                        "time": "1430-1550",
-                        "venue": "HSSSEMRM7",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18145",
+                "index_number": "18169",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -3526,43 +4270,64 @@
                 ]
             },
             {
-                "index_number": "18146",
+                "index_number": "18170",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T09",
                         "day": "THU",
-                        "time": "1330-1450",
-                        "venue": "HSSSEMRM3",
+                        "time": "1130-1250",
+                        "venue": "TR+108",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T09",
                         "day": "TUE",
-                        "time": "1330-1450",
-                        "venue": "HSSSEMRM4",
+                        "time": "1130-1250",
+                        "venue": "LHS-TR+34",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18147",
+                "index_number": "18171",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T10",
                         "day": "TUE",
-                        "time": "1530-1650",
-                        "venue": "HSSSEMRM4",
+                        "time": "1330-1450",
+                        "venue": "LHS-TR+34",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T10",
                         "day": "THU",
+                        "time": "1330-1450",
+                        "venue": "TR+108",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18172",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T11",
+                        "day": "TUE",
                         "time": "1530-1650",
-                        "venue": "HSSSEMRM3",
+                        "venue": "LHS-TR+41",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T11",
+                        "day": "THU",
+                        "time": "1530-1650",
+                        "venue": "TR+108",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -3577,61 +4342,40 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18148",
+                "index_number": "18173",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "WED",
-                        "time": "1030-1150",
-                        "venue": "CSKL10B",
+                        "day": "MON",
+                        "time": "1230-1350",
+                        "venue": "TR+79",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "MON",
-                        "time": "1030-1150",
-                        "venue": "CSKL10B",
+                        "day": "WED",
+                        "time": "1430-1550",
+                        "venue": "TR+79",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18149",
+                "index_number": "18174",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T02",
-                        "day": "WED",
-                        "time": "1230-1350",
-                        "venue": "CSKL10B",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T02",
-                        "day": "MON",
-                        "time": "1230-1350",
-                        "venue": "CSKL10B",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18150",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T03",
-                        "day": "WED",
+                        "day": "THU",
                         "time": "1630-1750",
                         "venue": "CSKL10B",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "T03",
+                        "group": "T02",
                         "day": "TUE",
                         "time": "1630-1750",
                         "venue": "CSKL10B",
@@ -3640,41 +4384,20 @@
                 ]
             },
             {
-                "index_number": "18151",
+                "index_number": "18175",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T012",
                         "day": "MON",
-                        "time": "1030-1150",
-                        "venue": "CSKL10B",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T012",
-                        "day": "WED",
                         "time": "1230-1350",
-                        "venue": "CSKL10B",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18152",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T013",
-                        "day": "MON",
-                        "time": "1030-1150",
-                        "venue": "CSKL10B",
+                        "venue": "TR+79",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "T013",
-                        "day": "WED",
+                        "group": "T012",
+                        "day": "THU",
                         "time": "1630-1750",
                         "venue": "CSKL10B",
                         "remark": "Teaching Wk2-13"
@@ -3682,61 +4405,19 @@
                 ]
             },
             {
-                "index_number": "18153",
+                "index_number": "18176",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T021",
                         "day": "WED",
-                        "time": "1030-1150",
-                        "venue": "CSKL10B",
+                        "time": "1430-1550",
+                        "venue": "TR+79",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T021",
-                        "day": "MON",
-                        "time": "1230-1350",
-                        "venue": "CSKL10B",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18154",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T023",
-                        "day": "MON",
-                        "time": "1230-1350",
-                        "venue": "CSKL10B",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T023",
-                        "day": "WED",
-                        "time": "1630-1750",
-                        "venue": "CSKL10B",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18155",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T032",
-                        "day": "WED",
-                        "time": "1230-1350",
-                        "venue": "CSKL10B",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T032",
                         "day": "TUE",
                         "time": "1630-1750",
                         "venue": "CSKL10B",
@@ -3754,22 +4435,22 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18156",
+                "index_number": "18177",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "WED",
-                        "time": "1430-1620",
-                        "venue": "LHS-TR+34",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "LHS-TR+28",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "MON",
-                        "time": "1430-1620",
-                        "venue": "LHS-TR+39",
+                        "day": "TUE",
+                        "time": "1330-1520",
+                        "venue": "LHS-TR+28",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -3784,22 +4465,22 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18157",
+                "index_number": "18178",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "WED",
-                        "time": "1630-1820",
-                        "venue": "LHS-TR+34",
+                        "day": "THU",
+                        "time": "1530-1720",
+                        "venue": "LHS-TR+25",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "MON",
-                        "time": "1630-1820",
-                        "venue": "LHS-TR+39",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "LHS-TR+24",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -3814,22 +4495,115 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18158",
+                "index_number": "18179",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "MON",
-                        "time": "1630-1820",
+                        "day": "THU",
+                        "time": "1530-1720",
                         "venue": "SEE LM5004",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T01",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "SEE LM5004",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "LP5001",
+        "title": "PORTUGUESE LANGUAGE LEVEL 1*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Humanities",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "18180",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T01",
                         "day": "WED",
-                        "time": "1630-1820",
-                        "venue": "SER LM5004",
+                        "time": "1630-1750",
+                        "venue": "TR+151",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T01",
+                        "day": "MON",
+                        "time": "1630-1750",
+                        "venue": "TR+151",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18181",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T02",
+                        "day": "WED",
+                        "time": "1830-1950",
+                        "venue": "TR+151",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T02",
+                        "day": "MON",
+                        "time": "1830-1950",
+                        "venue": "TR+151",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18182",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T03",
+                        "day": "THU",
+                        "time": "1430-1550",
+                        "venue": "TR+159",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T03",
+                        "day": "TUE",
+                        "time": "1430-1550",
+                        "venue": "TR+159",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18183",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T04",
+                        "day": "THU",
+                        "time": "1630-1750",
+                        "venue": "TR+159",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T04",
+                        "day": "TUE",
+                        "time": "1630-1750",
+                        "venue": "TR+159",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -3844,14 +4618,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18159",
+                "index_number": "18184",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "WED",
                         "time": "1030-1150",
-                        "venue": "TR+87",
+                        "venue": "CSKL16",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -3859,19 +4633,19 @@
                         "group": "T01",
                         "day": "MON",
                         "time": "1030-1150",
-                        "venue": "TR+87",
+                        "venue": "CSKL16",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18160",
+                "index_number": "18185",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T02",
                         "day": "WED",
-                        "time": "1230-1350",
+                        "time": "1430-1550",
                         "venue": "TR+87",
                         "remark": "Teaching Wk2-13"
                     },
@@ -3879,39 +4653,18 @@
                         "type": "TUT",
                         "group": "T02",
                         "day": "MON",
-                        "time": "1230-1350",
+                        "time": "1430-1550",
                         "venue": "TR+87",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18161",
+                "index_number": "18186",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T03",
-                        "day": "WED",
-                        "time": "1430-1550",
-                        "venue": "CSKL16",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T03",
-                        "day": "MON",
-                        "time": "1430-1550",
-                        "venue": "CSKL16",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "18162",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T04",
                         "day": "WED",
                         "time": "1630-1750",
                         "venue": "CSKL16",
@@ -3919,7 +4672,7 @@
                     },
                     {
                         "type": "TUT",
-                        "group": "T04",
+                        "group": "T03",
                         "day": "MON",
                         "time": "1630-1750",
                         "venue": "CSKL16",
@@ -3928,11 +4681,53 @@
                 ]
             },
             {
-                "index_number": "18163",
+                "index_number": "18187",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T04",
+                        "day": "WED",
+                        "time": "1630-1750",
+                        "venue": "TR+108",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T04",
+                        "day": "MON",
+                        "time": "1630-1750",
+                        "venue": "TR+108",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18188",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T05",
+                        "day": "WED",
+                        "time": "1830-1950",
+                        "venue": "CSKL16",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T05",
+                        "day": "MON",
+                        "time": "1830-1950",
+                        "venue": "CSKL16",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18189",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T06",
                         "day": "THU",
                         "time": "1030-1150",
                         "venue": "CSKL16",
@@ -3940,7 +4735,7 @@
                     },
                     {
                         "type": "TUT",
-                        "group": "T05",
+                        "group": "T06",
                         "day": "TUE",
                         "time": "1030-1150",
                         "venue": "CSKL16",
@@ -3949,32 +4744,32 @@
                 ]
             },
             {
-                "index_number": "18164",
+                "index_number": "18190",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "T06",
+                        "group": "T07",
                         "day": "THU",
                         "time": "1230-1350",
-                        "venue": "TR+154",
+                        "venue": "TR+107",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "T06",
+                        "group": "T07",
                         "day": "TUE",
                         "time": "1230-1350",
-                        "venue": "TR+154",
+                        "venue": "TR+77",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18165",
+                "index_number": "18191",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "T07",
+                        "group": "T08",
                         "day": "THU",
                         "time": "1430-1550",
                         "venue": "CSKL16",
@@ -3982,7 +4777,7 @@
                     },
                     {
                         "type": "TUT",
-                        "group": "T07",
+                        "group": "T08",
                         "day": "TUE",
                         "time": "1430-1550",
                         "venue": "CSKL16",
@@ -3991,43 +4786,43 @@
                 ]
             },
             {
-                "index_number": "18166",
+                "index_number": "18192",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "T08",
-                        "day": "THU",
+                        "group": "T09",
+                        "day": "TUE",
                         "time": "1630-1750",
-                        "venue": "TR+154",
+                        "venue": "LHS-TR+34",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "T08",
-                        "day": "TUE",
+                        "group": "T09",
+                        "day": "THU",
                         "time": "1630-1750",
-                        "venue": "TR+154",
+                        "venue": "LHS-TR+46",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
             },
             {
-                "index_number": "18167",
+                "index_number": "18193",
                 "lessons": [
                     {
                         "type": "TUT",
-                        "group": "T09",
-                        "day": "THU",
+                        "group": "T10",
+                        "day": "TUE",
                         "time": "1830-1950",
-                        "venue": "TR+154",
+                        "venue": "LHS-TR+34",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
-                        "group": "T09",
-                        "day": "TUE",
+                        "group": "T10",
+                        "day": "THU",
                         "time": "1830-1950",
-                        "venue": "TR+154",
+                        "venue": "LHS-TR+46",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -4042,7 +4837,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18168",
+                "index_number": "18194",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4063,7 +4858,7 @@
                 ]
             },
             {
-                "index_number": "18169",
+                "index_number": "18195",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4084,7 +4879,7 @@
                 ]
             },
             {
-                "index_number": "18170",
+                "index_number": "18196",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4105,7 +4900,7 @@
                 ]
             },
             {
-                "index_number": "18171",
+                "index_number": "18197",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4126,7 +4921,7 @@
                 ]
             },
             {
-                "index_number": "18172",
+                "index_number": "18198",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4147,7 +4942,7 @@
                 ]
             },
             {
-                "index_number": "18173",
+                "index_number": "18199",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4168,7 +4963,7 @@
                 ]
             },
             {
-                "index_number": "18174",
+                "index_number": "18200",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4198,7 +4993,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18175",
+                "index_number": "18201",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4219,7 +5014,7 @@
                 ]
             },
             {
-                "index_number": "18176",
+                "index_number": "18202",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4240,7 +5035,7 @@
                 ]
             },
             {
-                "index_number": "18177",
+                "index_number": "18203",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4261,7 +5056,7 @@
                 ]
             },
             {
-                "index_number": "18178",
+                "index_number": "18204",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4291,13 +5086,13 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18179",
+                "index_number": "18205",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "THU",
-                        "time": "1630-1820",
+                        "time": "1730-1920",
                         "venue": "TR+87",
                         "remark": "Teaching Wk2-13"
                     },
@@ -4305,7 +5100,7 @@
                         "type": "TUT",
                         "group": "T01",
                         "day": "TUE",
-                        "time": "1630-1820",
+                        "time": "1730-1920",
                         "venue": "TR+87",
                         "remark": "Teaching Wk2-13"
                     }
@@ -4321,22 +5116,22 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18180",
+                "index_number": "18206",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "THU",
-                        "time": "1030-1220",
-                        "venue": "TR+87",
+                        "time": "1530-1720",
+                        "venue": "LHS-TR+50",
                         "remark": "Teaching Wk2-13"
                     },
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "TUE",
-                        "time": "1030-1220",
-                        "venue": "TR+87",
+                        "time": "1530-1720",
+                        "venue": "LHS-TR+51",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -4351,7 +5146,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18181",
+                "index_number": "18207",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4364,7 +5159,7 @@
                 ]
             },
             {
-                "index_number": "18182",
+                "index_number": "18208",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4377,7 +5172,7 @@
                 ]
             },
             {
-                "index_number": "18183",
+                "index_number": "18209",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4390,7 +5185,7 @@
                 ]
             },
             {
-                "index_number": "18184",
+                "index_number": "18210",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4403,7 +5198,7 @@
                 ]
             },
             {
-                "index_number": "18185",
+                "index_number": "18211",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4416,7 +5211,7 @@
                 ]
             },
             {
-                "index_number": "18186",
+                "index_number": "18212",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4429,7 +5224,7 @@
                 ]
             },
             {
-                "index_number": "18187",
+                "index_number": "18213",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4442,7 +5237,7 @@
                 ]
             },
             {
-                "index_number": "18188",
+                "index_number": "18214",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4455,7 +5250,7 @@
                 ]
             },
             {
-                "index_number": "18189",
+                "index_number": "18215",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4468,7 +5263,7 @@
                 ]
             },
             {
-                "index_number": "18190",
+                "index_number": "18216",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4489,7 +5284,7 @@
                 ]
             },
             {
-                "index_number": "18191",
+                "index_number": "18217",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4510,7 +5305,7 @@
                 ]
             },
             {
-                "index_number": "18192",
+                "index_number": "18218",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4531,7 +5326,7 @@
                 ]
             },
             {
-                "index_number": "18193",
+                "index_number": "18219",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4552,7 +5347,7 @@
                 ]
             },
             {
-                "index_number": "18194",
+                "index_number": "18220",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4573,7 +5368,7 @@
                 ]
             },
             {
-                "index_number": "18195",
+                "index_number": "18221",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4594,7 +5389,7 @@
                 ]
             },
             {
-                "index_number": "18196",
+                "index_number": "18222",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4615,7 +5410,7 @@
                 ]
             },
             {
-                "index_number": "18197",
+                "index_number": "18223",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4636,7 +5431,7 @@
                 ]
             },
             {
-                "index_number": "18198",
+                "index_number": "18224",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4666,7 +5461,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18199",
+                "index_number": "18225",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4679,7 +5474,7 @@
                 ]
             },
             {
-                "index_number": "18200",
+                "index_number": "18226",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4692,7 +5487,7 @@
                 ]
             },
             {
-                "index_number": "18201",
+                "index_number": "18227",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4722,7 +5517,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18202",
+                "index_number": "18228",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4744,7 +5539,7 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18203",
+                "index_number": "18229",
                 "lessons": [
                     {
                         "type": "TUT",
@@ -4766,44 +5561,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18204",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "T01",
-                        "day": "THU",
-                        "time": "1630-1750",
-                        "venue": "LHS-TR+37",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T01",
-                        "day": "TUE",
-                        "time": "1630-1750",
-                        "venue": "LHS-TR+37",
-                        "remark": "Teaching Wk2-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "LV5002",
-        "title": "VIETNAMESE LANGUAGE LEVEL 2*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Humanities",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "18205",
+                "index_number": "18230",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
                         "day": "WED",
                         "time": "1630-1750",
-                        "venue": "LHS-TR+37",
+                        "venue": "TR+154",
                         "remark": "Teaching Wk2-13"
                     },
                     {
@@ -4811,7 +5576,28 @@
                         "group": "T01",
                         "day": "MON",
                         "time": "1630-1750",
-                        "venue": "LHS-TR+37",
+                        "venue": "TR+154",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18231",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T02",
+                        "day": "THU",
+                        "time": "1030-1150",
+                        "venue": "TR+159",
+                        "remark": "Teaching Wk2-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T02",
+                        "day": "TUE",
+                        "time": "1030-1150",
+                        "venue": "TR+159",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -4826,22 +5612,14 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "18206",
+                "index_number": "18232",
                 "lessons": [
                     {
                         "type": "TUT",
                         "group": "T01",
-                        "day": "THU",
-                        "time": "1630-1750",
-                        "venue": "LHS-TR+26",
-                        "remark": "Teaching Wk2-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T01",
                         "day": "TUE",
-                        "time": "1630-1750",
-                        "venue": "LHS-TR+26",
+                        "time": "1630-1920",
+                        "venue": "TR+152",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
