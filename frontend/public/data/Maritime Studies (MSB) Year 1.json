@@ -16111,7 +16111,12 @@
         "title": "INTRODUCTION TO METEOROLOGY & OCEANOGRAPHY*~",
         "academic_units": "3.0 AU",
         "school_category": "Maritime Studies (MSB) Year 1",
-        "exam": null,
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "62031",

@@ -15957,7 +15957,12 @@
         "title": "CALCULUS II*~",
         "academic_units": "4.0 AU",
         "school_category": "Mathematical And Computer Sciences Year 1",
-        "exam": null,
+        "exam": {
+            "date": "3 May 2027",
+            "day": "Monday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70501",
@@ -16496,7 +16501,12 @@
         "title": "LINEAR ALGEBRA II*~",
         "academic_units": "4.0 AU",
         "school_category": "Mathematical And Computer Sciences Year 1",
-        "exam": null,
+        "exam": {
+            "date": "26 April 2027",
+            "day": "Monday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70516",
@@ -17115,7 +17125,12 @@
         "title": "DISCRETE MATHEMATICS*~",
         "academic_units": "3.0 AU",
         "school_category": "Mathematical And Computer Sciences Year 1",
-        "exam": null,
+        "exam": {
+            "date": "29 April 2027",
+            "day": "Thursday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70531",
@@ -17494,7 +17509,12 @@
         "title": "ALGEBRA I*~",
         "academic_units": "3.0 AU",
         "school_category": "Mathematical And Computer Sciences Year 1",
-        "exam": null,
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70575",
@@ -17540,7 +17560,12 @@
         "title": "STATISTICS I*~",
         "academic_units": "4.0 AU",
         "school_category": "Mathematical And Computer Sciences Year 1",
-        "exam": null,
+        "exam": {
+            "date": "30 April 2027",
+            "day": "Friday",
+            "time": "2.30 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70581",
@@ -19345,7 +19370,12 @@
         "title": "INTRODUCTION TO DATA SCIENCE & ARTIFICIAL INTELLIGENCE",
         "academic_units": "3.0 AU",
         "school_category": "Mathematical And Computer Sciences Year 1",
-        "exam": null,
+        "exam": {
+            "date": "29 April 2027",
+            "day": "Thursday",
+            "time": "1.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70703",
@@ -19596,8 +19626,8 @@
         "academic_units": "3.0 AU",
         "school_category": "Mathematical And Computer Sciences Year 1",
         "exam": {
-            "date": "24 November 2026",
-            "day": "Tuesday",
+            "date": "5 May 2027",
+            "day": "Wednesday",
             "time": "1.00 pm",
             "duration": "1 hr 30 min"
         },
@@ -19914,7 +19944,12 @@
         "title": "COMPUTER ORGANISATION & ARCHITECTURE~",
         "academic_units": "3.0 AU",
         "school_category": "Mathematical And Computer Sciences Year 1",
-        "exam": null,
+        "exam": {
+            "date": "27 April 2027",
+            "day": "Tuesday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "10060",

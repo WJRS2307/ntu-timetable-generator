@@ -10621,7 +10621,12 @@
         "title": "CALCULUS II*~",
         "academic_units": "4.0 AU",
         "school_category": "Mathematical Sciences (STAT) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "3 May 2027",
+            "day": "Monday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70501",
@@ -11160,7 +11165,12 @@
         "title": "ALGEBRA I*~",
         "academic_units": "3.0 AU",
         "school_category": "Mathematical Sciences (STAT) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70575",
@@ -11206,7 +11216,12 @@
         "title": "ORDINARY DIFFERENTIAL EQUATIONS*~",
         "academic_units": "4.0 AU",
         "school_category": "Mathematical Sciences (STAT) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "3 May 2027",
+            "day": "Monday",
+            "time": "1.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70596",
@@ -11586,7 +11601,12 @@
         "title": "DYNAMICAL SYSTEM THEORY WITH CHAOS & FRACTALS*~",
         "academic_units": "4.0 AU",
         "school_category": "Mathematical Sciences (STAT) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "9.00 am",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "70600",
@@ -11624,7 +11644,12 @@
         "title": "ALGORITHMS FOR THE REAL WORLD*~",
         "academic_units": "4.0 AU",
         "school_category": "Mathematical Sciences (STAT) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70601",
@@ -11670,7 +11695,12 @@
         "title": "SIGNAL & NOISE IN BIOLOGY*~",
         "academic_units": "3.0 AU",
         "school_category": "Mathematical Sciences (STAT) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "1.00 pm",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "70604",
@@ -11716,7 +11746,12 @@
         "title": "STATISTICS II*~",
         "academic_units": "4.0 AU",
         "school_category": "Mathematical Sciences (STAT) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "28 April 2027",
+            "day": "Wednesday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70612",
@@ -11937,7 +11972,12 @@
         "title": "DATA ANALYSIS WITH COMPUTER*~",
         "academic_units": "3.0 AU",
         "school_category": "Mathematical Sciences (STAT) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "1.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70621",
@@ -12062,7 +12102,12 @@
         "title": "BASIC OPTIMIZATION*~",
         "academic_units": "4.0 AU",
         "school_category": "Mathematical Sciences (STAT) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "4 May 2027",
+            "day": "Tuesday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70636",
@@ -12254,7 +12299,12 @@
         "title": "TIME SERIES ANALYSIS*~",
         "academic_units": "4.0 AU",
         "school_category": "Mathematical Sciences (STAT) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "4 May 2027",
+            "day": "Tuesday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70656",
@@ -12446,7 +12496,12 @@
         "title": "MULTIVARIATE ANALYSIS*~",
         "academic_units": "4.0 AU",
         "school_category": "Mathematical Sciences (STAT) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "6 May 2027",
+            "day": "Thursday",
+            "time": "1.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70661",
@@ -12524,7 +12579,12 @@
         "title": "FINANCIAL ECONOMETRICS*~",
         "academic_units": "4.0 AU",
         "school_category": "Mathematical Sciences (STAT) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "9.00 am",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "70678",
@@ -12570,7 +12630,12 @@
         "title": "HIGH DIMENSIONAL PROBABILITY*~",
         "academic_units": "4.0 AU",
         "school_category": "Mathematical Sciences (STAT) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "29 April 2027",
+            "day": "Thursday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70679",
@@ -12632,7 +12697,12 @@
         "title": "MATHEMATICAL PROGRAMMING*~",
         "academic_units": "4.0 AU",
         "school_category": "Mathematical Sciences (STAT) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "1.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70686",
@@ -12670,7 +12740,12 @@
         "title": "SPECIAL TOPICS IN MATHEMATICS*~",
         "academic_units": "4.0 AU",
         "school_category": "Mathematical Sciences (STAT) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "30 April 2027",
+            "day": "Friday",
+            "time": "2.30 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70690",
@@ -13911,7 +13986,12 @@
         "title": "INTRODUCTION TO DATA SCIENCE & ARTIFICIAL INTELLIGENCE",
         "academic_units": "3.0 AU",
         "school_category": "Mathematical Sciences (STAT) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "29 April 2027",
+            "day": "Thursday",
+            "time": "1.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70703",

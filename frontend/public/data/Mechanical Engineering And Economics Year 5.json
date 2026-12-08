@@ -510,7 +510,12 @@
         "title": "MATHEMATICS 2",
         "academic_units": "3.0 AU",
         "school_category": "Mechanical Engineering And Economics Year 5",
-        "exam": null,
+        "exam": {
+            "date": "27 April 2027",
+            "day": "Tuesday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "23375",

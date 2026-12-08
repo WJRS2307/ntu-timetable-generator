@@ -240,7 +240,12 @@
         "title": "EMPLOYMENT LAW*",
         "academic_units": "4.0 AU",
         "school_category": "Accountancy And Business (HRC) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "3 May 2027",
+            "day": "Monday",
+            "time": "5.00 pm",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "00465",
@@ -270,7 +275,12 @@
         "title": "EMPLOYMENT LAW~",
         "academic_units": "3.0 AU",
         "school_category": "Accountancy And Business (HRC) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "3 May 2027",
+            "day": "Monday",
+            "time": "5.00 pm",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "00470",

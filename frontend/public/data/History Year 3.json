@@ -145,7 +145,12 @@
         "title": "MODERN CHINESE LITERATURE",
         "academic_units": "3.0 AU",
         "school_category": "History Year 3",
-        "exam": null,
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "1.00 pm",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "17005",
@@ -302,7 +307,12 @@
         "title": "SOUTHEAST ASIAN CHINESE",
         "academic_units": "3.0 AU",
         "school_category": "History Year 3",
-        "exam": null,
+        "exam": {
+            "date": "29 April 2027",
+            "day": "Thursday",
+            "time": "1.00 pm",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "17009",
@@ -459,7 +469,12 @@
         "title": "ECONOMIC THEORY*~",
         "academic_units": "3.0 AU",
         "school_category": "History Year 3",
-        "exam": null,
+        "exam": {
+            "date": "28 April 2027",
+            "day": "Wednesday",
+            "time": "5.00 pm",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "19571",
@@ -849,8 +864,50 @@
         "title": "SINGAPORE: THE MAKING OF A COSMOPOLITAN CITY-STATE*~",
         "academic_units": "3.0 AU",
         "school_category": "History Year 3",
-        "exam": null,
+        "exam": {
+            "date": "3 May 2027",
+            "day": "Monday",
+            "time": "5.00 pm",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
+            {
+                "index_number": "17615",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LEC1",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "LT23",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T2",
+                        "day": "THU",
+                        "time": "1330-1420",
+                        "venue": "TR+113",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
             {
                 "index_number": "17616",
                 "lessons": [
@@ -962,7 +1019,12 @@
         "title": "FOUNDATIONS OF EAST ASIA*~",
         "academic_units": "3.0 AU",
         "school_category": "History Year 3",
-        "exam": null,
+        "exam": {
+            "date": "30 April 2027",
+            "day": "Friday",
+            "time": "9.00 am",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "17619",
@@ -992,7 +1054,12 @@
         "title": "MODERN EUROPEAN HISTORY*~",
         "academic_units": "3.0 AU",
         "school_category": "History Year 3",
-        "exam": null,
+        "exam": {
+            "date": "29 April 2027",
+            "day": "Thursday",
+            "time": "1.00 pm",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "17620",
@@ -1052,7 +1119,12 @@
         "title": "HEALTH, FOOD, & SPORTS IN MODERN KOREAN HISTORY*~",
         "academic_units": "3.0 AU",
         "school_category": "History Year 3",
-        "exam": null,
+        "exam": {
+            "date": "28 April 2027",
+            "day": "Wednesday",
+            "time": "9.00 am",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "17622",
@@ -1083,9 +1155,9 @@
         "academic_units": "3.0 AU",
         "school_category": "History Year 3",
         "exam": {
-            "date": "24 November 2026",
-            "day": "Tuesday",
-            "time": "1.00 pm",
+            "date": "26 April 2027",
+            "day": "Monday",
+            "time": "5.00 pm",
             "duration": "2 hr 30 min"
         },
         "indexes": [
@@ -1507,7 +1579,12 @@
         "title": "INTRODUCTION TO SINGAPORE LITERATURE*~",
         "academic_units": "3.0 AU",
         "school_category": "History Year 3",
-        "exam": null,
+        "exam": {
+            "date": "28 April 2027",
+            "day": "Wednesday",
+            "time": "9.00 am",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "17209",
@@ -1813,8 +1890,8 @@
         "academic_units": "3.0 AU",
         "school_category": "History Year 3",
         "exam": {
-            "date": "24 November 2026",
-            "day": "Tuesday",
+            "date": "3 May 2027",
+            "day": "Monday",
             "time": "9.00 am",
             "duration": "2 hr 30 min"
         },
@@ -2049,7 +2126,7 @@
         "academic_units": "3.0 AU",
         "school_category": "History Year 3",
         "exam": {
-            "date": "23 November 2026",
+            "date": "26 April 2027",
             "day": "Monday",
             "time": "9.00 am",
             "duration": "2 hr 30 min"
@@ -2256,7 +2333,12 @@
         "title": "GRAYING SOCIETY: ISSUES & CHALLENGES*~",
         "academic_units": "3.0 AU",
         "school_category": "History Year 3",
-        "exam": null,
+        "exam": {
+            "date": "4 May 2027",
+            "day": "Tuesday",
+            "time": "9.00 am",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "19930",
@@ -2548,7 +2630,12 @@
         "title": "INTRODUCTION TO PROBABILITY & STATISTICAL METHODS*~",
         "academic_units": "3.0 AU",
         "school_category": "History Year 3",
-        "exam": null,
+        "exam": {
+            "date": "3 May 2027",
+            "day": "Monday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "19572",

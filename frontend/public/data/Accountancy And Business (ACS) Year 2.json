@@ -4,7 +4,12 @@
         "title": "ACTUARIAL ECONOMICS*~",
         "academic_units": "4.0 AU",
         "school_category": "Accountancy And Business (ACS) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "28 April 2027",
+            "day": "Wednesday",
+            "time": "1.00 pm",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "00185",
@@ -34,7 +39,12 @@
         "title": "MODELS*~",
         "academic_units": "4.0 AU",
         "school_category": "Accountancy And Business (ACS) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "26 April 2027",
+            "day": "Monday",
+            "time": "1.00 pm",
+            "duration": "3 hr"
+        },
         "indexes": [
             {
                 "index_number": "00187",

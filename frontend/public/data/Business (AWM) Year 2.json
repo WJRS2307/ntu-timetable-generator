@@ -244,7 +244,12 @@
         "title": "BUSINESS OPERATIONS & PROCESS*#",
         "academic_units": "4.0 AU",
         "school_category": "Business (AWM) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "28 April 2027",
+            "day": "Wednesday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "00630",
@@ -829,7 +834,12 @@
         "title": "INVESTMENTS*",
         "academic_units": "4.0 AU",
         "school_category": "Business (AWM) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "1.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "00201",
@@ -973,7 +983,12 @@
         "title": "DERIVATIVE SECURITIES*",
         "academic_units": "4.0 AU",
         "school_category": "Business (AWM) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "29 April 2027",
+            "day": "Thursday",
+            "time": "1.00 pm",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "00235",
@@ -1024,7 +1039,12 @@
         "title": "CORPORATE FINANCE & STRATEGY*",
         "academic_units": "4.0 AU",
         "school_category": "Business (AWM) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "29 April 2027",
+            "day": "Thursday",
+            "time": "5.00 pm",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "00285",
@@ -1096,7 +1116,12 @@
         "title": "FINANCIAL MODELLING*",
         "academic_units": "4.0 AU",
         "school_category": "Business (AWM) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "30 April 2027",
+            "day": "Friday",
+            "time": "2.30 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "00305",
@@ -1147,7 +1172,12 @@
         "title": "ALTERNATIVE INVESTMENTS*",
         "academic_units": "4.0 AU",
         "school_category": "Business (AWM) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "6 May 2027",
+            "day": "Thursday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "00315",

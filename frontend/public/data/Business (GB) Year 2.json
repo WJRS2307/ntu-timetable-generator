@@ -244,7 +244,12 @@
         "title": "BUSINESS OPERATIONS & PROCESS*#",
         "academic_units": "4.0 AU",
         "school_category": "Business (GB) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "28 April 2027",
+            "day": "Wednesday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "00630",
@@ -610,7 +615,12 @@
         "title": "BUSINESS OPERATIONS & PROCESS~",
         "academic_units": "3.0 AU",
         "school_category": "Business (GB) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "28 April 2027",
+            "day": "Wednesday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "00650",

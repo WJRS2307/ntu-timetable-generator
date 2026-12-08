@@ -215,7 +215,12 @@
         "title": "DYNAMICS",
         "academic_units": "3.0 AU",
         "school_category": "Mechanical Engineering (ME)(PartTime) Year 1",
-        "exam": null,
+        "exam": {
+            "date": "30 April 2027",
+            "day": "Friday",
+            "time": "9.00 am",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "26510",
@@ -259,7 +264,12 @@
         "title": "THEORY OF MECHANISM*~",
         "academic_units": "3.0 AU",
         "school_category": "Mechanical Engineering (ME)(PartTime) Year 1",
-        "exam": null,
+        "exam": {
+            "date": "27 April 2027",
+            "day": "Tuesday",
+            "time": "9.00 am",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "26512",
@@ -306,8 +316,8 @@
         "academic_units": "3.0 AU",
         "school_category": "Mechanical Engineering (ME)(PartTime) Year 1",
         "exam": {
-            "date": "24 November 2026",
-            "day": "Tuesday",
+            "date": "30 April 2027",
+            "day": "Friday",
             "time": "9.00 am",
             "duration": "2 hr 30 min"
         },

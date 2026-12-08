@@ -16724,7 +16724,12 @@
         "title": "DYNAMICS",
         "academic_units": "3.0 AU",
         "school_category": "Aerospace Engineering Year 1",
-        "exam": null,
+        "exam": {
+            "date": "30 April 2027",
+            "day": "Friday",
+            "time": "9.00 am",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "23031",
@@ -18528,8 +18533,8 @@
         "academic_units": "3.0 AU",
         "school_category": "Aerospace Engineering Year 1",
         "exam": {
-            "date": "30 November 2026",
-            "day": "Monday",
+            "date": "5 May 2027",
+            "day": "Wednesday",
             "time": "9.00 am",
             "duration": "2 hr 30 min"
         },
@@ -18949,8 +18954,8 @@
         "academic_units": "3.0 AU",
         "school_category": "Aerospace Engineering Year 1",
         "exam": {
-            "date": "28 November 2026",
-            "day": "Saturday",
+            "date": "4 May 2027",
+            "day": "Tuesday",
             "time": "9.00 am",
             "duration": "2 hr 30 min"
         },
@@ -19443,7 +19448,12 @@
         "title": "ENGINEERING MATERIALS & MANUFACTURING PROCESSES",
         "academic_units": "3.0 AU",
         "school_category": "Aerospace Engineering Year 1",
-        "exam": null,
+        "exam": {
+            "date": "29 April 2027",
+            "day": "Thursday",
+            "time": "9.00 am",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "23167",
@@ -19749,7 +19759,12 @@
         "title": "MATHEMATICS 2",
         "academic_units": "3.0 AU",
         "school_category": "Aerospace Engineering Year 1",
-        "exam": null,
+        "exam": {
+            "date": "27 April 2027",
+            "day": "Tuesday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "23375",

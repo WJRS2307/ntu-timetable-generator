@@ -10943,7 +10943,12 @@
         "title": "INTRODUCTION TO ECOLOGY*~",
         "academic_units": "3.0 AU",
         "school_category": "Biomedical Sciences Year 2",
-        "exam": null,
+        "exam": {
+            "date": "27 April 2027",
+            "day": "Tuesday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "79701",

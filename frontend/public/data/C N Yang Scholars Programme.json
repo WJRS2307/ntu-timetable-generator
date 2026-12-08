@@ -320,7 +320,12 @@
         "title": "MATHEMATICS II",
         "academic_units": "4.0 AU",
         "school_category": "C N Yang Scholars Programme",
-        "exam": null,
+        "exam": {
+            "date": "27 April 2027",
+            "day": "Tuesday",
+            "time": "1.00 pm",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "70101",

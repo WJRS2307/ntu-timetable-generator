@@ -11126,7 +11126,12 @@
         "title": "STATISTICS I*~",
         "academic_units": "4.0 AU",
         "school_category": "Data Science & Artificial Intelligence Year 2",
-        "exam": null,
+        "exam": {
+            "date": "30 April 2027",
+            "day": "Friday",
+            "time": "2.30 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70586",
@@ -11501,7 +11506,12 @@
         "title": "STATISTICS II*~",
         "academic_units": "4.0 AU",
         "school_category": "Data Science & Artificial Intelligence Year 2",
-        "exam": null,
+        "exam": {
+            "date": "28 April 2027",
+            "day": "Wednesday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70605",
@@ -12093,7 +12103,12 @@
         "title": "DATA ANALYSIS WITH COMPUTER*~",
         "academic_units": "3.0 AU",
         "school_category": "Data Science & Artificial Intelligence Year 2",
-        "exam": null,
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "1.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70621",
@@ -12218,7 +12233,12 @@
         "title": "BASIC OPTIMIZATION*~",
         "academic_units": "4.0 AU",
         "school_category": "Data Science & Artificial Intelligence Year 2",
-        "exam": null,
+        "exam": {
+            "date": "4 May 2027",
+            "day": "Tuesday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70636",
@@ -14811,9 +14831,9 @@
         "academic_units": "3.0 AU",
         "school_category": "Data Science & Artificial Intelligence Year 2",
         "exam": {
-            "date": "23 November 2026",
-            "day": "Monday",
-            "time": "1.00 pm",
+            "date": "27 April 2027",
+            "day": "Tuesday",
+            "time": "9.00 am",
             "duration": "2 hr"
         },
         "indexes": [
@@ -16320,7 +16340,12 @@
         "title": "SOFTWARE ENGINEERING~",
         "academic_units": "3.0 AU",
         "school_category": "Data Science & Artificial Intelligence Year 2",
-        "exam": null,
+        "exam": {
+            "date": "26 April 2027",
+            "day": "Monday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "10263",
@@ -17365,9 +17390,9 @@
         "academic_units": "3.0 AU",
         "school_category": "Data Science & Artificial Intelligence Year 2",
         "exam": {
-            "date": "25 November 2026",
-            "day": "Wednesday",
-            "time": "1.00 pm",
+            "date": "29 April 2027",
+            "day": "Thursday",
+            "time": "5.00 pm",
             "duration": "2 hr"
         },
         "indexes": [
@@ -18458,7 +18483,12 @@
         "title": "MACHINE LEARNING",
         "academic_units": "3.0 AU",
         "school_category": "Data Science & Artificial Intelligence Year 2",
-        "exam": null,
+        "exam": {
+            "date": "27 April 2027",
+            "day": "Tuesday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "10240",
@@ -18504,7 +18534,12 @@
         "title": "DATA ANALYTICS & MINING",
         "academic_units": "3.0 AU",
         "school_category": "Data Science & Artificial Intelligence Year 2",
-        "exam": null,
+        "exam": {
+            "date": "4 May 2027",
+            "day": "Tuesday",
+            "time": "1.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "10241",
@@ -18550,7 +18585,12 @@
         "title": "PROBABILITY & STATISTICS",
         "academic_units": "4.0 AU",
         "school_category": "Data Science & Artificial Intelligence Year 2",
-        "exam": null,
+        "exam": {
+            "date": "3 May 2027",
+            "day": "Monday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "10005",
@@ -18597,8 +18637,8 @@
         "academic_units": "3.0 AU",
         "school_category": "Data Science & Artificial Intelligence Year 2",
         "exam": {
-            "date": "26 November 2026",
-            "day": "Thursday",
+            "date": "27 April 2027",
+            "day": "Tuesday",
             "time": "1.00 pm",
             "duration": "2 hr"
         },

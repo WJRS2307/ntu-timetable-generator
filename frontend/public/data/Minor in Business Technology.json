@@ -4,7 +4,12 @@
         "title": "MODELS*~",
         "academic_units": "4.0 AU",
         "school_category": "Minor in Business Technology",
-        "exam": null,
+        "exam": {
+            "date": "26 April 2027",
+            "day": "Monday",
+            "time": "1.00 pm",
+            "duration": "3 hr"
+        },
         "indexes": [
             {
                 "index_number": "00187",
@@ -496,7 +501,12 @@
         "title": "FINANCIAL MODELLING~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Business Technology",
-        "exam": null,
+        "exam": {
+            "date": "30 April 2027",
+            "day": "Friday",
+            "time": "2.30 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "00310",
@@ -547,7 +557,12 @@
         "title": "BLOCKCHAIN & AI IN FINANCE~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Business Technology",
-        "exam": null,
+        "exam": {
+            "date": "3 May 2027",
+            "day": "Monday",
+            "time": "1.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "00350",
@@ -844,7 +859,12 @@
         "title": "FINANCIAL & RISK ANALYTICS I*~",
         "academic_units": "3.0 AU",
         "school_category": "Minor in Business Technology",
-        "exam": null,
+        "exam": {
+            "date": "26 April 2027",
+            "day": "Monday",
+            "time": "1.00 pm",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "00380",

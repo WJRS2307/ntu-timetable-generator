@@ -975,7 +975,12 @@
         "title": "INTRODUCTION TO ECOLOGY*~",
         "academic_units": "3.0 AU",
         "school_category": "Environmental Earth Systems Science (ECO) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "27 April 2027",
+            "day": "Tuesday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "79701",
@@ -1035,7 +1040,12 @@
         "title": "THE URBAN ENVIRONMENT: ISSUES, ASSESSMENT, & MANAGEMENT*~",
         "academic_units": "3.0 AU",
         "school_category": "Environmental Earth Systems Science (ECO) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "3 May 2027",
+            "day": "Monday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "79702",
@@ -1087,7 +1097,12 @@
         "title": "DATA ANALYSIS WITH COMPUTER*~",
         "academic_units": "3.0 AU",
         "school_category": "Environmental Earth Systems Science (ECO) Year 2",
-        "exam": null,
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "1.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "70621",

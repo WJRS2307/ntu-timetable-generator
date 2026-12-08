@@ -1980,7 +1980,12 @@
         "title": "INVESTMENTS~",
         "academic_units": "3.0 AU",
         "school_category": "Applied Computing In Finance Year 4",
-        "exam": null,
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "1.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "00210",
@@ -2124,7 +2129,12 @@
         "title": "DERIVATIVE SECURITIES & HEDGING STRATEGIES~",
         "academic_units": "3.0 AU",
         "school_category": "Applied Computing In Finance Year 4",
-        "exam": null,
+        "exam": {
+            "date": "29 April 2027",
+            "day": "Thursday",
+            "time": "1.00 pm",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "00242",
@@ -2400,7 +2410,12 @@
         "title": "ALTERNATIVE INVESTMENTS~",
         "academic_units": "3.0 AU",
         "school_category": "Applied Computing In Finance Year 4",
-        "exam": null,
+        "exam": {
+            "date": "6 May 2027",
+            "day": "Thursday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "00320",
@@ -2451,7 +2466,12 @@
         "title": "GENERATIVE AI & FINANCE~",
         "academic_units": "3.0 AU",
         "school_category": "Applied Computing In Finance Year 4",
-        "exam": null,
+        "exam": {
+            "date": "29 April 2027",
+            "day": "Thursday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "00182",
@@ -2502,7 +2522,12 @@
         "title": "FUTURES, OPTIONS, & FINANCIAL MARKETS*~",
         "academic_units": "3.0 AU",
         "school_category": "Applied Computing In Finance Year 4",
-        "exam": null,
+        "exam": {
+            "date": "4 May 2027",
+            "day": "Tuesday",
+            "time": "9.00 am",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "00375",
@@ -2574,7 +2599,12 @@
         "title": "FINANCIAL & RISK ANALYTICS I*~",
         "academic_units": "3.0 AU",
         "school_category": "Applied Computing In Finance Year 4",
-        "exam": null,
+        "exam": {
+            "date": "26 April 2027",
+            "day": "Monday",
+            "time": "1.00 pm",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "00380",
@@ -5072,8 +5102,8 @@
         "academic_units": "3.0 AU",
         "school_category": "Applied Computing In Finance Year 4",
         "exam": {
-            "date": "26 November 2026",
-            "day": "Thursday",
+            "date": "27 April 2027",
+            "day": "Tuesday",
             "time": "1.00 pm",
             "duration": "2 hr"
         },
@@ -6129,7 +6159,12 @@
         "title": "MACHINE LEARNING~",
         "academic_units": "3.0 AU",
         "school_category": "Applied Computing In Finance Year 4",
-        "exam": null,
+        "exam": {
+            "date": "26 April 2027",
+            "day": "Monday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "10502",
@@ -6175,7 +6210,12 @@
         "title": "NEURAL NETWORK & DEEP LEARNING~",
         "academic_units": "3.0 AU",
         "school_category": "Applied Computing In Finance Year 4",
-        "exam": null,
+        "exam": {
+            "date": "3 May 2027",
+            "day": "Monday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "10503",
@@ -6221,7 +6261,12 @@
         "title": "DISTRIBUTED SYSTEMS~",
         "academic_units": "3.0 AU",
         "school_category": "Applied Computing In Finance Year 4",
-        "exam": null,
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "10519",

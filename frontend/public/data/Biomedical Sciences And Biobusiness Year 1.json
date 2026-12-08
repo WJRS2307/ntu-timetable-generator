@@ -4,7 +4,12 @@
         "title": "BIOCHEMISTRY I*~",
         "academic_units": "3.0 AU",
         "school_category": "Biomedical Sciences And Biobusiness Year 1",
-        "exam": null,
+        "exam": {
+            "date": "3 May 2027",
+            "day": "Monday",
+            "time": "1.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "08514",
@@ -172,7 +177,12 @@
         "title": "PRINCIPLES OF GENETICS*~#",
         "academic_units": "3.0 AU",
         "school_category": "Biomedical Sciences And Biobusiness Year 1",
-        "exam": null,
+        "exam": {
+            "date": "4 May 2027",
+            "day": "Tuesday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "08534",
@@ -226,7 +236,12 @@
         "title": "MOLECULAR & CELL BIOLOGY I*~#",
         "academic_units": "3.0 AU",
         "school_category": "Biomedical Sciences And Biobusiness Year 1",
-        "exam": null,
+        "exam": {
+            "date": "30 April 2027",
+            "day": "Friday",
+            "time": "2.30 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "08554",
@@ -372,7 +387,12 @@
         "title": "RNA STRUCTURES & RNA BASED DRUG DEVELOPMENT*~",
         "academic_units": "3.0 AU",
         "school_category": "Biomedical Sciences And Biobusiness Year 1",
-        "exam": null,
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "9.00 am",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "08641",
@@ -394,7 +414,12 @@
         "title": "DRUG DISCOVERY & DEVELOPMENT BIOTECHNOLOGY*~",
         "academic_units": "3.0 AU",
         "school_category": "Biomedical Sciences And Biobusiness Year 1",
-        "exam": null,
+        "exam": {
+            "date": "30 April 2027",
+            "day": "Friday",
+            "time": "9.00 am",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "08672",

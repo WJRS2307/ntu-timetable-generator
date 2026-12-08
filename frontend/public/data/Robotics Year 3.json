@@ -817,7 +817,12 @@
         "title": "MECHANICS & MODELLING OF ROBOT MANIPULATORS",
         "academic_units": "3.0 AU",
         "school_category": "Robotics Year 3",
-        "exam": null,
+        "exam": {
+            "date": "28 April 2027",
+            "day": "Wednesday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "23395",
@@ -847,7 +852,12 @@
         "title": "CLASSICAL CONTROL THEORY FOR ROBOTIC APPLICATIONS",
         "academic_units": "3.0 AU",
         "school_category": "Robotics Year 3",
-        "exam": null,
+        "exam": {
+            "date": "3 May 2027",
+            "day": "Monday",
+            "time": "9.00 am",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "23215",
@@ -1189,7 +1199,12 @@
         "title": "MATHEMATICS 2",
         "academic_units": "3.0 AU",
         "school_category": "Robotics Year 3",
-        "exam": null,
+        "exam": {
+            "date": "27 April 2027",
+            "day": "Tuesday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "23375",

@@ -4,7 +4,12 @@
         "title": "BIOCHEMISTRY I*~",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences Year 1",
-        "exam": null,
+        "exam": {
+            "date": "3 May 2027",
+            "day": "Monday",
+            "time": "1.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "08511",
@@ -617,7 +622,12 @@
         "title": "PRINCIPLES OF GENETICS*~#",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences Year 1",
-        "exam": null,
+        "exam": {
+            "date": "4 May 2027",
+            "day": "Tuesday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "08531",
@@ -1076,7 +1086,12 @@
         "title": "MOLECULAR & CELL BIOLOGY I*~#",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences Year 1",
-        "exam": null,
+        "exam": {
+            "date": "30 April 2027",
+            "day": "Friday",
+            "time": "2.30 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "08551",
@@ -1988,7 +2003,12 @@
         "title": "FOUNDATIONS OF CHEMISTRY II",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences Year 1",
-        "exam": null,
+        "exam": {
+            "date": "27 April 2027",
+            "day": "Tuesday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "08501",
@@ -2706,7 +2726,12 @@
         "title": "DISCOVERY & DEVELOPMENT OF THERAPEUTIC ANTIBODIES~",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences Year 1",
-        "exam": null,
+        "exam": {
+            "date": "6 May 2027",
+            "day": "Thursday",
+            "time": "1.00 pm",
+            "duration": "2 hr"
+        },
         "indexes": [
             {
                 "index_number": "08699",
