@@ -148,13 +148,16 @@ def search_courses(acadsem, keyword):
     return parse_html(response.text, "Other Courses")
 
 def scrape_unlisted_courses(acadsem, known_codes):
-    """Finds courses that no programme lists by searching each course code prefix (SC, CC, ...)."""
-    prefixes = sorted({code[:2] for code in known_codes if re.match(r'^[A-Z]{2}\d', code)})
+    """Finds courses that no programme lists, using NTU's course code search.
+
+    The search matches any part of a course code, and every code contains a digit,
+    so searching for each digit 0-9 returns every course NTU offers this semester.
+    """
     extra = {}
-    for prefix in prefixes:
-        for course in search_courses(acadsem, prefix):
+    for digit in "0123456789":
+        for course in search_courses(acadsem, digit):
             code = course['course_code']
-            if code.startswith(prefix) and code not in known_codes and code not in extra:
+            if code and code not in known_codes and code not in extra:
                 extra[code] = course
     print(f"  -> Found {len(extra)} courses that are not listed under any programme.")
     return sorted(extra.values(), key=lambda c: c['course_code'])
