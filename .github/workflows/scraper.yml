@@ -7,6 +7,10 @@ on:
   
   workflow_dispatch:
 
+# The commit step pushes refreshed data back to the repo, which needs write access.
+permissions:
+  contents: write
+
 jobs:
   scrape-and-update:
     runs-on: ubuntu-latest
