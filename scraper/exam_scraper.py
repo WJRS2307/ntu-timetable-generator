@@ -8,21 +8,25 @@ import re
 MAIN_URL = "https://wish.wis.ntu.edu.sg/webexe/owa/exam_timetable_und.MainSubmit"
 DETAIL_URL = "https://wish.wis.ntu.edu.sg/webexe/owa/exam_timetable_und.Get_detail"
 
-def get_target_ay_string():
-    now = datetime.datetime.now()
-    year = now.year
-    month = now.month
+CLASS_SCHEDULE_URL = "https://wish.wis.ntu.edu.sg/webexe/owa/aus_schedule.main"
 
-    if month >= 8:
-        sem = 1
-        acad_yr_start = year
-    elif month <= 5:
-        sem = 2
-        acad_yr_start = year - 1
+def get_target_ay_string():
+    """Targets the same semester as the class schedule scraper, e.g. '2026;2' -> 'AY2026-27 SEM 2'.
+
+    Guessing from today's month picked Sem 1 in December, after NTU had already
+    moved the class schedule to Sem 2.
+    """
+    response = requests.get(CLASS_SCHEDULE_URL)
+    soup = BeautifulSoup(response.text, 'html.parser')
+    acadsem_select = soup.find('select', {'name': 'acadsem'})
+    match = re.match(r'^(\d{4});(\d)$', acadsem_select.find('option')['value']) if acadsem_select else None
+    if match:
+        acad_yr_start, sem = int(match.group(1)), match.group(2)
     else:
-        # Jun-Jul (summer), target upcoming Sem 1
-        sem = 1
-        acad_yr_start = year
+        now = datetime.datetime.now()
+        acad_yr_start = now.year if now.month >= 6 else now.year - 1
+        sem = 1 if now.month >= 6 else 2
+        print("Could not read the class schedule semester. Guessing from today's date.")
 
     next_yr = str(acad_yr_start + 1)[-2:]
     return f"AY{acad_yr_start}-{next_yr} SEM {sem}"
