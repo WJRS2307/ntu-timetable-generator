@@ -24,6 +24,14 @@ const getCurrentSemesterString = () => {
 
 const generateId = () => Math.random().toString(36).substring(2, 10);
 
+// Courses that NTU only lists under its course code search (e.g. many major prescribed
+// electives) aren't in any programme file, so they're always loaded on top of the chosen programmes.
+const fetchOtherCourses = () =>
+  fetch('/data/Other Courses.json')
+    .then(res => (res.ok ? res.json() : []))
+    .then(courses => (Array.isArray(courses) ? courses : []))
+    .catch(() => []);
+
 function PlannerScreen({ courseData, setCourseData, selectedIndexes, setSelectedIndexes, planName, setPlanName }) {
   const { id } = useParams();
   const navigate = useNavigate();
@@ -49,7 +57,7 @@ function PlannerScreen({ courseData, setCourseData, selectedIndexes, setSelected
       setSelectedIndexes(data.indexes || []);
 
       if (courseData.length === 0 && data.subjects && data.subjects.length > 0) {
-        const fetchPromises = data.subjects.map(sub => fetch(`/data/${sub.file}`).then(res => res.json()));
+        const fetchPromises = [...data.subjects.map(sub => fetch(`/data/${sub.file}`).then(res => res.json())), fetchOtherCourses()];
         Promise.all(fetchPromises)
           .then(results => {
             const combined = results.flat();
@@ -265,6 +273,7 @@ function App() {
       const fetchPromises = selectedSubjects.map(filename => {
         return fetch(`/data/${filename}`).then(res => res.json());
       });
+      fetchPromises.push(fetchOtherCourses());
       const results = await Promise.all(fetchPromises);
       const combined = results.flat();
       const uniqueCourses = Array.from(new Map(combined.map(c => [c.course_code, c])).values());

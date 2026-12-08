@@ -127,6 +127,38 @@ def scrape_subject(acadsem, subject_code, subject_name):
     response = requests.post(POST_URL, data=data)
     return parse_html(response.text, subject_name)
 
+# Courses that are only listed under the course code search (e.g. many major
+# prescribed electives) are saved here. The frontend always loads this file.
+EXTRA_COURSES_FILE = "Other Courses.json"
+
+def search_courses(acadsem, keyword):
+    data = {
+        'acadsem': acadsem,
+        'r_course_yr': '',
+        'r_subj_code': keyword,
+        'r_search_type': 'F',
+        'boption': 'Search',
+        'staff_access': 'false'
+    }
+
+    time.sleep(1) # Be polite to NTU servers!
+    print(f"Searching course codes for: {keyword}")
+
+    response = requests.post(POST_URL, data=data)
+    return parse_html(response.text, "Other Courses")
+
+def scrape_unlisted_courses(acadsem, known_codes):
+    """Finds courses that no programme lists by searching each course code prefix (SC, CC, ...)."""
+    prefixes = sorted({code[:2] for code in known_codes if re.match(r'^[A-Z]{2}\d', code)})
+    extra = {}
+    for prefix in prefixes:
+        for course in search_courses(acadsem, prefix):
+            code = course['course_code']
+            if code.startswith(prefix) and code not in known_codes and code not in extra:
+                extra[code] = course
+    print(f"  -> Found {len(extra)} courses that are not listed under any programme.")
+    return sorted(extra.values(), key=lambda c: c['course_code'])
+
 def sanitize_filename(name):
     # Remove invalid Windows filename characters
     return re.sub(r'[<>:"/\\|?*]', '_', name).strip()
@@ -148,10 +180,12 @@ def main():
         os.makedirs(data_dir, exist_ok=True)
         
         subject_catalog = []
+        known_codes = set()
         
         for subject in subjects:
             courses_in_subject = scrape_subject(acadsem, subject['code'], subject['name'])
             print(f"  -> Extracted {len(courses_in_subject)} courses.")
+            known_codes.update(c['course_code'] for c in courses_in_subject)
             
             # Save individual JSON file
             clean_name = sanitize_filename(subject['name'])
@@ -168,6 +202,10 @@ def main():
             })
             
         print(f"\\nFinished! Extracted {len(subject_catalog)} subjects.")
+
+        extra_courses = scrape_unlisted_courses(acadsem, known_codes)
+        with open(os.path.join(data_dir, EXTRA_COURSES_FILE), "w", encoding="utf-8") as f:
+            json.dump(extra_courses, f, indent=4)
         
         # Save master catalog
         catalog_path = os.path.join(data_dir, "subjects.json")
