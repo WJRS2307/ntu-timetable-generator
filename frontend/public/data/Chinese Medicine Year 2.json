@@ -381,6 +381,49 @@
         ]
     },
     {
+        "course_code": "BS3104",
+        "title": "PATHOLOGY",
+        "academic_units": "3.0 AU",
+        "school_category": "Chinese Medicine Year 2",
+        "exam": {
+            "date": "29 April 2027",
+            "day": "Thursday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
+        "indexes": [
+            {
+                "index_number": "08650",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "LT18",
+                        "remark": "Teaching Wk1-6,8,9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "THU",
+                        "time": "1430-1720",
+                        "venue": "LT8",
+                        "remark": "Teaching Wk7"
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "BS3355",
         "title": "UAEB WORKSHOP (SERIES I) - HOW TO MAKE A PEPTIDE?~",
         "academic_units": "3.0 AU",

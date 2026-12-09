@@ -1182,6 +1182,52 @@
         ]
     },
     {
+        "course_code": "CM4011",
+        "title": "ADVANCED ANALYTICAL CHEMISTRY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Renaissance Engineering (CBE) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "58069",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "SPMS-LT2",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1630-1720",
+                        "venue": "SPMS-LT3",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "EG1001",
         "title": "ENGINEERS IN SOCIETY",
         "academic_units": "2.0 AU",

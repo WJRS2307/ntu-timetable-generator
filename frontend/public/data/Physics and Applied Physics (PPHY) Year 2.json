@@ -16487,6 +16487,57 @@
         ]
     },
     {
+        "course_code": "PH3502",
+        "title": "DYNAMICAL SYSTEM THEORY WITH CHAOS & FRACTALS*~",
+        "academic_units": "4.0 AU",
+        "school_category": "Physics and Applied Physics (PPHY) Year 2",
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "9.00 am",
+            "duration": "2 hr 30 min"
+        },
+        "indexes": [
+            {
+                "index_number": "70825",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "WED",
+                        "time": "1330-1420",
+                        "venue": "SPMS-TR5",
+                        "remark": ""
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "SPMS-TR5",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "WED",
+                        "time": "1430-1520",
+                        "venue": "SPMS-TR5",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "PH4404",
         "title": "NANOSCALE PHYSICS*~",
         "academic_units": "3.0 AU",
