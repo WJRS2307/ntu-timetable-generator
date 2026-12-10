@@ -717,6 +717,43 @@
                         "remark": "Teaching Wk2-9,11-13"
                     }
                 ]
+            },
+            {
+                "index_number": "55056",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "TCT-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "C21",
+                        "day": "MON",
+                        "time": "1230-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "C21",
+                        "day": "MON",
+                        "time": "1230-1320",
+                        "venue": "CBE-SR2",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
             }
         ]
     },

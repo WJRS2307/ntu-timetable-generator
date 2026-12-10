@@ -13487,6 +13487,136 @@
         "exam": null,
         "indexes": [
             {
+                "index_number": "18308",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "GP6",
+                        "day": "MON",
+                        "time": "1530-1720",
+                        "venue": "TR+2",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18314",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "GP29",
+                        "day": "FRI",
+                        "time": "1530-1720",
+                        "venue": "TR+2",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18323",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "GP15",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "CSKL9",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18324",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "GP16",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "CSKL8",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18327",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "GP19",
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "TR+2",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18328",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "GP20",
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "CSKL6",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18329",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "GP21",
+                        "day": "FRI",
+                        "time": "0930-1120",
+                        "venue": "TR+6",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18330",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "GP25",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "CSKL7",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18331",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "GP26",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "CSKL7",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18332",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "GP2",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "TR+6",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
                 "index_number": "18333",
                 "lessons": [
                     {
@@ -13495,6 +13625,19 @@
                         "day": "MON",
                         "time": "1230-1420",
                         "venue": "TR+31",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18334",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "GP5",
+                        "day": "MON",
+                        "time": "1530-1720",
+                        "venue": "TR+1",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -13534,6 +13677,19 @@
                         "day": "TUE",
                         "time": "1130-1320",
                         "venue": "TR+6",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18338",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "GP11",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "CSKL6",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -13630,6 +13786,19 @@
                 ]
             },
             {
+                "index_number": "18348",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "GP24",
+                        "day": "FRI",
+                        "time": "1130-1320",
+                        "venue": "TR+2",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
                 "index_number": "18349",
                 "lessons": [
                     {
@@ -13651,6 +13820,19 @@
                         "day": "THU",
                         "time": "1330-1520",
                         "venue": "CSKL7",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18351",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "GP27",
+                        "day": "FRI",
+                        "time": "1530-1720",
+                        "venue": "CSKL6",
                         "remark": "Teaching Wk2-13"
                     }
                 ]
@@ -13703,6 +13885,45 @@
                         "day": "THU",
                         "time": "1630-1820",
                         "venue": "CSKL7",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18358",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "GP7",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "CSKL9",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18359",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "GP8",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "TR+31",
+                        "remark": "Teaching Wk2-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "18361",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "GP13",
+                        "day": "WED",
+                        "time": "1230-1420",
+                        "venue": "CSKL6",
                         "remark": "Teaching Wk2-13"
                     }
                 ]

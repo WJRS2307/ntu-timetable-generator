@@ -3922,6 +3922,36 @@
         ]
     },
     {
+        "course_code": "AC1103",
+        "title": "ACCOUNTING I",
+        "academic_units": "4.0 AU",
+        "school_category": "Accountancy And Business (GA) Year 1",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00002",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0830-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "0830-1220",
+                        "venue": "S4-SR14",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "AC1104",
         "title": "ACCOUNTING II",
         "academic_units": "4.0 AU",
