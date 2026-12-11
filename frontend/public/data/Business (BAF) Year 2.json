@@ -2437,6 +2437,36 @@
         ]
     },
     {
+        "course_code": "BA2215",
+        "title": "VIBE CODING FOR ALGORITHMIC TRADING~",
+        "academic_units": "3.0 AU",
+        "school_category": "Business (BAF) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "00188",
+                "lessons": [
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "ABS-SR4",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "SEM",
+                        "group": "1",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "BC2406",
         "title": "ANALYTICS I: VISUAL & PREDICTIVE TECHNIQUES*~",
         "academic_units": "4.0 AU",

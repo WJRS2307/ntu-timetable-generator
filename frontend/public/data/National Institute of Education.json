@@ -846,6 +846,36 @@
         ]
     },
     {
+        "course_code": "AAL28E",
+        "title": "IDENTITIES IN A DIVERSE WORLD*~",
+        "academic_units": "3.0 AU",
+        "school_category": "National Institute of Education",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39321",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "FRI",
+                        "time": "1530-1720",
+                        "venue": "NIE5-1-501",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "FRI",
+                        "time": "1730-1820",
+                        "venue": "NIE5-1-501",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "AAM18G",
         "title": "HISTORY OF MATHEMATICS I~",
         "academic_units": "3.0 AU",
@@ -1485,6 +1515,28 @@
                         "day": "TUE",
                         "time": "1430-1720",
                         "venue": "NIE7-01-07",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "AGE08D",
+        "title": "DESIGNING LEARNING ENVIRONMENTS WITH THE INTERNET OF THINGS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "National Institute of Education",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "39322",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "TUE",
+                        "time": "1430-1720",
+                        "venue": "NIE3-02-27",
                         "remark": ""
                     }
                 ]
