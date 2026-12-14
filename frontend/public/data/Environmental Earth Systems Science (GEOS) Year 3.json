@@ -8390,6 +8390,57 @@
         ]
     },
     {
+        "course_code": "CV2014",
+        "title": "GEOTECHNICAL ENGINEERING",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science (GEOS) Year 3",
+        "exam": {
+            "date": "28 April 2027",
+            "day": "Wednesday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
+        "indexes": [
+            {
+                "index_number": "28075",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "LT8",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV5",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "TRX44",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "CV5",
+                        "day": "THU",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "ES0001",
         "title": "THE PHYSICAL ENVIRONMENTS OF SINGAPORE*~",
         "academic_units": "3.0 AU",

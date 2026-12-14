@@ -4108,63 +4108,6 @@
         ]
     },
     {
-        "course_code": "DT5003",
-        "title": "DIGITAL PAINTING*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Art, Design & Media (ADM) Year 1",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "63165",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "THU",
-                        "time": "1330-1620",
-                        "venue": "ART-B1-05F",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "63166",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G02",
-                        "day": "WED",
-                        "time": "1630-1920",
-                        "venue": "ART-B1-05F",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DT5004",
-        "title": "FUNDAMENTALS OF IMMERSIVE 360 DEGREES & VR EXPERIENCES*~",
-        "academic_units": "3.0 AU",
-        "school_category": "Art, Design & Media (ADM) Year 1",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "63167",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "THU",
-                        "time": "1330-1620",
-                        "venue": "ART-B1-05G",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
         "course_code": "DV2003",
         "title": "BEYOND THE LOGO: INTRODUCTION TO BRANDING*~#",
         "academic_units": "3.0 AU",
@@ -4250,7 +4193,15 @@
                         "day": "THU",
                         "time": "1030-1220",
                         "venue": "TR+2",
-                        "remark": "Teaching Wk3-13"
+                        "remark": "Teaching Wk3-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "GP1",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -4263,7 +4214,15 @@
                         "day": "THU",
                         "time": "1330-1520",
                         "venue": "TR+32",
-                        "remark": "Teaching Wk3-13"
+                        "remark": "Teaching Wk3-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "GP2",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

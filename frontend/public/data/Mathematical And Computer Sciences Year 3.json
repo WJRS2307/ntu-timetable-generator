@@ -41,7 +41,15 @@
                         "day": "TUE",
                         "time": "0930-1120",
                         "venue": "CSKL9",
-                        "remark": "Teaching Wk2-13"
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "GP7",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -54,7 +62,15 @@
                         "day": "TUE",
                         "time": "0930-1120",
                         "venue": "TR+31",
-                        "remark": "Teaching Wk2-13"
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "GP8",
+                        "day": "TUE",
+                        "time": "0930-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             },
@@ -67,7 +83,15 @@
                         "day": "THU",
                         "time": "1330-1520",
                         "venue": "CSKL9",
-                        "remark": "Teaching Wk2-13"
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "GP17",
+                        "day": "THU",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }
@@ -1939,7 +1963,7 @@
                         "group": "LE",
                         "day": "TUE",
                         "time": "1030-1120",
-                        "venue": "SPMS-TR+19",
+                        "venue": "SPMS-TR+18",
                         "remark": "Teaching Wk1-9,11-13"
                     },
                     {
@@ -1947,7 +1971,7 @@
                         "group": "LE",
                         "day": "THU",
                         "time": "1230-1420",
-                        "venue": "SPMS-TR+19",
+                        "venue": "SPMS-TR+18",
                         "remark": "Teaching Wk1-9,11-13"
                     },
                     {
@@ -1963,7 +1987,7 @@
                         "group": "T",
                         "day": "TUE",
                         "time": "1130-1220",
-                        "venue": "SPMS-TR+19",
+                        "venue": "SPMS-TR+18",
                         "remark": "Teaching Wk1-9,11-13"
                     },
                     {
@@ -2292,6 +2316,73 @@
                         "time": "1030-1120",
                         "venue": "ONLINE",
                         "remark": "Teaching Wk10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MH4602",
+        "title": "DYNAMICAL SYSTEMS*~",
+        "academic_units": "4.0 AU",
+        "school_category": "Mathematical And Computer Sciences Year 3",
+        "exam": {
+            "date": "4 May 2027",
+            "day": "Tuesday",
+            "time": "5.00 pm",
+            "duration": "2 hr"
+        },
+        "indexes": [
+            {
+                "index_number": "70687",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "0930-1020",
+                        "venue": "SPMS-TR+8",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "SPMS-TR+8",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1530-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "THU",
+                        "time": "1030-1120",
+                        "venue": "SPMS-TR+8",
+                        "remark": "Teaching Wk1-9,11-13"
                     }
                 ]
             }
