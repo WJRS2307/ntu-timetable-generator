@@ -816,6 +816,51 @@
                         "remark": "Teaching Wk2,4,6,8,10,12"
                     }
                 ]
+            },
+            {
+                "index_number": "10346",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL3",
+                        "day": "FRI",
+                        "time": "1630-1820",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL3",
+                        "day": "FRI",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "TUE",
+                        "time": "1330-1420",
+                        "venue": "LT1A",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SCEL",
+                        "day": "TUE",
+                        "time": "1330-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "TEL1",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk2,4,6,8,10,12"
+                    }
+                ]
             }
         ]
     },

@@ -293,57 +293,6 @@
         ]
     },
     {
-        "course_code": "HW0288",
-        "title": "ENGINEERING COMMUNICATION",
-        "academic_units": "2.0 AU",
-        "school_category": "Electrical & Electronic Engineering (EEE)(PartTime) Year 4",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "26506",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "MAPT1",
-                        "day": "THU",
-                        "time": "1900-2050",
-                        "venue": "ONLINE",
-                        "remark": "Teaching Wk10"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "MAPT1",
-                        "day": "THU",
-                        "time": "1900-2050",
-                        "venue": "LHN-TR+18",
-                        "remark": "Teaching Wk2-9,11-13"
-                    }
-                ]
-            },
-            {
-                "index_number": "26507",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "MAPT2",
-                        "day": "THU",
-                        "time": "1900-2050",
-                        "venue": "ONLINE",
-                        "remark": "Teaching Wk10"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "MAPT2",
-                        "day": "THU",
-                        "time": "1900-2050",
-                        "venue": "LHN-TR+20",
-                        "remark": "Teaching Wk2-9,11-13"
-                    }
-                ]
-            }
-        ]
-    },
-    {
         "course_code": "IE4001",
         "title": "SOFTWARE ENGINEERING*~",
         "academic_units": "3.0 AU",
@@ -515,15 +464,7 @@
                         "day": "THU",
                         "time": "1900-2150",
                         "venue": "LAB",
-                        "remark": "Teaching Wk8,9,11-13"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "EPLE",
-                        "day": "THU",
-                        "time": "1900-2150",
-                        "venue": "ONLINE",
-                        "remark": "Teaching Wk10"
+                        "remark": "Teaching Wk8-13"
                     },
                     {
                         "type": "LEC/STUDIO",
@@ -558,7 +499,7 @@
                         "day": "FRI",
                         "time": "1900-2150",
                         "venue": "TR+63",
-                        "remark": "Teaching Wk1,2,4-13"
+                        "remark": "Teaching Wk1-9,11-13"
                     },
                     {
                         "type": "LEC/STUDIO",
@@ -566,7 +507,7 @@
                         "day": "FRI",
                         "time": "1900-2150",
                         "venue": "ONLINE",
-                        "remark": "Teaching Wk3"
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

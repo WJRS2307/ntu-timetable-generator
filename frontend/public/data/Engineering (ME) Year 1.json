@@ -19736,51 +19736,6 @@
                 ]
             },
             {
-                "index_number": "70568",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "ONLINE",
-                        "remark": "Teaching Wk10"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "LT1",
-                        "remark": "Teaching Wk1-9,11-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "MON",
-                        "time": "1230-1320",
-                        "venue": "SPMS-TR+13",
-                        "remark": "Teaching Wk2,3,5,6,8,11,13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "MON",
-                        "time": "1230-1320",
-                        "venue": "ONLINE",
-                        "remark": "Teaching Wk10"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "LA3",
-                        "day": "THU",
-                        "time": "1630-1820",
-                        "venue": "COMP LAB 1",
-                        "remark": "Teaching Wk4,7,9,12"
-                    }
-                ]
-            },
-            {
                 "index_number": "70569",
                 "lessons": [
                     {
@@ -19916,7 +19871,7 @@
                 ]
             },
             {
-                "index_number": "70572",
+                "index_number": "70573",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -19952,9 +19907,9 @@
                     },
                     {
                         "type": "LAB",
-                        "group": "LA3",
-                        "day": "THU",
-                        "time": "1630-1820",
+                        "group": "LA5",
+                        "day": "FRI",
+                        "time": "1130-1320",
                         "venue": "COMP LAB 1",
                         "remark": "Teaching Wk4,7,9,12"
                     }
@@ -21781,6 +21736,57 @@
                         "time": "1230-1420",
                         "venue": "ABS-04-019",
                         "remark": "Teaching Wk1-4,6,7,9,11-13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "MT1004",
+        "title": "INTRODUCTION TO METEOROLOGY & OCEANOGRAPHY*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Engineering (ME) Year 1",
+        "exam": {
+            "date": "5 May 2027",
+            "day": "Wednesday",
+            "time": "9.00 am",
+            "duration": "2 hr"
+        },
+        "indexes": [
+            {
+                "index_number": "62035",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE1",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "TCT-LT",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MS5",
+                        "day": "FRI",
+                        "time": "1430-1520",
+                        "venue": "TRX43",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "MS5",
+                        "day": "FRI",
+                        "time": "1430-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
                     }
                 ]
             }

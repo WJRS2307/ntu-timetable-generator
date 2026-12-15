@@ -16719,51 +16719,6 @@
                 ]
             },
             {
-                "index_number": "70568",
-                "lessons": [
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "ONLINE",
-                        "remark": "Teaching Wk10"
-                    },
-                    {
-                        "type": "LEC/STUDIO",
-                        "group": "LE",
-                        "day": "FRI",
-                        "time": "0930-1120",
-                        "venue": "LT1",
-                        "remark": "Teaching Wk1-9,11-13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "MON",
-                        "time": "1230-1320",
-                        "venue": "SPMS-TR+13",
-                        "remark": "Teaching Wk2,3,5,6,8,11,13"
-                    },
-                    {
-                        "type": "TUT",
-                        "group": "T1",
-                        "day": "MON",
-                        "time": "1230-1320",
-                        "venue": "ONLINE",
-                        "remark": "Teaching Wk10"
-                    },
-                    {
-                        "type": "LAB",
-                        "group": "LA3",
-                        "day": "THU",
-                        "time": "1630-1820",
-                        "venue": "COMP LAB 1",
-                        "remark": "Teaching Wk4,7,9,12"
-                    }
-                ]
-            },
-            {
                 "index_number": "70569",
                 "lessons": [
                     {
@@ -16899,7 +16854,7 @@
                 ]
             },
             {
-                "index_number": "70572",
+                "index_number": "70573",
                 "lessons": [
                     {
                         "type": "LEC/STUDIO",
@@ -16935,9 +16890,9 @@
                     },
                     {
                         "type": "LAB",
-                        "group": "LA3",
-                        "day": "THU",
-                        "time": "1630-1820",
+                        "group": "LA5",
+                        "day": "FRI",
+                        "time": "1130-1320",
                         "venue": "COMP LAB 1",
                         "remark": "Teaching Wk4,7,9,12"
                     }
@@ -19405,6 +19360,48 @@
                         "group": "PHY2",
                         "day": "TUE",
                         "time": "1430-1520",
+                        "venue": "COMP LAB 2",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "70709",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "MAS4",
+                        "day": "WED",
+                        "time": "0830-0920",
+                        "venue": "COMP LAB 1",
+                        "remark": ""
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "MAS4",
+                        "day": "WED",
+                        "time": "0930-1020",
+                        "venue": "COMP LAB 1",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "70711",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "CBC5",
+                        "day": "FRI",
+                        "time": "0830-0920",
+                        "venue": "COMP LAB 2",
+                        "remark": ""
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "CBC5",
+                        "day": "FRI",
+                        "time": "0930-1020",
                         "venue": "COMP LAB 2",
                         "remark": ""
                     }

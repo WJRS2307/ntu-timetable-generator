@@ -25342,6 +25342,96 @@
                         "remark": ""
                     }
                 ]
+            },
+            {
+                "index_number": "10238",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL1",
+                        "day": "FRI",
+                        "time": "1330-1520",
+                        "venue": "LT1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL1",
+                        "day": "FRI",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TEL2",
+                        "day": "MON",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TEL2",
+                        "day": "MON",
+                        "time": "0930-1020",
+                        "venue": "TR+9",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "TEL2",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "HWLAB1",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "10239",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL1",
+                        "day": "FRI",
+                        "time": "1330-1520",
+                        "venue": "LT1",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "SCL1",
+                        "day": "FRI",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TEL3",
+                        "day": "MON",
+                        "time": "1530-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TEL3",
+                        "day": "MON",
+                        "time": "1530-1620",
+                        "venue": "TR+19",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "TEL3",
+                        "day": "THU",
+                        "time": "0830-1020",
+                        "venue": "HPL",
+                        "remark": ""
+                    }
+                ]
             }
         ]
     },
