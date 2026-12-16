@@ -13309,7 +13309,7 @@
     },
     {
         "course_code": "HE4041",
-        "title": "COST-BENEFIT ANALYSIS*",
+        "title": "COST-BENEFIT ANALYSIS*~",
         "academic_units": "4.0 AU",
         "school_category": "Electrical & Electronic Engineering And Economics Year 2",
         "exam": {
@@ -14050,6 +14050,43 @@
                         "day": "WED",
                         "time": "1130-1220",
                         "venue": "TR+77",
+                        "remark": "Teaching Wk1-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "34063",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EELE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "LT23",
+                        "remark": "Teaching Wk1-9,11-13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EELE",
+                        "day": "WED",
+                        "time": "1330-1520",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "EE04",
+                        "day": "THU",
+                        "time": "0930-1020",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "EE04",
+                        "day": "THU",
+                        "time": "0930-1020",
+                        "venue": "TR+64",
                         "remark": "Teaching Wk1-9,11-13"
                     }
                 ]

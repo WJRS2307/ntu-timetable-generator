@@ -818,19 +818,6 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64031",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "ART-02-24B",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
                 "index_number": "64032",
                 "lessons": [
                     {
@@ -1565,6 +1552,28 @@
         ]
     },
     {
+        "course_code": "DT3000",
+        "title": "ADVANCED DRAWN ANIMATION~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63150",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "TUE",
+                        "time": "1330-1620",
+                        "venue": "ART-B1-05F",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "DT3004",
         "title": "RIGGING FOR ANIMATION*~",
         "academic_units": "3.0 AU",
@@ -1601,6 +1610,28 @@
                         "group": "G01",
                         "day": "WED",
                         "time": "1630-1920",
+                        "venue": "ART-B1-05G",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DT3012",
+        "title": "ACTING FOR ANIMATION~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63157",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "TUE",
+                        "time": "0930-1220",
                         "venue": "ART-B1-05G",
                         "remark": ""
                     }
@@ -1711,19 +1742,6 @@
                         "group": "G01",
                         "day": "FRI",
                         "time": "1330-1620",
-                        "venue": "ART-B1-05G",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
-                "index_number": "64039",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G02",
-                        "day": "FRI",
-                        "time": "1630-1920",
                         "venue": "ART-B1-05G",
                         "remark": ""
                     }
@@ -1922,6 +1940,76 @@
                         "day": "THU",
                         "time": "1830-2120",
                         "venue": "S2.2-B4-04",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DV3008",
+        "title": "VISUAL COMMUNICATION IV~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63099",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "ART-02-23B",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63100",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G02",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "ART-02-23B",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "DV3012",
+        "title": "PRODUCTION FOR GRAPHIC DESIGNERS~",
+        "academic_units": "3.0 AU",
+        "school_category": "Art, Design & Media (ADM)",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "63101",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G01",
+                        "day": "MON",
+                        "time": "1630-1920",
+                        "venue": "ART-01-02",
+                        "remark": ""
+                    }
+                ]
+            },
+            {
+                "index_number": "63102",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "G02",
+                        "day": "WED",
+                        "time": "0930-1220",
+                        "venue": "ART-02-02B",
                         "remark": ""
                     }
                 ]
