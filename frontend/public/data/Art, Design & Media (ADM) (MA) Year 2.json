@@ -16546,19 +16546,6 @@
         "exam": null,
         "indexes": [
             {
-                "index_number": "64031",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "MON",
-                        "time": "0930-1220",
-                        "venue": "ART-02-24B",
-                        "remark": ""
-                    }
-                ]
-            },
-            {
                 "index_number": "64032",
                 "lessons": [
                     {
@@ -16987,30 +16974,8 @@
         ]
     },
     {
-        "course_code": "DT3011",
-        "title": "VISUAL EFFECTS II",
-        "academic_units": "3.0 AU",
-        "school_category": "Art, Design & Media (ADM) (MA) Year 2",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "63156",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "THU",
-                        "time": "1630-1920",
-                        "venue": "ART-B1-05G",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
         "course_code": "DT3012",
-        "title": "ACTING FOR ANIMATION~",
+        "title": "ACTING FOR ANIMATION",
         "academic_units": "3.0 AU",
         "school_category": "Art, Design & Media (ADM) (MA) Year 2",
         "exam": null,
@@ -17022,30 +16987,8 @@
                         "type": "TUT",
                         "group": "G01",
                         "day": "TUE",
-                        "time": "1330-1620",
-                        "venue": "ART-B1-05G",
-                        "remark": ""
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "course_code": "DT3013",
-        "title": "ANIMATION SEMINAR",
-        "academic_units": "3.0 AU",
-        "school_category": "Art, Design & Media (ADM) (MA) Year 2",
-        "exam": null,
-        "indexes": [
-            {
-                "index_number": "63159",
-                "lessons": [
-                    {
-                        "type": "TUT",
-                        "group": "G01",
-                        "day": "THU",
                         "time": "0930-1220",
-                        "venue": "ART-B1-14",
+                        "venue": "ART-B1-05G",
                         "remark": ""
                     }
                 ]
