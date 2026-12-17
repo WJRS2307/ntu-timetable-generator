@@ -95,6 +95,36 @@
         ]
     },
     {
+        "course_code": "ES1007",
+        "title": "CLIMATE CHANGE*~#",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science (SOES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79205",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "LT6",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "THU",
+                        "time": "1330-1420",
+                        "venue": "LT3",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "ES2002",
         "title": "EARTH MATERIALS*~",
         "academic_units": "3.0 AU",
@@ -273,6 +303,36 @@
                         "day": "THU",
                         "time": "1130-1220",
                         "venue": "LT10",
+                        "remark": ""
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "ES2305",
+        "title": "INTRODUCTORY STATISTICS & NUMERICAL THINKING~",
+        "academic_units": "3.0 AU",
+        "school_category": "Environmental Earth Systems Science (SOES) Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "79222",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "N1.1-B2-1B",
+                        "remark": ""
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "MON",
+                        "time": "1430-1520",
+                        "venue": "N1.1-B2-1B",
                         "remark": ""
                     }
                 ]
