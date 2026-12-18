@@ -4,7 +4,12 @@
         "title": "ECOLOGY*~",
         "academic_units": "3.0 AU",
         "school_category": "Biological Sciences Year 2",
-        "exam": null,
+        "exam": {
+            "date": "26 April 2027",
+            "day": "Monday",
+            "time": "1.00 pm",
+            "duration": "2 hr 30 min"
+        },
         "indexes": [
             {
                 "index_number": "39411",
