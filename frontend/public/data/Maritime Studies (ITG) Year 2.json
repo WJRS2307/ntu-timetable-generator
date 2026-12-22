@@ -630,6 +630,27 @@
         "exam": null,
         "indexes": [
             {
+                "index_number": "20223",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "SSS1",
+                        "day": "FRI",
+                        "time": "1130-1320",
+                        "venue": "LHS-TR+32",
+                        "remark": "Teaching Wk2-9,11-13"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "SSS1",
+                        "day": "FRI",
+                        "time": "1130-1320",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
                 "index_number": "62341",
                 "lessons": [
                     {
