@@ -1464,6 +1464,52 @@
         ]
     },
     {
+        "course_code": "PH4423",
+        "title": "ADVANCED TOPICS IN ASTROPHYSICS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Physics and Applied Physics (PPHY) Year 3",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "70843",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1730-1920",
+                        "venue": "SPMS-TR+9",
+                        "remark": "Teaching Wk1-6"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1730-1920",
+                        "venue": "SPMS-TR+9",
+                        "remark": "Teaching Wk1-7"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "THU",
+                        "time": "1930-2020",
+                        "venue": "SPMS-TR+9",
+                        "remark": "Teaching Wk1-6"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "TUE",
+                        "time": "1930-2020",
+                        "venue": "SPMS-TR+9",
+                        "remark": "Teaching Wk1-7"
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "PH4508",
         "title": "INTRODUCTION TO GENERAL RELATIVITY*~",
         "academic_units": "3.0 AU",

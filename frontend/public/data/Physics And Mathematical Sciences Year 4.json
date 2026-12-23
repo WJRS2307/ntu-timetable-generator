@@ -697,7 +697,7 @@
                         "group": "T1",
                         "day": "MON",
                         "time": "1230-1320",
-                        "venue": "SPMS-TR+13",
+                        "venue": "LHS-TR+52",
                         "remark": "Teaching Wk2,3,5,6,8,11,13"
                     },
                     {
@@ -3875,6 +3875,52 @@
                         "time": "1530-1720",
                         "venue": "COMP LAB2",
                         "remark": "Teaching Wk2,4,6,8,10,12"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "course_code": "PH4423",
+        "title": "ADVANCED TOPICS IN ASTROPHYSICS*~",
+        "academic_units": "3.0 AU",
+        "school_category": "Physics And Mathematical Sciences Year 4",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "70843",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "THU",
+                        "time": "1730-1920",
+                        "venue": "SPMS-TR+9",
+                        "remark": "Teaching Wk1-6"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "LE",
+                        "day": "TUE",
+                        "time": "1730-1920",
+                        "venue": "SPMS-TR+9",
+                        "remark": "Teaching Wk1-7"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "THU",
+                        "time": "1930-2020",
+                        "venue": "SPMS-TR+9",
+                        "remark": "Teaching Wk1-6"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T",
+                        "day": "TUE",
+                        "time": "1930-2020",
+                        "venue": "SPMS-TR+9",
+                        "remark": "Teaching Wk1-7"
                     }
                 ]
             }

@@ -18932,6 +18932,44 @@
         ]
     },
     {
+        "course_code": "IE0005",
+        "title": "INTRODUCTION TO DATA SCIENCE & ARTIFICIAL INTELLIGENCE",
+        "academic_units": "3.0 AU",
+        "school_category": "Electrical & Electronic Engineering And Economics Year 1",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "34050",
+                "lessons": [
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EELE",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "LKC-LT",
+                        "remark": "Teaching Wk1,3,5,6,9,11,13"
+                    },
+                    {
+                        "type": "LEC/STUDIO",
+                        "group": "EELE",
+                        "day": "TUE",
+                        "time": "1630-1720",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "LAB",
+                        "group": "EL21",
+                        "day": "FRI",
+                        "time": "1530-1720",
+                        "venue": "S2-B3A-06",
+                        "remark": "Teaching Wk1-3,5-9,12,13"
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "MA2003",
         "title": "INTRODUCTION TO THERMO-FLUIDS",
         "academic_units": "3.0 AU",

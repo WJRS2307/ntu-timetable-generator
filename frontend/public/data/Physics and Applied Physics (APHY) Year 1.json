@@ -791,6 +791,1233 @@
         ]
     },
     {
+        "course_code": "CC0015",
+        "title": "HEALTH & WELLBEING",
+        "academic_units": "2.0 AU",
+        "school_category": "Physics and Applied Physics (APHY) Year 1",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "83501",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T001",
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "LHS-TR+24",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T001",
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83502",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T002",
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "LHS-TR+33",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T002",
+                        "day": "MON",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83503",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T003",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T003",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83504",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T004",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+24",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T004",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83505",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T005",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+33",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T005",
+                        "day": "MON",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83506",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T006",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T006",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83507",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T007",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+30",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T007",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83508",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T008",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+40",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T008",
+                        "day": "MON",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83509",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T009",
+                        "day": "MON",
+                        "time": "1630-1820",
+                        "venue": "LHS-TR+30",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T009",
+                        "day": "MON",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83510",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T010",
+                        "day": "MON",
+                        "time": "1630-1820",
+                        "venue": "LHS-TR+40",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T010",
+                        "day": "MON",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83511",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T011",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "LHS-TR+30",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T011",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83512",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T012",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "LHS-TR+24",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T012",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83513",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T013",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T013",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "LHS-TR+33",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "83514",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T014",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T014",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83515",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T015",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+24",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T015",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83516",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T016",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+33",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T016",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83517",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T017",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+38",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T017",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83518",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T018",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T018",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83519",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T019",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+27",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T019",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83520",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T020",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+30",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T020",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83521",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T021",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+38",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T021",
+                        "day": "TUE",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83522",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T022",
+                        "day": "TUE",
+                        "time": "1630-1820",
+                        "venue": "LHS-TR+27",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T022",
+                        "day": "TUE",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83523",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T023",
+                        "day": "TUE",
+                        "time": "1630-1820",
+                        "venue": "LHS-TR+30",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T023",
+                        "day": "TUE",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83524",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T024",
+                        "day": "TUE",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T024",
+                        "day": "TUE",
+                        "time": "1630-1820",
+                        "venue": "LHS-TR+33",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "83525",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T025",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LHS-TR+24",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T025",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83526",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T026",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "LHS-TR+33",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T026",
+                        "day": "WED",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83527",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T027",
+                        "day": "WED",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+24",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T027",
+                        "day": "WED",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83528",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T028",
+                        "day": "WED",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T028",
+                        "day": "WED",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83529",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T029",
+                        "day": "WED",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+33",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T029",
+                        "day": "WED",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83530",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T030",
+                        "day": "WED",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+38",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T030",
+                        "day": "WED",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83531",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T031",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T031",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83532",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T032",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+30",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T032",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83533",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T033",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+38",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T033",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83534",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T034",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+40",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T034",
+                        "day": "WED",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83535",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T035",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "LHS-TR+30",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T035",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83536",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T036",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "LHS-TR+40",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T036",
+                        "day": "WED",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83537",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T037",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "LHS-TR+27",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T037",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83538",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T038",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "LHS-TR+24",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T038",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83539",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T039",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T039",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "LHS-TR+33",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "83540",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T040",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T040",
+                        "day": "THU",
+                        "time": "1030-1220",
+                        "venue": "LHS-TR+40",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "83541",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T041",
+                        "day": "THU",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T041",
+                        "day": "THU",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83542",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T042",
+                        "day": "THU",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+27",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T042",
+                        "day": "THU",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83543",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T043",
+                        "day": "THU",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+24",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T043",
+                        "day": "THU",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83544",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T044",
+                        "day": "THU",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+33",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T044",
+                        "day": "THU",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83545",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T045",
+                        "day": "THU",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+40",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T045",
+                        "day": "THU",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83546",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T046",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T046",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83547",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T047",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+30",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T047",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83548",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T048",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+27",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T048",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83549",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T049",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "LHS-TR+30",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T049",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83550",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T050",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "LHS-TR+24",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T050",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83551",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T051",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "LHS-TR+27",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T051",
+                        "day": "THU",
+                        "time": "1630-1820",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83552",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T052",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "LHS-TR+30",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T052",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83553",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T053",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "LHS-TR+24",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T053",
+                        "day": "FRI",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83554",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T054",
+                        "day": "FRI",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+27",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T054",
+                        "day": "FRI",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83555",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T055",
+                        "day": "FRI",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+30",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T055",
+                        "day": "FRI",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    }
+                ]
+            },
+            {
+                "index_number": "83556",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T056",
+                        "day": "FRI",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T056",
+                        "day": "FRI",
+                        "time": "1230-1420",
+                        "venue": "LHS-TR+24",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "83557",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T057",
+                        "day": "FRI",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T057",
+                        "day": "FRI",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+37",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    }
+                ]
+            },
+            {
+                "index_number": "83558",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "T058",
+                        "day": "FRI",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "T058",
+                        "day": "FRI",
+                        "time": "1430-1620",
+                        "venue": "LHS-TR+27",
+                        "remark": "Teaching Wk1-4,6,7,9,11,12"
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "MH1803",
         "title": "CALCULUS FOR PHYSICS",
         "academic_units": "4.0 AU",
