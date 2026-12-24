@@ -8493,6 +8493,67 @@
         ]
     },
     {
+        "course_code": "E2104L",
+        "title": "DIGITAL ELECTRONICS",
+        "academic_units": ".0 AU",
+        "school_category": "Renaissance Engineering (EEE) Year 2",
+        "exam": null,
+        "indexes": [
+            {
+                "index_number": "32091",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "EL01",
+                        "day": "MON",
+                        "time": "1330-1620",
+                        "venue": "S2-B4A-02",
+                        "remark": "Teaching Wk8,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "32092",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "EL02",
+                        "day": "TUE",
+                        "time": "0930-1220",
+                        "venue": "S2-B4A-02",
+                        "remark": "Teaching Wk8,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "32093",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "EL03",
+                        "day": "THU",
+                        "time": "1330-1620",
+                        "venue": "S2-B4A-02",
+                        "remark": "Teaching Wk8,11"
+                    }
+                ]
+            },
+            {
+                "index_number": "32094",
+                "lessons": [
+                    {
+                        "type": "LAB",
+                        "group": "EL04",
+                        "day": "FRI",
+                        "time": "0930-1220",
+                        "venue": "S2-B4A-02",
+                        "remark": "Teaching Wk8,11"
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "course_code": "E2110L",
         "title": "SIGNALS & SYSTEMS",
         "academic_units": ".0 AU",
@@ -14076,7 +14137,7 @@
                         "group": "REP2",
                         "day": "WED",
                         "time": "0830-1120",
-                        "venue": "S3.1-B4-S1",
+                        "venue": "RPR-SR1",
                         "remark": "Teaching Wk1-9,11-13"
                     }
                 ]

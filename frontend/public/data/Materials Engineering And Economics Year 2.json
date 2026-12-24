@@ -13131,6 +13131,90 @@
         "exam": null,
         "indexes": [
             {
+                "index_number": "10367",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "TCS2",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TCS2",
+                        "day": "TUE",
+                        "time": "1030-1220",
+                        "venue": "TR+2",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "10368",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "TCS3",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TCS3",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "CSKL6",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "10369",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "TCS4",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TCS4",
+                        "day": "TUE",
+                        "time": "1230-1420",
+                        "venue": "TR+2",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
+                "index_number": "10371",
+                "lessons": [
+                    {
+                        "type": "TUT",
+                        "group": "TCS6",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "ONLINE",
+                        "remark": "Teaching Wk10"
+                    },
+                    {
+                        "type": "TUT",
+                        "group": "TCS6",
+                        "day": "THU",
+                        "time": "1430-1620",
+                        "venue": "TR+37",
+                        "remark": "Teaching Wk2-9,11-13"
+                    }
+                ]
+            },
+            {
                 "index_number": "15201",
                 "lessons": [
                     {
